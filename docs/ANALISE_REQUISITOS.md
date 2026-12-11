@@ -1,6 +1,6 @@
 # HARD TO KILL — Análise de Requisitos (Passo 3)
 
-Status: **PARA DECISÃO DO USUÁRIO.** Nenhum código escrito.
+Status: **APROVADO em 11/12/2026 — propostas A1–B12 aceitas integralmente.** Dados [INFO] ainda pendentes.
 Base: `docs/REQUISITOS_v2.txt` + decisões D1–D9 já aprovadas (`PLANO_TECNICO_ETAPA2.md`).
 Equipes consultadas (perspectivas apresentadas pelo coordenador, sem agentes independentes):
 15.3 Dashboard/Missões/Calendário (produto, interação, lógica, QA de regras),

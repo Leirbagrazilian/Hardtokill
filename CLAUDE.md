@@ -21,8 +21,8 @@ programado e registra a execução. **Nunca** modifica o plano em resposta a res
 - O usuário pediu explicitamente: **não programar até autorização expressa.**
 
 ## Ordem de trabalho definida pelo usuário (11/12/2026)
-1. Passo 3 — análise de requisitos (contradições, lacunas, decisões): `docs/ANALISE_REQUISITOS.md`.
-2. Passo 4 — planejamento técnico completo, SEM programar.
+1. Passo 3 — análise de requisitos: `docs/ANALISE_REQUISITOS.md` — **A1–B12 aprovadas**.
+2. Passo 4 — planejamento técnico completo, SEM programar: `docs/PLANEJAMENTO_TECNICO.md` (aguardando aprovação).
 3. Passo 5 — só após aprovação do planejamento: identidade visual → arquitetura →
    estrutura → funcionalidades → integração e testes, uma etapa por vez.
 O brasão C (docs/identidade) é proposta adiantada; será confirmado na etapa de identidade.
