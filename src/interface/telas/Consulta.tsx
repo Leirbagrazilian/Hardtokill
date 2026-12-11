@@ -5,7 +5,7 @@ import { estadoAtividade } from '../../dominio/estados';
 import { resumoDia } from '../../dominio/metricas';
 import type { AtividadePlanejada } from '../../dominio/tipos';
 import { useApp, usePlano } from '../Contexto';
-import { NOME_PILAR, Pagina, pct, PlanoAusente, Selo } from '../componentes/Base';
+import { NOME_PILAR, Pagina, pct, plural, PlanoAusente, Selo } from '../componentes/Base';
 import { DetalhePlano, LinhaAtividade, useContextoEstados } from '../componentes/Atividades';
 import { Icone } from '../componentes/Icones';
 import { RegistroDetalhe } from './Missao';
@@ -49,7 +49,7 @@ export function DiaConsulta() {
       ) : (
         <ul className="lista">{lista.map((a) => <LinhaAtividade key={a.id} a={a} />)}</ul>
       )}
-      {extras.length > 0 && <p className="texto-2">{extras.length} bloco(s) extra(s) de estudo registrados.</p>}
+      {extras.length > 0 && <p className="texto-2">{extras.length} {plural(extras.length, 'bloco extra de estudo registrado', 'blocos extras de estudo registrados')}.</p>}
       {(passado || data === app.hoje) && (
         <p style={{ marginTop: 20 }}><Link className="botao discreto" to={`/relatorios/dia/${data}`}>Relatório do dia</Link></p>
       )}
@@ -103,7 +103,7 @@ export function Calendario() {
           const fora = d < plano.ciclo.inicio || d > plano.ciclo.fim;
           const lista = ix.porData.get(d) ?? [];
           const r = resumoDia(ix, d);
-          const encerrado = d < app.hoje && r.missoes > 0;
+          const encerrado = d < app.hoje && d >= (app.inicioUso ?? plano.ciclo.inicio) && r.missoes > 0;
           return (
             <Link key={d} to={`/dia/${d}`} className={`cal-dia${d === app.hoje ? ' hoje' : ''}${fora ? ' fora-ciclo' : ''}`} aria-label={`${dataPorExtenso(d)}${r.missoes ? `, ${r.missoes} missões` : ''}`}>
               <span className="n">

@@ -120,7 +120,7 @@ test('backup, restauração em app vazio e recusa de arquivo adulterado', async 
   const caminho = `test-results/bkp/${info.project.name}-backup.json`;
   await dl.saveAs(caminho);
   expect(dl.suggestedFilename()).toMatch(/^htk-backup-\d{4}-\d{2}-\d{2}\.json$/);
-  await expect(page.getByText(/Backup gerado com 1 registros/)).toBeVisible();
+  await expect(page.getByText(/Backup gerado com 1 registro/)).toBeVisible();
   await expect(page.getByRole('button', { name: 'Escolher arquivo de backup' })).toBeDisabled();
 
   // Arquivo adulterado
@@ -139,7 +139,7 @@ test('backup, restauração em app vazio e recusa de arquivo adulterado', async 
 
   await p2.locator('input[type=file]').setInputFiles(caminho);
   await p2.getByRole('button', { name: 'Restaurar', exact: true }).click();
-  await expect(p2.getByText('Backup restaurado: 1 registros.')).toBeVisible();
+  await expect(p2.getByText('Backup restaurado: 1 registro.')).toBeVisible();
   await expect(p2.getByText(/Íntegro\./)).toBeVisible();
   await ctx2.close();
 });

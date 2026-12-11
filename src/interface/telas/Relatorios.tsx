@@ -6,7 +6,7 @@ import { dataCurta, dataLocal, dataPorExtenso, horaLocal, intervaloDatas, mesDe,
 import { agruparPorMes, agruparPorSemana, kmCorrida, metaAtingida, pctAcerto, registrosEntre, resumoDia, resumoPeriodo, somaEstudo, valorMetrica } from '../../dominio/metricas';
 import { duracaoCurta } from '../../dominio/sessao';
 import { useApp, usePlano } from '../Contexto';
-import { Abas, Confirmar, num, Pagina, pct, PlanoAusente } from '../componentes/Base';
+import { Abas, Confirmar, num, Pagina, pct, plural, PlanoAusente } from '../componentes/Base';
 import { resumoResultado } from '../componentes/Atividades';
 import { GraficoBarras, GraficoLinha } from '../componentes/Graficos';
 import { Icone } from '../componentes/Icones';
@@ -337,7 +337,7 @@ export function RelatorioDados() {
     a.click();
     a.remove();
     setTimeout(() => URL.revokeObjectURL(url), 10_000);
-    setMsg({ ok: true, texto: `Backup gerado com ${b.registros.length} registros. Guarde o arquivo fora do tablet (e-mail, nuvem ou computador).` });
+    setMsg({ ok: true, texto: `Backup gerado com ${b.registros.length} ${plural(b.registros.length, 'registro', 'registros')}. Guarde o arquivo fora do tablet (e-mail, nuvem ou computador).` });
   }
 
   async function escolher(f: File | undefined) {
@@ -371,12 +371,12 @@ export function RelatorioDados() {
           </p>
           <input ref={arquivo} type="file" accept="application/json,.json" hidden onChange={(e) => void escolher(e.target.files?.[0])} />
           <button type="button" className="botao" disabled={app.registros.length > 0} onClick={() => arquivo.current?.click()}>Escolher arquivo de backup</button>
-          {app.registros.length > 0 && <p className="texto-3 pequeno">Indisponível: já existem {app.registros.length} registros neste aparelho.</p>}
+          {app.registros.length > 0 && <p className="texto-3 pequeno">Indisponível: já {app.registros.length === 1 ? 'existe' : 'existem'} {app.registros.length} {plural(app.registros.length, 'registro', 'registros')} neste aparelho.</p>}
         </section>
         <section className="bloco">
           <h2>Integridade</h2>
           {app.integridade === null ? <p className="texto-2">Verificando…</p> : app.integridade.ok ? (
-            <p style={{ margin: 0 }}><span style={{ color: 'var(--concluida)' }}>Íntegro.</span> {app.integridade.total} registros, encadeamento conferido.</p>
+            <p style={{ margin: 0 }}><span style={{ color: 'var(--concluida)' }}>Íntegro.</span> {app.integridade.total} {plural(app.integridade.total, 'registro', 'registros')}, encadeamento conferido.</p>
           ) : (
             <p className="erro-texto" style={{ margin: 0 }}>Falha no registro {app.integridade.falhaEm}: {app.integridade.motivo}. O histórico foi alterado fora do app ou está corrompido.</p>
           )}
@@ -403,7 +403,7 @@ export function RelatorioDados() {
           aoConfirmar={async () => {
             try {
               const n = await servico.restaurar(pendente);
-              setMsg({ ok: true, texto: `Backup restaurado: ${n} registros.` });
+              setMsg({ ok: true, texto: `Backup restaurado: ${n} ${plural(n, 'registro', 'registros')}.` });
             } catch (e) {
               setMsg({ ok: false, texto: e instanceof ErroRegra ? e.message : 'Falha ao restaurar.' });
             }

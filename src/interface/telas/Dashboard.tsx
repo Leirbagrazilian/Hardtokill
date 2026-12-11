@@ -6,7 +6,7 @@ import { META_ESTUDO_SEG, pctAcerto, resumoDia, resumoPeriodo, sequencias, misso
 import { duracaoCurta, formatarDuracao, tempos } from '../../dominio/sessao';
 import { ErroRegra } from '../../aplicacao/servico';
 import { useAgora, useApp, usePlano } from '../Contexto';
-import { num, Pagina, pct, PlanoAusente } from '../componentes/Base';
+import { num, Pagina, pct, plural, PlanoAusente } from '../componentes/Base';
 import { LinhaAtividade, useContextoEstados } from '../componentes/Atividades';
 import { Icone } from '../componentes/Icones';
 
@@ -94,9 +94,9 @@ function DashboardDia() {
                   ))}
                 </div>
                 <div className="legenda-barra">
-                  <span><i style={{ background: 'var(--concluida)' }} />{r.concluidas} concluídas</span>
-                  <span><i style={{ background: 'var(--sup-3)' }} />{r.pendentes} pendentes</span>
-                  {r.naoRealizadas > 0 && <span><i style={{ boxShadow: 'inset 0 0 0 2px var(--nao-realizada)' }} />{r.naoRealizadas} não realizadas</span>}
+                  <span><i style={{ background: 'var(--concluida)' }} />{r.concluidas} {plural(r.concluidas, 'concluída', 'concluídas')}</span>
+                  <span><i style={{ background: 'var(--sup-3)' }} />{r.pendentes} {plural(r.pendentes, 'pendente', 'pendentes')}</span>
+                  {r.naoRealizadas > 0 && <span><i style={{ boxShadow: 'inset 0 0 0 2px var(--nao-realizada)' }} />{r.naoRealizadas} {plural(r.naoRealizadas, 'não realizada', 'não realizadas')}</span>}
                 </div>
               </>
             )}

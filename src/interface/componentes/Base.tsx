@@ -4,6 +4,11 @@ import { useApp } from '../Contexto';
 import type { EstadoAtividade, Pilar } from '../../dominio/tipos';
 import { Icone } from './Icones';
 
+/** Escolhe singular quando n === 1. */
+export function plural(n: number, singular: string, pluralForm: string): string {
+  return n === 1 ? singular : pluralForm;
+}
+
 export function Pagina({ titulo, sub, acoes, voltar, children }: { titulo: string; sub?: ReactNode; acoes?: ReactNode; voltar?: boolean; children: ReactNode }) {
   const nav = useNavigate();
   return (
