@@ -20,6 +20,13 @@ programado e registra a execução. **Nunca** modifica o plano em resposta a res
   (regras de uso, tipografia, paleta). Usar SEMPRE esses arquivos e tokens.
 - O usuário pediu explicitamente: **não programar até autorização expressa.**
 
+## Ordem de trabalho definida pelo usuário (11/12/2026)
+1. Passo 3 — análise de requisitos (contradições, lacunas, decisões): `docs/ANALISE_REQUISITOS.md`.
+2. Passo 4 — planejamento técnico completo, SEM programar.
+3. Passo 5 — só após aprovação do planejamento: identidade visual → arquitetura →
+   estrutura → funcionalidades → integração e testes, uma etapa por vez.
+O brasão C (docs/identidade) é proposta adiantada; será confirmado na etapa de identidade.
+
 ## Decisões técnicas aprovadas
 - PWA estática: TypeScript + React + Vite + vite-plugin-pwa + Dexie (IndexedDB).
 - Sem servidor de aplicação, sem banco remoto, sem login, sem sincronização.
