@@ -1,6 +1,6 @@
 # HARD TO KILL — Planejamento Técnico Completo (Passo 4)
 
-Status: **PROPOSTA — aguardando aprovação. Nenhum código escrito.**
+Status: **APROVADO pelo usuário em 11/12/2026.** Implementação segue as fases F1–F10.
 Data: 11/12/2026
 Consolida: `REQUISITOS_v2.txt`, `PLANO_TECNICO_ETAPA2.md` (D1–D9), `ANALISE_REQUISITOS.md` (A1–B12).
 Equipe líder: 15.2 Arquitetura. Contribuições: 15.3 (regras), 15.5 (intelectual),

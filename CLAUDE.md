@@ -22,7 +22,7 @@ programado e registra a execução. **Nunca** modifica o plano em resposta a res
 
 ## Ordem de trabalho definida pelo usuário (11/12/2026)
 1. Passo 3 — análise de requisitos: `docs/ANALISE_REQUISITOS.md` — **A1–B12 aprovadas**.
-2. Passo 4 — planejamento técnico completo, SEM programar: `docs/PLANEJAMENTO_TECNICO.md` (aguardando aprovação).
+2. Passo 4 — planejamento técnico completo, SEM programar: `docs/PLANEJAMENTO_TECNICO.md` — **APROVADO**. Fase atual: F1 (identidade).
 3. Passo 5 — só após aprovação do planejamento: identidade visual → arquitetura →
    estrutura → funcionalidades → integração e testes, uma etapa por vez.
 O brasão C (docs/identidade) é proposta adiantada; será confirmado na etapa de identidade.
@@ -87,6 +87,13 @@ exportação de relatórios (PDF/Excel).
 6. Plano anual físico e intelectual completo.
 7. ~~Armazenamento e backup~~ — resolvido (D1).
 8. Limitações PWA no tablet específico — **modelo do tablet ainda não informado**.
+
+## Revisão de código
+- O usuário pediu que revisões usem o plugin **Octopus** (`octopus pr review <n>`),
+  a partir do momento em que houver código (F2 em diante), via PR do branch de trabalho.
+- Pré-requisitos ainda não atendidos (11/12/2026): host `octopus-review.ai` bloqueado pela
+  rede do ambiente; CLI não instalada; `octopus login` pendente; nenhum PR aberto
+  (PR só com pedido explícito do usuário).
 
 ## Método de trabalho (seção 15 dos requisitos)
 - Claude atua como coordenador/integrador. Para cada frente, quatro especialistas com
