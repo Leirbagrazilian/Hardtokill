@@ -16,6 +16,8 @@ programado e registra a execução. **Nunca** modifica o plano em resposta a res
 - Etapa 1 (contextualização): concluída.
 - Etapa 2 (plano técnico): **aprovada** — ver `docs/PLANO_TECNICO_ETAPA2.md`.
 - Etapa 3 (estrutura): em andamento — este arquivo. **Nenhum código escrito ainda.**
+- Identidade visual (15.1): brasão proposta C aprovado; refinamento em `docs/identidade/IDENTIDADE.md`
+  (regras de uso, tipografia, paleta). Usar SEMPRE esses arquivos e tokens.
 - O usuário pediu explicitamente: **não programar até autorização expressa.**
 
 ## Decisões técnicas aprovadas
@@ -101,3 +103,4 @@ exportação de relatórios (PDF/Excel).
 ## Documentos
 - `docs/REQUISITOS_v2.txt` — requisitos originais do usuário (fonte principal).
 - `docs/PLANO_TECNICO_ETAPA2.md` — plano técnico aprovado, riscos e critérios de aceite.
+- `docs/identidade/IDENTIDADE.md` — brasão, ícones, tipografia, paleta e regras de uso.
