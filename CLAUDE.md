@@ -15,10 +15,14 @@ programado e registra a execução. **Nunca** modifica o plano em resposta a res
 ## Estado atual
 - Etapa 1 (contextualização): concluída.
 - Etapa 2 (plano técnico): **aprovada** — ver `docs/PLANO_TECNICO_ETAPA2.md`.
-- Etapa 3 (estrutura): em andamento — este arquivo. **Nenhum código escrito ainda.**
+- Etapas 3–5 (estrutura, implementação, testes): **app implementado** (F2–F9). 42 testes de
+  unidade + 30 e2e passando. Plano anual real ainda não existe → app mostra "Plano anual não carregado".
+- Matriz requisito → implementação → teste: `docs/RASTREABILIDADE.md`.
 - Identidade visual (15.1): brasão proposta C aprovado; refinamento em `docs/identidade/IDENTIDADE.md`
   (regras de uso, tipografia, paleta). Usar SEMPRE esses arquivos e tokens.
-- O usuário pediu explicitamente: **não programar até autorização expressa.**
+- O usuário autorizou a implementação completa (11/12/2026), com revisão final pelo Octopus.
+- **Código novo deve ser escrito por subagente no modelo Sonnet** (pedido do usuário); o coordenador
+  revisa, testa e documenta.
 
 ## Ordem de trabalho definida pelo usuário (11/12/2026)
 1. Passo 3 — análise de requisitos: `docs/ANALISE_REQUISITOS.md` — **A1–B12 aprovadas**.
@@ -114,7 +118,25 @@ exportação de relatórios (PDF/Excel).
 6. Instalação, desempenho, testes em dispositivo (15.7).
 7. Auditoria final contra `docs/REQUISITOS_v2.txt`.
 
+## Comandos
+- `npm run dev` — compila o plano e abre o servidor de desenvolvimento.
+- `npm test` — testes de unidade (Vitest). `npm run test:e2e` — Playwright (gera plano FICTÍCIO
+  temporário; depois rode `npm run plano:compilar` para restaurar).
+- `npm run build` — compila plano, verifica tipos e gera `dist/` (HTK_BASE=/hardtokill/ no Pages).
+- `npm run plano:compilar` / `npm run plano:publicar` — ver `plano/README.md`.
+
+## Estrutura do código
+- `src/dominio/` regras puras (datas, estados, encerramento, métricas, integridade, SHA-256 síncrono).
+- `src/aplicacao/servico.ts` casos de uso — segunda barreira de integridade.
+- `src/infra/` banco (Dexie) e hora confiável.
+- `src/interface/` React: Contexto, componentes, telas, tema.
+- Lição registrada: hash dentro de transação do IndexedDB precisa ser síncrono (crypto.subtle
+  encerra a transação antes da hora).
+
 ## Documentos
 - `docs/REQUISITOS_v2.txt` — requisitos originais do usuário (fonte principal).
 - `docs/PLANO_TECNICO_ETAPA2.md` — plano técnico aprovado, riscos e critérios de aceite.
 - `docs/identidade/IDENTIDADE.md` — brasão, ícones, tipografia, paleta e regras de uso.
+- `docs/ANALISE_REQUISITOS.md`, `docs/PLANEJAMENTO_TECNICO.md` — análise e planejamento aprovados.
+- `docs/RASTREABILIDADE.md` — matriz de rastreabilidade.
+- `docs/capturas/` — capturas geradas pelos testes e2e (plano fictício).

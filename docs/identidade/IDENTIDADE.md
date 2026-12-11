@@ -1,6 +1,6 @@
 # Identidade visual — HARD TO KILL (aprovada)
 
-Status: **Brasão: proposta C aprovada em 11/12/2026; refinamento (rodada 2) aguardando confirmação final.**
+Status: **Aprovada e aplicada no app (11/12/2026).**
 Histórico: `IDENTIDADE_RODADA1.md` · Prancha atual: `prancha_brasao_v2.png`
 
 ## Conceito
@@ -28,22 +28,24 @@ Escudo (resistência) com uma ponta voltada para cima formada por duas metades:
   (seção 7: sem gamificação).
 
 ## Splash
-- Nativa (Android, automática): `icon-maskable-512` + `background_color #0A0A0A` + nome.
+- Nativa (Android, automática): `icon-maskable-512` + `background_color #000000` + nome.
 - Interna (do app): brasão completo + "HARD TO KILL" em Big Shoulders Stencil, centralizados,
   breve (≤ 1 s após carregamento), sem animação chamativa.
 
 ## Tipografia (licença OFL, gratuitas, empacotadas com o app — sem depender de CDN)
 | Fonte | Uso |
 |---|---|
-| Big Shoulders Stencil Display 800 | Marca e títulos de destaque |
+| Big Shoulders Stencil Display 800 | Marca, percentual do dia, cronômetro (algarismos tabulares) |
 | Barlow Condensed 500/600 | Títulos de tela, rótulos, abas, botões |
-| Inter | Texto corrido e valores de métricas |
-| JetBrains Mono | Cronômetro |
+| Barlow 400/500/600 | Texto corrido e valores de métricas |
+
+Ajuste na implementação: Inter e JetBrains Mono foram substituídas pela família Barlow para
+manter só duas famílias tipográficas (diretriz de design); nenhuma fonte monoespaçada.
 
 ## Paleta
 | Token | Cor | Uso |
 |---|---|---|
-| fundo | #0A0A0A | Base |
+| fundo | #000000 | Base (preto puro — tela OLED) |
 | superficie-1/2/3 | #151515 · #1E1E1E · #2A2A2A | Cartões, divisórias |
 | texto | #ECE8DF | Texto principal |
 | texto-2 | #8A867E | Texto secundário |
@@ -51,4 +53,11 @@ Escudo (resistência) com uma ponta voltada para cima formada por duas metades:
 | vermelho | #7A1414 · #8E1A1A | Físico; intensidade (superfícies, não texto pequeno) |
 | vermelho-texto | #C94A4A | Texto de alerta / "não realizada" |
 | descanso | #3A3A3A | Descanso / recuperação |
-| concluida | #2F5D3A | Missão concluída |
+| concluida | #27A383 | Missão concluída (ajustado — ver abaixo) |
+
+### Cores de dados (validadas)
+O verde-oliva original (#2F5D3A) ficava indistinguível do dourado para daltonismo protan. Cores de
+dados finais, aprovadas pelo validador de paleta (luminosidade, croma, separação para daltonismo,
+contraste ≥ 3:1 sobre o grafite): **físico #C23B33 · intelectual #B98E2E · concluída #27A383**.
+As cores de marca (#8E1A1A, #A88B4A) continuam no brasão e em superfícies. Estados nunca dependem
+só de cor: concluída tem ✓, não realizada tem ✕/contorno.
