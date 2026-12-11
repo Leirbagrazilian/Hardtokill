@@ -122,7 +122,7 @@ exportação de relatórios (PDF/Excel).
 - `npm run dev` — compila o plano e abre o servidor de desenvolvimento.
 - `npm test` — testes de unidade (Vitest). `npm run test:e2e` — Playwright (gera plano FICTÍCIO
   temporário; depois rode `npm run plano:compilar` para restaurar).
-- `npm run build` — compila plano, verifica tipos e gera `dist/` (HTK_BASE=/hardtokill/ no Pages).
+- `npm run build` — compila plano, verifica tipos e gera `dist/` (no Pages, HTK_BASE = /<nome exato do repo>/ → https://leirbagrazilian.github.io/Hardtokill/ — caminho diferencia maiúsculas).
 - `npm run plano:compilar` / `npm run plano:publicar` — ver `plano/README.md`.
 
 ## Estrutura do código
