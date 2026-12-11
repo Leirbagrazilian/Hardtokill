@@ -29,6 +29,8 @@ test('abre no Dashboard e navega pelas cinco abas', async ({ page }) => {
   await abrir(page);
   await expect(page.getByRole('heading', { level: 1, name: 'Hoje' })).toBeVisible();
   await expect(page.getByRole('heading', { name: 'Progresso do dia' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Suplementação diária' })).toBeVisible();
+  await expect(page.getByText('Creatina')).toBeVisible();
   const nav = page.getByRole('navigation', { name: 'Navegação principal' });
   for (const [aba, titulo] of [['Físico', 'Físico'], ['Intelectual', 'Intelectual'], ['Calendário', 'Calendário'], ['Relatórios', 'Relatórios'], ['Dashboard', 'Hoje']]) {
     await nav.getByRole('link', { name: aba }).click();

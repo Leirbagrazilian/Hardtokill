@@ -52,7 +52,7 @@ O brasão C (docs/identidade) é proposta adiantada; será confirmado na etapa d
 - Fuso horário fixo: America/Sao_Paulo.
 - Solicitar `navigator.storage.persist()` e mostrar o resultado.
 
-## Decisões do usuário (D1–D9, aprovadas em 11/12/2026)
+## Decisões do usuário (D1–D10, aprovadas em 11/12/2026)
 - **D1** Backup manual em arquivo JSON (dados brutos, não relatório). Restauração somente
   em app vazio e recusada se a integridade (hash encadeado) não conferir.
 - **D2** Cronômetro com pausa; registrar tempo bruto e tempo líquido em todas as atividades.
@@ -68,6 +68,7 @@ O brasão C (docs/identidade) é proposta adiantada; será confirmado na etapa d
 - **D8** Histórico começa no primeiro dia com plano carregado; dias anteriores não viram
   "não realizados".
 - **D9** Indicador discreto "último backup há N dias" no Dashboard (não é notificação).
+- **D10** Card informativo "Suplementação diária" no Dashboard (creatina 8 g, ashwagandha 2 comp. manhã, cafeína 1 comp. manhã até 12h). Sem lembrete/notificação, sem registro, sem efeito em métricas. Doses definidas pelo usuário.
 
 ## Regras invioláveis do produto
 - Tema exclusivamente escuro, interface em português, estética militar e austera.

@@ -1,6 +1,6 @@
 # Matriz de rastreabilidade — HARD TO KILL
 
-Liga cada requisito (`REQUISITOS_v2.txt`) e decisão aprovada (D1–D9, A1–B12) ao lugar onde foi
+Liga cada requisito (`REQUISITOS_v2.txt`) e decisão aprovada (D1–D10, A1–B12) ao lugar onde foi
 implementado e ao teste que o verifica. Base da auditoria final (F10).
 
 Legenda de testes: **U** = unidade (`testes/unidade`), **E** = ponta a ponta (`testes/e2e/app.spec.ts`,
@@ -76,6 +76,7 @@ executado em tablet paisagem, tablet retrato e celular), **M** = verificação m
 | D7 blocos planejados; meta 8 h | Compilador + medidor | U |
 | D8 histórico a partir do 1º dia de uso | `garantirInicioUso`, `calcularEncerramento` | U |
 | D9 "último backup há N dias" | Dashboard › Consistência | E (capturas) |
+| D10 card informativo "Suplementação diária" | `dominio/suplementacao.ts`, `componentes/SuplementacaoCard.tsx`, Dashboard | U (`suplementacao.test.ts`) · E: Dashboard |
 | A1 corrida: resultados digitados do relógio | Formulário de corrida | E |
 | A3 passado do plano imutável; nova versão | Compilador | U |
 | A5 alertas de valores fora do comum | `dominio/validacao.ts` | U · E |
