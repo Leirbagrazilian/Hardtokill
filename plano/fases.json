@@ -1,0 +1,9642 @@
+[
+ {
+  "id": "w00",
+  "nome": "Semana 00 · Físico: Readaptação e avaliação · Intelectual: I1 Organização e diagnóstico",
+  "inicio": "2026-12-11",
+  "fim": "2026-12-13",
+  "semana": {
+   "sex": [
+    {
+     "sessao": "dia0",
+     "horario": "05:30"
+    }
+   ],
+   "sab": [
+    {
+     "sessao": "fis-w00-sab-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w00-sab-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i1-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i1-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i1-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i1-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "dom": [
+    {
+     "sessao": "fis-w00-dom-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i1-flex-b1",
+     "horario": "08:15"
+    },
+    {
+     "sessao": "est-i1-teoria-b2",
+     "horario": "10:30"
+    },
+    {
+     "sessao": "est-i1-pratica-b3",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i1-revisao-b4",
+     "horario": "16:15"
+    }
+   ]
+  }
+ },
+ {
+  "id": "w01",
+  "nome": "Semana 01 · Físico: Readaptação e avaliação · Intelectual: I1 Organização e diagnóstico",
+  "inicio": "2026-12-14",
+  "fim": "2026-12-20",
+  "semana": {
+   "seg": [
+    {
+     "sessao": "fis-w01-seg-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w01-seg-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i1-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i1-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i1-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i1-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "ter": [
+    {
+     "sessao": "fis-w01-ter-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w01-ter-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i1-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i1-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i1-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i1-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qua": [
+    {
+     "sessao": "fis-w01-qua-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w01-qua-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i1-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i1-teoria-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i1-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i1-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qui": [
+    {
+     "sessao": "fis-w01-qui-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i1-teoria-b1",
+     "horario": "08:00"
+    },
+    {
+     "sessao": "est-i1-pratica-b2",
+     "horario": "10:15"
+    },
+    {
+     "sessao": "est-i1-flex-b3",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i1-revisao-b4",
+     "horario": "16:15"
+    }
+   ],
+   "sex": [
+    {
+     "sessao": "fis-w01-sex-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w01-sex-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i1-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i1-teoria-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i1-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i1-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "sab": [
+    {
+     "sessao": "fis-w01-sab-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w01-sab-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i1-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i1-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i1-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i1-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "dom": [
+    {
+     "sessao": "fis-w01-dom-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i1-revisao-b1",
+     "horario": "08:15"
+    },
+    {
+     "sessao": "est-i1-pratica-b2",
+     "horario": "10:30"
+    },
+    {
+     "sessao": "est-i1-pratica-b3",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i1-revisao-b4",
+     "horario": "16:15"
+    }
+   ]
+  }
+ },
+ {
+  "id": "w02",
+  "nome": "Semana 02 · Físico: Readaptação e avaliação · Intelectual: I1 Organização e diagnóstico",
+  "inicio": "2026-12-21",
+  "fim": "2026-12-27",
+  "semana": {
+   "seg": [
+    {
+     "sessao": "fis-w02-seg-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w02-seg-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i1-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i1-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i1-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i1-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "ter": [
+    {
+     "sessao": "fis-w02-ter-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w02-ter-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i1-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i1-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i1-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i1-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qua": [
+    {
+     "sessao": "fis-w02-qua-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w02-qua-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i1-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i1-teoria-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i1-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i1-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qui": [
+    {
+     "sessao": "fis-w02-qui-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i1-teoria-b1",
+     "horario": "08:00"
+    },
+    {
+     "sessao": "est-i1-pratica-b2",
+     "horario": "10:15"
+    },
+    {
+     "sessao": "est-i1-flex-b3",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i1-revisao-b4",
+     "horario": "16:15"
+    }
+   ],
+   "sex": [
+    {
+     "sessao": "fis-w02-sex-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w02-sex-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i1-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i1-teoria-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i1-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i1-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "sab": [
+    {
+     "sessao": "fis-w02-sab-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w02-sab-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i1-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i1-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i1-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i1-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "dom": [
+    {
+     "sessao": "fis-w02-dom-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i1-revisao-b1",
+     "horario": "08:15"
+    },
+    {
+     "sessao": "est-i1-pratica-b2",
+     "horario": "10:30"
+    },
+    {
+     "sessao": "est-i1-pratica-b3",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i1-revisao-b4",
+     "horario": "16:15"
+    }
+   ]
+  }
+ },
+ {
+  "id": "w03",
+  "nome": "Semana 03 · Físico: Readaptação e avaliação · Intelectual: I1 Organização e diagnóstico",
+  "inicio": "2026-12-28",
+  "fim": "2027-01-03",
+  "semana": {
+   "seg": [
+    {
+     "sessao": "fis-w03-seg-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w03-seg-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i1-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i1-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i1-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i1-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "ter": [
+    {
+     "sessao": "fis-w03-ter-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w03-ter-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i1-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i1-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i1-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i1-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qua": [
+    {
+     "sessao": "fis-w03-qua-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w03-qua-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i1-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i1-teoria-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i1-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i1-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qui": [
+    {
+     "sessao": "fis-w03-qui-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i1-teoria-b1",
+     "horario": "08:00"
+    },
+    {
+     "sessao": "est-i1-pratica-b2",
+     "horario": "10:15"
+    },
+    {
+     "sessao": "est-i1-flex-b3",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i1-revisao-b4",
+     "horario": "16:15"
+    }
+   ],
+   "sex": [
+    {
+     "sessao": "fis-w03-sex-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w03-sex-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i1-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i1-teoria-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i1-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i1-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "sab": [
+    {
+     "sessao": "fis-w03-sab-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w03-sab-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i1-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i1-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i1-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i1-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "dom": [
+    {
+     "sessao": "fis-w03-dom-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i1-revisao-b1",
+     "horario": "08:15"
+    },
+    {
+     "sessao": "est-i1-pratica-b2",
+     "horario": "10:30"
+    },
+    {
+     "sessao": "est-i1-pratica-b3",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i1-revisao-b4",
+     "horario": "16:15"
+    }
+   ]
+  }
+ },
+ {
+  "id": "w04",
+  "nome": "Semana 04 · Físico: Readaptação e avaliação · Intelectual: I1 Organização e diagnóstico",
+  "inicio": "2027-01-04",
+  "fim": "2027-01-10",
+  "semana": {
+   "seg": [
+    {
+     "sessao": "fis-w04-seg-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w04-seg-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i1-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i1-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i1-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i1-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "ter": [
+    {
+     "sessao": "fis-w04-ter-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w04-ter-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i1-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i1-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i1-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i1-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qua": [
+    {
+     "sessao": "fis-w04-qua-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w04-qua-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i1-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i1-teoria-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i1-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i1-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qui": [
+    {
+     "sessao": "fis-w04-qui-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i1-simulado-b1-p1",
+     "horario": "08:00"
+    },
+    {
+     "sessao": "est-i1-simulado-b2-p2",
+     "horario": "10:15"
+    },
+    {
+     "sessao": "est-i1-analise-b3",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i1-revisao-b4",
+     "horario": "16:15"
+    }
+   ],
+   "sex": [
+    {
+     "sessao": "fis-w04-sex-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "fis-w04-sex-2",
+     "horario": "05:45"
+    },
+    {
+     "sessao": "mus-w04-sex-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i1-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i1-teoria-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i1-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i1-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "sab": [
+    {
+     "sessao": "fis-w04-sab-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w04-sab-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i1-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i1-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i1-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i1-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "dom": [
+    {
+     "sessao": "fis-w04-dom-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i1-revisao-b1",
+     "horario": "08:15"
+    },
+    {
+     "sessao": "est-i1-pratica-b2",
+     "horario": "10:30"
+    },
+    {
+     "sessao": "est-i1-simulado-b3-p1",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i1-simulado-b4-p2",
+     "horario": "16:15"
+    }
+   ]
+  }
+ },
+ {
+  "id": "w05",
+  "nome": "Semana 05 · Físico: Readaptação e avaliação · Intelectual: I2 Consolidação de fundamentos",
+  "inicio": "2027-01-11",
+  "fim": "2027-01-17",
+  "semana": {
+   "seg": [
+    {
+     "sessao": "fis-w05-seg-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w05-seg-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i2-analise-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i2-teoria-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i2-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i2-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "ter": [
+    {
+     "sessao": "fis-w05-ter-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w05-ter-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i2-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i2-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i2-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i2-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qua": [
+    {
+     "sessao": "fis-w05-qua-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w05-qua-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i2-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i2-teoria-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i2-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i2-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qui": [
+    {
+     "sessao": "fis-w05-qui-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i2-teoria-b1",
+     "horario": "08:00"
+    },
+    {
+     "sessao": "est-i2-pratica-b2",
+     "horario": "10:15"
+    },
+    {
+     "sessao": "est-i2-flex-b3",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i2-revisao-b4",
+     "horario": "16:15"
+    }
+   ],
+   "sex": [
+    {
+     "sessao": "fis-w05-sex-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w05-sex-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i2-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i2-teoria-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i2-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i2-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "sab": [
+    {
+     "sessao": "fis-w05-sab-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w05-sab-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i2-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i2-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i2-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i2-pratica-b4",
+     "horario": "17:45"
+    }
+   ],
+   "dom": [
+    {
+     "sessao": "fis-w05-dom-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i2-revisao-b1",
+     "horario": "08:15"
+    },
+    {
+     "sessao": "est-i2-pratica-b2",
+     "horario": "10:30"
+    },
+    {
+     "sessao": "est-i2-pratica-b3",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i2-revisao-b4",
+     "horario": "16:15"
+    }
+   ]
+  }
+ },
+ {
+  "id": "w06",
+  "nome": "Semana 06 · Físico: Readaptação e avaliação · Intelectual: I2 Consolidação de fundamentos",
+  "inicio": "2027-01-18",
+  "fim": "2027-01-24",
+  "semana": {
+   "seg": [
+    {
+     "sessao": "fis-w06-seg-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w06-seg-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i2-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i2-teoria-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i2-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i2-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "ter": [
+    {
+     "sessao": "fis-w06-ter-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w06-ter-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i2-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i2-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i2-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i2-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qua": [
+    {
+     "sessao": "fis-w06-qua-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w06-qua-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i2-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i2-teoria-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i2-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i2-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qui": [
+    {
+     "sessao": "fis-w06-qui-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i2-teoria-b1",
+     "horario": "08:00"
+    },
+    {
+     "sessao": "est-i2-pratica-b2",
+     "horario": "10:15"
+    },
+    {
+     "sessao": "est-i2-flex-b3",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i2-revisao-b4",
+     "horario": "16:15"
+    }
+   ],
+   "sex": [
+    {
+     "sessao": "fis-w06-sex-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w06-sex-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i2-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i2-teoria-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i2-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i2-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "sab": [
+    {
+     "sessao": "fis-w06-sab-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w06-sab-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i2-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i2-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i2-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i2-pratica-b4",
+     "horario": "17:45"
+    }
+   ],
+   "dom": [
+    {
+     "sessao": "fis-w06-dom-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i2-revisao-b1",
+     "horario": "08:15"
+    },
+    {
+     "sessao": "est-i2-pratica-b2",
+     "horario": "10:30"
+    },
+    {
+     "sessao": "est-i2-simulado-b3-p1",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i2-simulado-b4-p2",
+     "horario": "16:15"
+    }
+   ]
+  }
+ },
+ {
+  "id": "w07",
+  "nome": "Semana 07 · Físico: Readaptação e avaliação · Intelectual: I2 Consolidação de fundamentos",
+  "inicio": "2027-01-25",
+  "fim": "2027-01-31",
+  "semana": {
+   "seg": [
+    {
+     "sessao": "fis-w07-seg-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w07-seg-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i2-analise-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i2-teoria-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i2-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i2-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "ter": [
+    {
+     "sessao": "fis-w07-ter-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w07-ter-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i2-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i2-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i2-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i2-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qua": [
+    {
+     "sessao": "fis-w07-qua-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w07-qua-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i2-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i2-teoria-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i2-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i2-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qui": [
+    {
+     "sessao": "fis-w07-qui-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i2-teoria-b1",
+     "horario": "08:00"
+    },
+    {
+     "sessao": "est-i2-pratica-b2",
+     "horario": "10:15"
+    },
+    {
+     "sessao": "est-i2-flex-b3",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i2-revisao-b4",
+     "horario": "16:15"
+    }
+   ],
+   "sex": [
+    {
+     "sessao": "fis-w07-sex-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w07-sex-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i2-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i2-teoria-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i2-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i2-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "sab": [
+    {
+     "sessao": "fis-w07-sab-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w07-sab-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i2-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i2-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i2-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i2-pratica-b4",
+     "horario": "17:45"
+    }
+   ],
+   "dom": [
+    {
+     "sessao": "fis-w07-dom-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i2-revisao-b1",
+     "horario": "08:15"
+    },
+    {
+     "sessao": "est-i2-pratica-b2",
+     "horario": "10:30"
+    },
+    {
+     "sessao": "est-i2-pratica-b3",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i2-revisao-b4",
+     "horario": "16:15"
+    }
+   ]
+  }
+ },
+ {
+  "id": "w08",
+  "nome": "Semana 08 · Físico: Readaptação e avaliação · Intelectual: I2 Consolidação de fundamentos",
+  "inicio": "2027-02-01",
+  "fim": "2027-02-07",
+  "semana": {
+   "seg": [
+    {
+     "sessao": "fis-w08-seg-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w08-seg-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i2-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i2-teoria-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i2-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i2-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "ter": [
+    {
+     "sessao": "fis-w08-ter-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w08-ter-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i2-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i2-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i2-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i2-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qua": [
+    {
+     "sessao": "fis-w08-qua-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w08-qua-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i2-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i2-teoria-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i2-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i2-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qui": [
+    {
+     "sessao": "fis-w08-qui-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i2-teoria-b1",
+     "horario": "08:00"
+    },
+    {
+     "sessao": "est-i2-pratica-b2",
+     "horario": "10:15"
+    },
+    {
+     "sessao": "est-i2-flex-b3",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i2-revisao-b4",
+     "horario": "16:15"
+    }
+   ],
+   "sex": [
+    {
+     "sessao": "fis-w08-sex-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w08-sex-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i2-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i2-teoria-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i2-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i2-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "sab": [
+    {
+     "sessao": "fis-w08-sab-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w08-sab-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i2-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i2-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i2-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i2-pratica-b4",
+     "horario": "17:45"
+    }
+   ],
+   "dom": [
+    {
+     "sessao": "fis-w08-dom-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i2-revisao-b1",
+     "horario": "08:15"
+    },
+    {
+     "sessao": "est-i2-pratica-b2",
+     "horario": "10:30"
+    },
+    {
+     "sessao": "est-i2-simulado-b3-p1",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i2-simulado-b4-p2",
+     "horario": "16:15"
+    }
+   ]
+  }
+ },
+ {
+  "id": "w09",
+  "nome": "Semana 09 · Físico: Base · Intelectual: I2 Consolidação de fundamentos",
+  "inicio": "2027-02-08",
+  "fim": "2027-02-14",
+  "semana": {
+   "seg": [
+    {
+     "sessao": "fis-w09-seg-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w09-seg-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i2-analise-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i2-teoria-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i2-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i2-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "ter": [
+    {
+     "sessao": "fis-w09-ter-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w09-ter-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i2-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i2-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i2-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i2-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qua": [
+    {
+     "sessao": "fis-w09-qua-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w09-qua-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i2-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i2-teoria-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i2-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i2-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qui": [
+    {
+     "sessao": "fis-w09-qui-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i2-teoria-b1",
+     "horario": "08:00"
+    },
+    {
+     "sessao": "est-i2-pratica-b2",
+     "horario": "10:15"
+    },
+    {
+     "sessao": "est-i2-flex-b3",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i2-revisao-b4",
+     "horario": "16:15"
+    }
+   ],
+   "sex": [
+    {
+     "sessao": "fis-w09-sex-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w09-sex-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i2-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i2-teoria-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i2-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i2-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "sab": [
+    {
+     "sessao": "fis-w09-sab-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w09-sab-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i2-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i2-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i2-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i2-pratica-b4",
+     "horario": "17:45"
+    }
+   ],
+   "dom": [
+    {
+     "sessao": "fis-w09-dom-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i2-revisao-b1",
+     "horario": "08:15"
+    },
+    {
+     "sessao": "est-i2-pratica-b2",
+     "horario": "10:30"
+    },
+    {
+     "sessao": "est-i2-pratica-b3",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i2-revisao-b4",
+     "horario": "16:15"
+    }
+   ]
+  }
+ },
+ {
+  "id": "w10",
+  "nome": "Semana 10 · Físico: Base · Intelectual: I2 Consolidação de fundamentos",
+  "inicio": "2027-02-15",
+  "fim": "2027-02-21",
+  "semana": {
+   "seg": [
+    {
+     "sessao": "fis-w10-seg-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w10-seg-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i2-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i2-teoria-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i2-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i2-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "ter": [
+    {
+     "sessao": "fis-w10-ter-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w10-ter-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i2-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i2-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i2-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i2-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qua": [
+    {
+     "sessao": "fis-w10-qua-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w10-qua-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i2-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i2-teoria-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i2-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i2-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qui": [
+    {
+     "sessao": "fis-w10-qui-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i2-teoria-b1",
+     "horario": "08:00"
+    },
+    {
+     "sessao": "est-i2-pratica-b2",
+     "horario": "10:15"
+    },
+    {
+     "sessao": "est-i2-flex-b3",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i2-revisao-b4",
+     "horario": "16:15"
+    }
+   ],
+   "sex": [
+    {
+     "sessao": "fis-w10-sex-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w10-sex-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i2-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i2-teoria-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i2-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i2-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "sab": [
+    {
+     "sessao": "fis-w10-sab-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w10-sab-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i2-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i2-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i2-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i2-pratica-b4",
+     "horario": "17:45"
+    }
+   ],
+   "dom": [
+    {
+     "sessao": "fis-w10-dom-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i2-revisao-b1",
+     "horario": "08:15"
+    },
+    {
+     "sessao": "est-i2-pratica-b2",
+     "horario": "10:30"
+    },
+    {
+     "sessao": "est-i2-simulado-b3-p1",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i2-simulado-b4-p2",
+     "horario": "16:15"
+    }
+   ]
+  }
+ },
+ {
+  "id": "w11",
+  "nome": "Semana 11 · Físico: Base · Intelectual: I2 Consolidação de fundamentos",
+  "inicio": "2027-02-22",
+  "fim": "2027-02-28",
+  "semana": {
+   "seg": [
+    {
+     "sessao": "fis-w11-seg-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w11-seg-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i2-analise-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i2-teoria-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i2-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i2-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "ter": [
+    {
+     "sessao": "fis-w11-ter-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w11-ter-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i2-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i2-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i2-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i2-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qua": [
+    {
+     "sessao": "fis-w11-qua-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w11-qua-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i2-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i2-teoria-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i2-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i2-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qui": [
+    {
+     "sessao": "fis-w11-qui-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i2-teoria-b1",
+     "horario": "08:00"
+    },
+    {
+     "sessao": "est-i2-pratica-b2",
+     "horario": "10:15"
+    },
+    {
+     "sessao": "est-i2-flex-b3",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i2-revisao-b4",
+     "horario": "16:15"
+    }
+   ],
+   "sex": [
+    {
+     "sessao": "fis-w11-sex-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w11-sex-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i2-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i2-teoria-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i2-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i2-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "sab": [
+    {
+     "sessao": "fis-w11-sab-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w11-sab-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i2-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i2-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i2-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i2-pratica-b4",
+     "horario": "17:45"
+    }
+   ],
+   "dom": [
+    {
+     "sessao": "fis-w11-dom-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i2-revisao-b1",
+     "horario": "08:15"
+    },
+    {
+     "sessao": "est-i2-pratica-b2",
+     "horario": "10:30"
+    },
+    {
+     "sessao": "est-i2-pratica-b3",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i2-revisao-b4",
+     "horario": "16:15"
+    }
+   ]
+  }
+ },
+ {
+  "id": "w12",
+  "nome": "Semana 12 · Físico: Base · Intelectual: I2 Consolidação de fundamentos",
+  "inicio": "2027-03-01",
+  "fim": "2027-03-07",
+  "semana": {
+   "seg": [
+    {
+     "sessao": "fis-w12-seg-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w12-seg-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i2-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i2-teoria-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i2-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i2-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "ter": [
+    {
+     "sessao": "fis-w12-ter-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w12-ter-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i2-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i2-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i2-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i2-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qua": [
+    {
+     "sessao": "fis-w12-qua-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w12-qua-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i2-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i2-teoria-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i2-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i2-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qui": [
+    {
+     "sessao": "fis-w12-qui-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i2-teoria-b1",
+     "horario": "08:00"
+    },
+    {
+     "sessao": "est-i2-pratica-b2",
+     "horario": "10:15"
+    },
+    {
+     "sessao": "est-i2-flex-b3",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i2-revisao-b4",
+     "horario": "16:15"
+    }
+   ],
+   "sex": [
+    {
+     "sessao": "fis-w12-sex-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w12-sex-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i2-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i2-teoria-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i2-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i2-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "sab": [
+    {
+     "sessao": "fis-w12-sab-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w12-sab-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i2-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i2-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i2-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i2-pratica-b4",
+     "horario": "17:45"
+    }
+   ],
+   "dom": [
+    {
+     "sessao": "fis-w12-dom-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i2-revisao-b1",
+     "horario": "08:15"
+    },
+    {
+     "sessao": "est-i2-pratica-b2",
+     "horario": "10:30"
+    },
+    {
+     "sessao": "est-i2-simulado-b3-p1",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i2-simulado-b4-p2",
+     "horario": "16:15"
+    }
+   ]
+  }
+ },
+ {
+  "id": "w13",
+  "nome": "Semana 13 · Físico: Base · Intelectual: I2 Consolidação de fundamentos",
+  "inicio": "2027-03-08",
+  "fim": "2027-03-14",
+  "semana": {
+   "seg": [
+    {
+     "sessao": "fis-w13-seg-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w13-seg-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i2-analise-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i2-teoria-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i2-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i2-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "ter": [
+    {
+     "sessao": "fis-w13-ter-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w13-ter-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i2-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i2-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i2-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i2-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qua": [
+    {
+     "sessao": "fis-w13-qua-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w13-qua-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i2-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i2-teoria-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i2-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i2-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qui": [
+    {
+     "sessao": "fis-w13-qui-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i2-teoria-b1",
+     "horario": "08:00"
+    },
+    {
+     "sessao": "est-i2-pratica-b2",
+     "horario": "10:15"
+    },
+    {
+     "sessao": "est-i2-flex-b3",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i2-revisao-b4",
+     "horario": "16:15"
+    }
+   ],
+   "sex": [
+    {
+     "sessao": "fis-w13-sex-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w13-sex-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i2-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i2-teoria-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i2-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i2-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "sab": [
+    {
+     "sessao": "fis-w13-sab-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w13-sab-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i2-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i2-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i2-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i2-pratica-b4",
+     "horario": "17:45"
+    }
+   ],
+   "dom": [
+    {
+     "sessao": "fis-w13-dom-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i2-revisao-b1",
+     "horario": "08:15"
+    },
+    {
+     "sessao": "est-i2-pratica-b2",
+     "horario": "10:30"
+    },
+    {
+     "sessao": "est-i2-pratica-b3",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i2-revisao-b4",
+     "horario": "16:15"
+    }
+   ]
+  }
+ },
+ {
+  "id": "w14",
+  "nome": "Semana 14 · Físico: Base · Intelectual: I2 Consolidação de fundamentos",
+  "inicio": "2027-03-15",
+  "fim": "2027-03-21",
+  "semana": {
+   "seg": [
+    {
+     "sessao": "fis-w14-seg-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w14-seg-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i2-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i2-teoria-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i2-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i2-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "ter": [
+    {
+     "sessao": "fis-w14-ter-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w14-ter-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i2-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i2-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i2-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i2-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qua": [
+    {
+     "sessao": "fis-w14-qua-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w14-qua-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i2-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i2-teoria-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i2-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i2-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qui": [
+    {
+     "sessao": "fis-w14-qui-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i2-teoria-b1",
+     "horario": "08:00"
+    },
+    {
+     "sessao": "est-i2-pratica-b2",
+     "horario": "10:15"
+    },
+    {
+     "sessao": "est-i2-flex-b3",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i2-revisao-b4",
+     "horario": "16:15"
+    }
+   ],
+   "sex": [
+    {
+     "sessao": "fis-w14-sex-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w14-sex-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i2-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i2-teoria-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i2-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i2-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "sab": [
+    {
+     "sessao": "fis-w14-sab-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w14-sab-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i2-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i2-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i2-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i2-pratica-b4",
+     "horario": "17:45"
+    }
+   ],
+   "dom": [
+    {
+     "sessao": "fis-w14-dom-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i2-revisao-b1",
+     "horario": "08:15"
+    },
+    {
+     "sessao": "est-i2-pratica-b2",
+     "horario": "10:30"
+    },
+    {
+     "sessao": "est-i2-simulado-b3-p1",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i2-simulado-b4-p2",
+     "horario": "16:15"
+    }
+   ]
+  }
+ },
+ {
+  "id": "w15",
+  "nome": "Semana 15 · Físico: Base · Intelectual: I2 Consolidação de fundamentos",
+  "inicio": "2027-03-22",
+  "fim": "2027-03-28",
+  "semana": {
+   "seg": [
+    {
+     "sessao": "fis-w15-seg-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w15-seg-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i2-analise-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i2-teoria-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i2-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i2-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "ter": [
+    {
+     "sessao": "fis-w15-ter-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "fis-w15-ter-2",
+     "horario": "05:53"
+    },
+    {
+     "sessao": "mus-w15-ter-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i2-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i2-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i2-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i2-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qua": [
+    {
+     "sessao": "fis-w15-qua-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w15-qua-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i2-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i2-teoria-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i2-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i2-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qui": [
+    {
+     "sessao": "fis-w15-qui-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i2-teoria-b1",
+     "horario": "08:00"
+    },
+    {
+     "sessao": "est-i2-pratica-b2",
+     "horario": "10:15"
+    },
+    {
+     "sessao": "est-i2-flex-b3",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i2-revisao-b4",
+     "horario": "16:15"
+    }
+   ],
+   "sex": [
+    {
+     "sessao": "fis-w15-sex-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w15-sex-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i2-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i2-teoria-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i2-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i2-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "sab": [
+    {
+     "sessao": "fis-w15-sab-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w15-sab-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i2-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i2-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i2-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i2-pratica-b4",
+     "horario": "17:45"
+    }
+   ],
+   "dom": [
+    {
+     "sessao": "fis-w15-dom-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i2-revisao-b1",
+     "horario": "08:15"
+    },
+    {
+     "sessao": "est-i2-pratica-b2",
+     "horario": "10:30"
+    },
+    {
+     "sessao": "est-i2-pratica-b3",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i2-revisao-b4",
+     "horario": "16:15"
+    }
+   ]
+  }
+ },
+ {
+  "id": "w16",
+  "nome": "Semana 16 · Físico: Base · Intelectual: I2 Consolidação de fundamentos",
+  "inicio": "2027-03-29",
+  "fim": "2027-04-04",
+  "semana": {
+   "seg": [
+    {
+     "sessao": "fis-w16-seg-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w16-seg-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i2-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i2-teoria-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i2-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i2-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "ter": [
+    {
+     "sessao": "fis-w16-ter-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "fis-w16-ter-2",
+     "horario": "05:50"
+    },
+    {
+     "sessao": "mus-w16-ter-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i2-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i2-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i2-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i2-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qua": [
+    {
+     "sessao": "fis-w16-qua-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w16-qua-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i2-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i2-teoria-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i2-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i2-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qui": [
+    {
+     "sessao": "fis-w16-qui-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i2-teoria-b1",
+     "horario": "08:00"
+    },
+    {
+     "sessao": "est-i2-pratica-b2",
+     "horario": "10:15"
+    },
+    {
+     "sessao": "est-i2-flex-b3",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i2-revisao-b4",
+     "horario": "16:15"
+    }
+   ],
+   "sex": [
+    {
+     "sessao": "fis-w16-sex-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w16-sex-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i2-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i2-teoria-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i2-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i2-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "sab": [
+    {
+     "sessao": "fis-w16-sab-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w16-sab-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i2-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i2-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i2-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i2-pratica-b4",
+     "horario": "17:45"
+    }
+   ],
+   "dom": [
+    {
+     "sessao": "fis-w16-dom-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i2-revisao-b1",
+     "horario": "08:15"
+    },
+    {
+     "sessao": "est-i2-pratica-b2",
+     "horario": "10:30"
+    },
+    {
+     "sessao": "est-i2-simulado-b3-p1",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i2-simulado-b4-p2",
+     "horario": "16:15"
+    }
+   ]
+  }
+ },
+ {
+  "id": "w17",
+  "nome": "Semana 17 · Físico: Base · Intelectual: I3 Aprofundamento e prática",
+  "inicio": "2027-04-05",
+  "fim": "2027-04-11",
+  "semana": {
+   "seg": [
+    {
+     "sessao": "fis-w17-seg-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w17-seg-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i3-analise-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i3-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i3-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i3-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "ter": [
+    {
+     "sessao": "fis-w17-ter-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "fis-w17-ter-2",
+     "horario": "05:56"
+    },
+    {
+     "sessao": "mus-w17-ter-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i3-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i3-teoria-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i3-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i3-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qua": [
+    {
+     "sessao": "fis-w17-qua-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w17-qua-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i3-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i3-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i3-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i3-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qui": [
+    {
+     "sessao": "fis-w17-qui-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i3-teoria-b1",
+     "horario": "08:00"
+    },
+    {
+     "sessao": "est-i3-pratica-b2",
+     "horario": "10:15"
+    },
+    {
+     "sessao": "est-i3-flex-b3",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i3-revisao-b4",
+     "horario": "16:15"
+    }
+   ],
+   "sex": [
+    {
+     "sessao": "fis-w17-sex-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w17-sex-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i3-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i3-teoria-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i3-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i3-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "sab": [
+    {
+     "sessao": "fis-w17-sab-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w17-sab-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i3-pratica-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i3-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i3-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i3-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "dom": [
+    {
+     "sessao": "fis-w17-dom-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i3-revisao-b1",
+     "horario": "08:15"
+    },
+    {
+     "sessao": "est-i3-pratica-b2",
+     "horario": "10:30"
+    },
+    {
+     "sessao": "est-i3-simulado-b3-p1",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i3-simulado-b4-p2",
+     "horario": "16:15"
+    }
+   ]
+  }
+ },
+ {
+  "id": "w18",
+  "nome": "Semana 18 · Físico: Base · Intelectual: I3 Aprofundamento e prática",
+  "inicio": "2027-04-12",
+  "fim": "2027-04-18",
+  "semana": {
+   "seg": [
+    {
+     "sessao": "fis-w18-seg-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w18-seg-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i3-analise-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i3-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i3-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i3-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "ter": [
+    {
+     "sessao": "fis-w18-ter-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "fis-w18-ter-2",
+     "horario": "05:58"
+    },
+    {
+     "sessao": "mus-w18-ter-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i3-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i3-teoria-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i3-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i3-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qua": [
+    {
+     "sessao": "fis-w18-qua-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w18-qua-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i3-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i3-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i3-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i3-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qui": [
+    {
+     "sessao": "fis-w18-qui-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i3-teoria-b1",
+     "horario": "08:00"
+    },
+    {
+     "sessao": "est-i3-pratica-b2",
+     "horario": "10:15"
+    },
+    {
+     "sessao": "est-i3-flex-b3",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i3-revisao-b4",
+     "horario": "16:15"
+    }
+   ],
+   "sex": [
+    {
+     "sessao": "fis-w18-sex-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w18-sex-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i3-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i3-teoria-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i3-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i3-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "sab": [
+    {
+     "sessao": "fis-w18-sab-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w18-sab-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i3-pratica-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i3-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i3-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i3-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "dom": [
+    {
+     "sessao": "fis-w18-dom-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i3-revisao-b1",
+     "horario": "08:15"
+    },
+    {
+     "sessao": "est-i3-pratica-b2",
+     "horario": "10:30"
+    },
+    {
+     "sessao": "est-i3-simulado-b3-p1",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i3-simulado-b4-p2",
+     "horario": "16:15"
+    }
+   ]
+  }
+ },
+ {
+  "id": "w19",
+  "nome": "Semana 19 · Físico: Base · Intelectual: I3 Aprofundamento e prática",
+  "inicio": "2027-04-19",
+  "fim": "2027-04-25",
+  "semana": {
+   "seg": [
+    {
+     "sessao": "fis-w19-seg-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w19-seg-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i3-analise-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i3-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i3-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i3-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "ter": [
+    {
+     "sessao": "fis-w19-ter-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "fis-w19-ter-2",
+     "horario": "06:00"
+    },
+    {
+     "sessao": "mus-w19-ter-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i3-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i3-teoria-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i3-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i3-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qua": [
+    {
+     "sessao": "fis-w19-qua-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w19-qua-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i3-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i3-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i3-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i3-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qui": [
+    {
+     "sessao": "fis-w19-qui-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i3-teoria-b1",
+     "horario": "08:00"
+    },
+    {
+     "sessao": "est-i3-pratica-b2",
+     "horario": "10:15"
+    },
+    {
+     "sessao": "est-i3-flex-b3",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i3-revisao-b4",
+     "horario": "16:15"
+    }
+   ],
+   "sex": [
+    {
+     "sessao": "fis-w19-sex-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w19-sex-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i3-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i3-teoria-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i3-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i3-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "sab": [
+    {
+     "sessao": "fis-w19-sab-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w19-sab-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i3-pratica-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i3-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i3-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i3-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "dom": [
+    {
+     "sessao": "fis-w19-dom-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i3-revisao-b1",
+     "horario": "08:15"
+    },
+    {
+     "sessao": "est-i3-pratica-b2",
+     "horario": "10:30"
+    },
+    {
+     "sessao": "est-i3-simulado-b3-p1",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i3-simulado-b4-p2",
+     "horario": "16:15"
+    }
+   ]
+  }
+ },
+ {
+  "id": "w20",
+  "nome": "Semana 20 · Físico: Base · Intelectual: I3 Aprofundamento e prática",
+  "inicio": "2027-04-26",
+  "fim": "2027-05-02",
+  "semana": {
+   "seg": [
+    {
+     "sessao": "fis-w20-seg-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w20-seg-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i3-analise-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i3-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i3-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i3-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "ter": [
+    {
+     "sessao": "fis-w20-ter-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "fis-w20-ter-2",
+     "horario": "05:53"
+    },
+    {
+     "sessao": "mus-w20-ter-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i3-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i3-teoria-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i3-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i3-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qua": [
+    {
+     "sessao": "fis-w20-qua-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w20-qua-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i3-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i3-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i3-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i3-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qui": [
+    {
+     "sessao": "fis-w20-qui-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i3-teoria-b1",
+     "horario": "08:00"
+    },
+    {
+     "sessao": "est-i3-pratica-b2",
+     "horario": "10:15"
+    },
+    {
+     "sessao": "est-i3-simulado-b3-p1",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i3-simulado-b4-p2",
+     "horario": "16:15"
+    }
+   ],
+   "sex": [
+    {
+     "sessao": "fis-w20-sex-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w20-sex-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i3-analise-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i3-teoria-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i3-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i3-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "sab": [
+    {
+     "sessao": "fis-w20-sab-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w20-sab-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i3-pratica-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i3-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i3-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i3-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "dom": [
+    {
+     "sessao": "fis-w20-dom-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i3-revisao-b1",
+     "horario": "08:15"
+    },
+    {
+     "sessao": "est-i3-pratica-b2",
+     "horario": "10:30"
+    },
+    {
+     "sessao": "est-i3-simulado-b3-p1",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i3-simulado-b4-p2",
+     "horario": "16:15"
+    }
+   ]
+  }
+ },
+ {
+  "id": "w21",
+  "nome": "Semana 21 · Físico: Desenvolvimento · Intelectual: I3 Aprofundamento e prática",
+  "inicio": "2027-05-03",
+  "fim": "2027-05-09",
+  "semana": {
+   "seg": [
+    {
+     "sessao": "fis-w21-seg-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w21-seg-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i3-analise-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i3-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i3-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i3-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "ter": [
+    {
+     "sessao": "fis-w21-ter-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "fis-w21-ter-2",
+     "horario": "06:16"
+    },
+    {
+     "sessao": "mus-w21-ter-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i3-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i3-teoria-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i3-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i3-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qua": [
+    {
+     "sessao": "fis-w21-qua-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w21-qua-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i3-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i3-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i3-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i3-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qui": [
+    {
+     "sessao": "fis-w21-qui-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i3-teoria-b1",
+     "horario": "08:00"
+    },
+    {
+     "sessao": "est-i3-pratica-b2",
+     "horario": "10:15"
+    },
+    {
+     "sessao": "est-i3-flex-b3",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i3-revisao-b4",
+     "horario": "16:15"
+    }
+   ],
+   "sex": [
+    {
+     "sessao": "fis-w21-sex-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w21-sex-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i3-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i3-teoria-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i3-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i3-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "sab": [
+    {
+     "sessao": "fis-w21-sab-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w21-sab-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i3-pratica-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i3-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i3-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i3-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "dom": [
+    {
+     "sessao": "fis-w21-dom-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i3-revisao-b1",
+     "horario": "08:15"
+    },
+    {
+     "sessao": "est-i3-pratica-b2",
+     "horario": "10:30"
+    },
+    {
+     "sessao": "est-i3-simulado-b3-p1",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i3-simulado-b4-p2",
+     "horario": "16:15"
+    }
+   ]
+  }
+ },
+ {
+  "id": "w22",
+  "nome": "Semana 22 · Físico: Desenvolvimento · Intelectual: I3 Aprofundamento e prática",
+  "inicio": "2027-05-10",
+  "fim": "2027-05-16",
+  "semana": {
+   "seg": [
+    {
+     "sessao": "fis-w22-seg-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w22-seg-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i3-analise-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i3-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i3-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i3-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "ter": [
+    {
+     "sessao": "fis-w22-ter-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "fis-w22-ter-2",
+     "horario": "06:20"
+    },
+    {
+     "sessao": "mus-w22-ter-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i3-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i3-teoria-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i3-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i3-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qua": [
+    {
+     "sessao": "fis-w22-qua-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w22-qua-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i3-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i3-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i3-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i3-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qui": [
+    {
+     "sessao": "fis-w22-qui-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i3-teoria-b1",
+     "horario": "08:00"
+    },
+    {
+     "sessao": "est-i3-pratica-b2",
+     "horario": "10:15"
+    },
+    {
+     "sessao": "est-i3-flex-b3",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i3-revisao-b4",
+     "horario": "16:15"
+    }
+   ],
+   "sex": [
+    {
+     "sessao": "fis-w22-sex-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w22-sex-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i3-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i3-teoria-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i3-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i3-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "sab": [
+    {
+     "sessao": "fis-w22-sab-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w22-sab-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i3-pratica-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i3-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i3-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i3-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "dom": [
+    {
+     "sessao": "fis-w22-dom-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i3-revisao-b1",
+     "horario": "08:15"
+    },
+    {
+     "sessao": "est-i3-pratica-b2",
+     "horario": "10:30"
+    },
+    {
+     "sessao": "est-i3-simulado-b3-p1",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i3-simulado-b4-p2",
+     "horario": "16:15"
+    }
+   ]
+  }
+ },
+ {
+  "id": "w23",
+  "nome": "Semana 23 · Físico: Desenvolvimento · Intelectual: I3 Aprofundamento e prática",
+  "inicio": "2027-05-17",
+  "fim": "2027-05-23",
+  "semana": {
+   "seg": [
+    {
+     "sessao": "fis-w23-seg-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w23-seg-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i3-analise-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i3-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i3-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i3-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "ter": [
+    {
+     "sessao": "fis-w23-ter-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "fis-w23-ter-2",
+     "horario": "06:21"
+    },
+    {
+     "sessao": "mus-w23-ter-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i3-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i3-teoria-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i3-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i3-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qua": [
+    {
+     "sessao": "fis-w23-qua-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w23-qua-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i3-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i3-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i3-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i3-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qui": [
+    {
+     "sessao": "fis-w23-qui-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i3-teoria-b1",
+     "horario": "08:00"
+    },
+    {
+     "sessao": "est-i3-pratica-b2",
+     "horario": "10:15"
+    },
+    {
+     "sessao": "est-i3-flex-b3",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i3-revisao-b4",
+     "horario": "16:15"
+    }
+   ],
+   "sex": [
+    {
+     "sessao": "fis-w23-sex-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w23-sex-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i3-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i3-teoria-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i3-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i3-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "sab": [
+    {
+     "sessao": "fis-w23-sab-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w23-sab-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i3-pratica-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i3-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i3-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i3-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "dom": [
+    {
+     "sessao": "fis-w23-dom-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i3-revisao-b1",
+     "horario": "08:15"
+    },
+    {
+     "sessao": "est-i3-pratica-b2",
+     "horario": "10:30"
+    },
+    {
+     "sessao": "est-i3-simulado-b3-p1",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i3-simulado-b4-p2",
+     "horario": "16:15"
+    }
+   ]
+  }
+ },
+ {
+  "id": "w24",
+  "nome": "Semana 24 · Físico: Desenvolvimento · Intelectual: I3 Aprofundamento e prática",
+  "inicio": "2027-05-24",
+  "fim": "2027-05-30",
+  "semana": {
+   "seg": [
+    {
+     "sessao": "fis-w24-seg-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w24-seg-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i3-analise-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i3-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i3-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i3-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "ter": [
+    {
+     "sessao": "fis-w24-ter-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w24-ter-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i3-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i3-teoria-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i3-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i3-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qua": [
+    {
+     "sessao": "fis-w24-qua-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w24-qua-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i3-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i3-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i3-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i3-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qui": [
+    {
+     "sessao": "fis-w24-qui-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i3-teoria-b1",
+     "horario": "08:00"
+    },
+    {
+     "sessao": "est-i3-pratica-b2",
+     "horario": "10:15"
+    },
+    {
+     "sessao": "est-i3-simulado-b3-p1",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i3-simulado-b4-p2",
+     "horario": "16:15"
+    }
+   ],
+   "sex": [
+    {
+     "sessao": "fis-w24-sex-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w24-sex-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i3-analise-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i3-teoria-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i3-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i3-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "sab": [
+    {
+     "sessao": "fis-w24-sab-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w24-sab-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i3-pratica-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i3-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i3-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i3-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "dom": [
+    {
+     "sessao": "fis-w24-dom-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i3-revisao-b1",
+     "horario": "08:15"
+    },
+    {
+     "sessao": "est-i3-pratica-b2",
+     "horario": "10:30"
+    },
+    {
+     "sessao": "est-i3-simulado-b3-p1",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i3-simulado-b4-p2",
+     "horario": "16:15"
+    }
+   ]
+  }
+ },
+ {
+  "id": "w25",
+  "nome": "Semana 25 · Físico: Desenvolvimento · Intelectual: I3 Aprofundamento e prática",
+  "inicio": "2027-05-31",
+  "fim": "2027-06-06",
+  "semana": {
+   "seg": [
+    {
+     "sessao": "fis-w25-seg-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w25-seg-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i3-analise-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i3-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i3-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i3-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "ter": [
+    {
+     "sessao": "fis-w25-ter-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "fis-w25-ter-2",
+     "horario": "06:19"
+    },
+    {
+     "sessao": "mus-w25-ter-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i3-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i3-teoria-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i3-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i3-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qua": [
+    {
+     "sessao": "fis-w25-qua-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w25-qua-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i3-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i3-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i3-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i3-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qui": [
+    {
+     "sessao": "fis-w25-qui-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i3-teoria-b1",
+     "horario": "08:00"
+    },
+    {
+     "sessao": "est-i3-pratica-b2",
+     "horario": "10:15"
+    },
+    {
+     "sessao": "est-i3-flex-b3",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i3-revisao-b4",
+     "horario": "16:15"
+    }
+   ],
+   "sex": [
+    {
+     "sessao": "fis-w25-sex-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w25-sex-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i3-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i3-teoria-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i3-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i3-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "sab": [
+    {
+     "sessao": "fis-w25-sab-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w25-sab-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i3-pratica-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i3-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i3-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i3-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "dom": [
+    {
+     "sessao": "fis-w25-dom-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i3-revisao-b1",
+     "horario": "08:15"
+    },
+    {
+     "sessao": "est-i3-pratica-b2",
+     "horario": "10:30"
+    },
+    {
+     "sessao": "est-i3-simulado-b3-p1",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i3-simulado-b4-p2",
+     "horario": "16:15"
+    }
+   ]
+  }
+ },
+ {
+  "id": "w26",
+  "nome": "Semana 26 · Físico: Desenvolvimento · Intelectual: I3 Aprofundamento e prática",
+  "inicio": "2027-06-07",
+  "fim": "2027-06-13",
+  "semana": {
+   "seg": [
+    {
+     "sessao": "fis-w26-seg-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w26-seg-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i3-analise-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i3-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i3-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i3-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "ter": [
+    {
+     "sessao": "fis-w26-ter-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "fis-w26-ter-2",
+     "horario": "06:26"
+    },
+    {
+     "sessao": "mus-w26-ter-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i3-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i3-teoria-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i3-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i3-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qua": [
+    {
+     "sessao": "fis-w26-qua-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w26-qua-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i3-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i3-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i3-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i3-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qui": [
+    {
+     "sessao": "fis-w26-qui-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i3-teoria-b1",
+     "horario": "08:00"
+    },
+    {
+     "sessao": "est-i3-pratica-b2",
+     "horario": "10:15"
+    },
+    {
+     "sessao": "est-i3-flex-b3",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i3-revisao-b4",
+     "horario": "16:15"
+    }
+   ],
+   "sex": [
+    {
+     "sessao": "fis-w26-sex-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w26-sex-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i3-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i3-teoria-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i3-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i3-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "sab": [
+    {
+     "sessao": "fis-w26-sab-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w26-sab-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i3-pratica-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i3-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i3-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i3-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "dom": [
+    {
+     "sessao": "fis-w26-dom-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i3-revisao-b1",
+     "horario": "08:15"
+    },
+    {
+     "sessao": "est-i3-pratica-b2",
+     "horario": "10:30"
+    },
+    {
+     "sessao": "est-i3-simulado-b3-p1",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i3-simulado-b4-p2",
+     "horario": "16:15"
+    }
+   ]
+  }
+ },
+ {
+  "id": "w27",
+  "nome": "Semana 27 · Físico: Desenvolvimento · Intelectual: I3 Aprofundamento e prática",
+  "inicio": "2027-06-14",
+  "fim": "2027-06-20",
+  "semana": {
+   "seg": [
+    {
+     "sessao": "fis-w27-seg-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w27-seg-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i3-analise-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i3-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i3-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i3-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "ter": [
+    {
+     "sessao": "fis-w27-ter-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "fis-w27-ter-2",
+     "horario": "06:32"
+    },
+    {
+     "sessao": "mus-w27-ter-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i3-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i3-teoria-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i3-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i3-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qua": [
+    {
+     "sessao": "fis-w27-qua-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w27-qua-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i3-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i3-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i3-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i3-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qui": [
+    {
+     "sessao": "fis-w27-qui-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i3-teoria-b1",
+     "horario": "08:00"
+    },
+    {
+     "sessao": "est-i3-pratica-b2",
+     "horario": "10:15"
+    },
+    {
+     "sessao": "est-i3-flex-b3",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i3-revisao-b4",
+     "horario": "16:15"
+    }
+   ],
+   "sex": [
+    {
+     "sessao": "fis-w27-sex-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w27-sex-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i3-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i3-teoria-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i3-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i3-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "sab": [
+    {
+     "sessao": "fis-w27-sab-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w27-sab-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i3-pratica-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i3-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i3-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i3-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "dom": [
+    {
+     "sessao": "fis-w27-dom-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i3-revisao-b1",
+     "horario": "08:15"
+    },
+    {
+     "sessao": "est-i3-pratica-b2",
+     "horario": "10:30"
+    },
+    {
+     "sessao": "est-i3-simulado-b3-p1",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i3-simulado-b4-p2",
+     "horario": "16:15"
+    }
+   ]
+  }
+ },
+ {
+  "id": "w28",
+  "nome": "Semana 28 · Físico: Desenvolvimento · Intelectual: I3 Aprofundamento e prática",
+  "inicio": "2027-06-21",
+  "fim": "2027-06-27",
+  "semana": {
+   "seg": [
+    {
+     "sessao": "fis-w28-seg-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w28-seg-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i3-analise-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i3-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i3-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i3-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "ter": [
+    {
+     "sessao": "fis-w28-ter-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w28-ter-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i3-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i3-teoria-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i3-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i3-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qua": [
+    {
+     "sessao": "fis-w28-qua-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w28-qua-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "mus-w28-qua-2",
+     "horario": "14:05"
+    },
+    {
+     "sessao": "est-i3-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i3-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i3-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i3-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qui": [
+    {
+     "sessao": "fis-w28-qui-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i3-teoria-b1",
+     "horario": "08:00"
+    },
+    {
+     "sessao": "est-i3-pratica-b2",
+     "horario": "10:15"
+    },
+    {
+     "sessao": "est-i3-simulado-b3-p1",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i3-simulado-b4-p2",
+     "horario": "16:15"
+    }
+   ],
+   "sex": [
+    {
+     "sessao": "fis-w28-sex-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w28-sex-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "mus-w28-sex-2",
+     "horario": "14:05"
+    },
+    {
+     "sessao": "est-i3-analise-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i3-teoria-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i3-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i3-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "sab": [
+    {
+     "sessao": "fis-w28-sab-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w28-sab-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "mus-w28-sab-2",
+     "horario": "14:05"
+    },
+    {
+     "sessao": "est-i3-pratica-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i3-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i3-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i3-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "dom": [
+    {
+     "sessao": "fis-w28-dom-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i3-revisao-b1",
+     "horario": "08:15"
+    },
+    {
+     "sessao": "est-i3-pratica-b2",
+     "horario": "10:30"
+    },
+    {
+     "sessao": "est-i3-simulado-b3-p1",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i3-simulado-b4-p2",
+     "horario": "16:15"
+    }
+   ]
+  }
+ },
+ {
+  "id": "w29",
+  "nome": "Semana 29 · Físico: Desenvolvimento · Intelectual: I4 Especificidade e simulados",
+  "inicio": "2027-06-28",
+  "fim": "2027-07-04",
+  "semana": {
+   "seg": [
+    {
+     "sessao": "fis-w29-seg-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w29-seg-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i4-analise-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i4-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i4-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i4-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "ter": [
+    {
+     "sessao": "fis-w29-ter-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "fis-w29-ter-2",
+     "horario": "06:23"
+    },
+    {
+     "sessao": "mus-w29-ter-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i4-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i4-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i4-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i4-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qua": [
+    {
+     "sessao": "fis-w29-qua-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w29-qua-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i4-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i4-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i4-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i4-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qui": [
+    {
+     "sessao": "fis-w29-qui-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i4-simulado-b1-p1",
+     "horario": "08:00"
+    },
+    {
+     "sessao": "est-i4-simulado-b2-p2",
+     "horario": "10:15"
+    },
+    {
+     "sessao": "est-i4-analise-b3",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i4-revisao-b4",
+     "horario": "16:15"
+    }
+   ],
+   "sex": [
+    {
+     "sessao": "fis-w29-sex-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w29-sex-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i4-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i4-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i4-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i4-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "sab": [
+    {
+     "sessao": "fis-w29-sab-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w29-sab-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i4-pratica-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i4-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i4-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i4-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "dom": [
+    {
+     "sessao": "fis-w29-dom-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i4-revisao-b1",
+     "horario": "08:15"
+    },
+    {
+     "sessao": "est-i4-pratica-b2",
+     "horario": "10:30"
+    },
+    {
+     "sessao": "est-i4-simulado-b3-p1",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i4-simulado-b4-p2",
+     "horario": "16:15"
+    }
+   ]
+  }
+ },
+ {
+  "id": "w30",
+  "nome": "Semana 30 · Físico: Desenvolvimento · Intelectual: I4 Especificidade e simulados",
+  "inicio": "2027-07-05",
+  "fim": "2027-07-11",
+  "semana": {
+   "seg": [
+    {
+     "sessao": "fis-w30-seg-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w30-seg-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i4-analise-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i4-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i4-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i4-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "ter": [
+    {
+     "sessao": "fis-w30-ter-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "fis-w30-ter-2",
+     "horario": "06:19"
+    },
+    {
+     "sessao": "mus-w30-ter-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i4-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i4-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i4-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i4-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qua": [
+    {
+     "sessao": "fis-w30-qua-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w30-qua-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i4-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i4-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i4-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i4-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qui": [
+    {
+     "sessao": "fis-w30-qui-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i4-simulado-b1-p1",
+     "horario": "08:00"
+    },
+    {
+     "sessao": "est-i4-simulado-b2-p2",
+     "horario": "10:15"
+    },
+    {
+     "sessao": "est-i4-analise-b3",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i4-revisao-b4",
+     "horario": "16:15"
+    }
+   ],
+   "sex": [
+    {
+     "sessao": "fis-w30-sex-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w30-sex-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i4-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i4-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i4-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i4-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "sab": [
+    {
+     "sessao": "fis-w30-sab-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w30-sab-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i4-pratica-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i4-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i4-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i4-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "dom": [
+    {
+     "sessao": "fis-w30-dom-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i4-revisao-b1",
+     "horario": "08:15"
+    },
+    {
+     "sessao": "est-i4-pratica-b2",
+     "horario": "10:30"
+    },
+    {
+     "sessao": "est-i4-simulado-b3-p1",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i4-simulado-b4-p2",
+     "horario": "16:15"
+    }
+   ]
+  }
+ },
+ {
+  "id": "w31",
+  "nome": "Semana 31 · Físico: Desenvolvimento · Intelectual: I4 Especificidade e simulados",
+  "inicio": "2027-07-12",
+  "fim": "2027-07-18",
+  "semana": {
+   "seg": [
+    {
+     "sessao": "fis-w31-seg-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w31-seg-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i4-analise-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i4-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i4-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i4-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "ter": [
+    {
+     "sessao": "fis-w31-ter-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "fis-w31-ter-2",
+     "horario": "06:27"
+    },
+    {
+     "sessao": "mus-w31-ter-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i4-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i4-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i4-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i4-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qua": [
+    {
+     "sessao": "fis-w31-qua-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w31-qua-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i4-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i4-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i4-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i4-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qui": [
+    {
+     "sessao": "fis-w31-qui-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i4-simulado-b1-p1",
+     "horario": "08:00"
+    },
+    {
+     "sessao": "est-i4-simulado-b2-p2",
+     "horario": "10:15"
+    },
+    {
+     "sessao": "est-i4-analise-b3",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i4-revisao-b4",
+     "horario": "16:15"
+    }
+   ],
+   "sex": [
+    {
+     "sessao": "fis-w31-sex-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w31-sex-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i4-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i4-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i4-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i4-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "sab": [
+    {
+     "sessao": "fis-w31-sab-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w31-sab-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i4-pratica-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i4-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i4-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i4-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "dom": [
+    {
+     "sessao": "fis-w31-dom-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i4-revisao-b1",
+     "horario": "08:15"
+    },
+    {
+     "sessao": "est-i4-pratica-b2",
+     "horario": "10:30"
+    },
+    {
+     "sessao": "est-i4-simulado-b3-p1",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i4-simulado-b4-p2",
+     "horario": "16:15"
+    }
+   ]
+  }
+ },
+ {
+  "id": "w32",
+  "nome": "Semana 32 · Físico: Desenvolvimento · Intelectual: I4 Especificidade e simulados",
+  "inicio": "2027-07-19",
+  "fim": "2027-07-25",
+  "semana": {
+   "seg": [
+    {
+     "sessao": "fis-w32-seg-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w32-seg-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i4-analise-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i4-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i4-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i4-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "ter": [
+    {
+     "sessao": "fis-w32-ter-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w32-ter-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i4-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i4-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i4-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i4-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qua": [
+    {
+     "sessao": "fis-w32-qua-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w32-qua-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i4-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i4-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i4-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i4-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qui": [
+    {
+     "sessao": "fis-w32-qui-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i4-simulado-b1-p1",
+     "horario": "08:00"
+    },
+    {
+     "sessao": "est-i4-simulado-b2-p2",
+     "horario": "10:15"
+    },
+    {
+     "sessao": "est-i4-analise-b3",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i4-revisao-b4",
+     "horario": "16:15"
+    }
+   ],
+   "sex": [
+    {
+     "sessao": "fis-w32-sex-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w32-sex-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i4-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i4-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i4-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i4-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "sab": [
+    {
+     "sessao": "fis-w32-sab-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w32-sab-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i4-simulado-b1-p1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i4-simulado-b2-p2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i4-analise-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i4-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "dom": [
+    {
+     "sessao": "fis-w32-dom-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i4-revisao-b1",
+     "horario": "08:15"
+    },
+    {
+     "sessao": "est-i4-pratica-b2",
+     "horario": "10:30"
+    },
+    {
+     "sessao": "est-i4-simulado-b3-p1",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i4-simulado-b4-p2",
+     "horario": "16:15"
+    }
+   ]
+  }
+ },
+ {
+  "id": "w33",
+  "nome": "Semana 33 · Físico: Desenvolvimento · Intelectual: I4 Especificidade e simulados",
+  "inicio": "2027-07-26",
+  "fim": "2027-08-01",
+  "semana": {
+   "seg": [
+    {
+     "sessao": "fis-w33-seg-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w33-seg-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i4-analise-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i4-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i4-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i4-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "ter": [
+    {
+     "sessao": "fis-w33-ter-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "fis-w33-ter-2",
+     "horario": "06:26"
+    },
+    {
+     "sessao": "mus-w33-ter-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i4-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i4-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i4-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i4-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qua": [
+    {
+     "sessao": "fis-w33-qua-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w33-qua-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i4-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i4-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i4-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i4-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qui": [
+    {
+     "sessao": "fis-w33-qui-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i4-simulado-b1-p1",
+     "horario": "08:00"
+    },
+    {
+     "sessao": "est-i4-simulado-b2-p2",
+     "horario": "10:15"
+    },
+    {
+     "sessao": "est-i4-analise-b3",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i4-revisao-b4",
+     "horario": "16:15"
+    }
+   ],
+   "sex": [
+    {
+     "sessao": "fis-w33-sex-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w33-sex-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i4-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i4-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i4-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i4-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "sab": [
+    {
+     "sessao": "fis-w33-sab-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w33-sab-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i4-pratica-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i4-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i4-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i4-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "dom": [
+    {
+     "sessao": "fis-w33-dom-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i4-revisao-b1",
+     "horario": "08:15"
+    },
+    {
+     "sessao": "est-i4-pratica-b2",
+     "horario": "10:30"
+    },
+    {
+     "sessao": "est-i4-simulado-b3-p1",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i4-simulado-b4-p2",
+     "horario": "16:15"
+    }
+   ]
+  }
+ },
+ {
+  "id": "w34",
+  "nome": "Semana 34 · Físico: Desenvolvimento · Intelectual: I4 Especificidade e simulados",
+  "inicio": "2027-08-02",
+  "fim": "2027-08-08",
+  "semana": {
+   "seg": [
+    {
+     "sessao": "fis-w34-seg-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w34-seg-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i4-analise-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i4-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i4-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i4-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "ter": [
+    {
+     "sessao": "fis-w34-ter-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "fis-w34-ter-2",
+     "horario": "06:27"
+    },
+    {
+     "sessao": "mus-w34-ter-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i4-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i4-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i4-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i4-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qua": [
+    {
+     "sessao": "fis-w34-qua-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w34-qua-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i4-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i4-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i4-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i4-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qui": [
+    {
+     "sessao": "fis-w34-qui-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i4-simulado-b1-p1",
+     "horario": "08:00"
+    },
+    {
+     "sessao": "est-i4-simulado-b2-p2",
+     "horario": "10:15"
+    },
+    {
+     "sessao": "est-i4-analise-b3",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i4-revisao-b4",
+     "horario": "16:15"
+    }
+   ],
+   "sex": [
+    {
+     "sessao": "fis-w34-sex-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w34-sex-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i4-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i4-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i4-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i4-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "sab": [
+    {
+     "sessao": "fis-w34-sab-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w34-sab-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i4-pratica-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i4-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i4-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i4-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "dom": [
+    {
+     "sessao": "fis-w34-dom-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i4-revisao-b1",
+     "horario": "08:15"
+    },
+    {
+     "sessao": "est-i4-pratica-b2",
+     "horario": "10:30"
+    },
+    {
+     "sessao": "est-i4-simulado-b3-p1",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i4-simulado-b4-p2",
+     "horario": "16:15"
+    }
+   ]
+  }
+ },
+ {
+  "id": "w35",
+  "nome": "Semana 35 · Físico: Desenvolvimento · Intelectual: I4 Especificidade e simulados",
+  "inicio": "2027-08-09",
+  "fim": "2027-08-15",
+  "semana": {
+   "seg": [
+    {
+     "sessao": "fis-w35-seg-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w35-seg-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i4-analise-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i4-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i4-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i4-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "ter": [
+    {
+     "sessao": "fis-w35-ter-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "fis-w35-ter-2",
+     "horario": "06:27"
+    },
+    {
+     "sessao": "mus-w35-ter-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i4-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i4-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i4-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i4-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qua": [
+    {
+     "sessao": "fis-w35-qua-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w35-qua-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i4-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i4-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i4-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i4-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qui": [
+    {
+     "sessao": "fis-w35-qui-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i4-simulado-b1-p1",
+     "horario": "08:00"
+    },
+    {
+     "sessao": "est-i4-simulado-b2-p2",
+     "horario": "10:15"
+    },
+    {
+     "sessao": "est-i4-analise-b3",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i4-revisao-b4",
+     "horario": "16:15"
+    }
+   ],
+   "sex": [
+    {
+     "sessao": "fis-w35-sex-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w35-sex-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i4-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i4-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i4-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i4-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "sab": [
+    {
+     "sessao": "fis-w35-sab-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w35-sab-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i4-pratica-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i4-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i4-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i4-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "dom": [
+    {
+     "sessao": "fis-w35-dom-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i4-revisao-b1",
+     "horario": "08:15"
+    },
+    {
+     "sessao": "est-i4-pratica-b2",
+     "horario": "10:30"
+    },
+    {
+     "sessao": "est-i4-simulado-b3-p1",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i4-simulado-b4-p2",
+     "horario": "16:15"
+    }
+   ]
+  }
+ },
+ {
+  "id": "w36",
+  "nome": "Semana 36 · Físico: Desenvolvimento · Intelectual: I4 Especificidade e simulados",
+  "inicio": "2027-08-16",
+  "fim": "2027-08-22",
+  "semana": {
+   "seg": [
+    {
+     "sessao": "fis-w36-seg-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w36-seg-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i4-analise-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i4-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i4-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i4-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "ter": [
+    {
+     "sessao": "fis-w36-ter-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w36-ter-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i4-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i4-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i4-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i4-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qua": [
+    {
+     "sessao": "fis-w36-qua-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w36-qua-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i4-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i4-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i4-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i4-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qui": [
+    {
+     "sessao": "fis-w36-qui-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i4-simulado-b1-p1",
+     "horario": "08:00"
+    },
+    {
+     "sessao": "est-i4-simulado-b2-p2",
+     "horario": "10:15"
+    },
+    {
+     "sessao": "est-i4-analise-b3",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i4-revisao-b4",
+     "horario": "16:15"
+    }
+   ],
+   "sex": [
+    {
+     "sessao": "fis-w36-sex-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w36-sex-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i4-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i4-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i4-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i4-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "sab": [
+    {
+     "sessao": "fis-w36-sab-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w36-sab-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i4-simulado-b1-p1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i4-simulado-b2-p2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i4-analise-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i4-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "dom": [
+    {
+     "sessao": "fis-w36-dom-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i4-revisao-b1",
+     "horario": "08:15"
+    },
+    {
+     "sessao": "est-i4-pratica-b2",
+     "horario": "10:30"
+    },
+    {
+     "sessao": "est-i4-simulado-b3-p1",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i4-simulado-b4-p2",
+     "horario": "16:15"
+    }
+   ]
+  }
+ },
+ {
+  "id": "w37",
+  "nome": "Semana 37 · Físico: Especificidade · Intelectual: I4 Especificidade e simulados",
+  "inicio": "2027-08-23",
+  "fim": "2027-08-29",
+  "semana": {
+   "seg": [
+    {
+     "sessao": "fis-w37-seg-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w37-seg-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i4-analise-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i4-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i4-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i4-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "ter": [
+    {
+     "sessao": "fis-w37-ter-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "fis-w37-ter-2",
+     "horario": "06:19"
+    },
+    {
+     "sessao": "mus-w37-ter-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i4-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i4-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i4-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i4-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qua": [
+    {
+     "sessao": "fis-w37-qua-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w37-qua-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i4-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i4-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i4-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i4-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qui": [
+    {
+     "sessao": "fis-w37-qui-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i4-simulado-b1-p1",
+     "horario": "08:00"
+    },
+    {
+     "sessao": "est-i4-simulado-b2-p2",
+     "horario": "10:15"
+    },
+    {
+     "sessao": "est-i4-analise-b3",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i4-revisao-b4",
+     "horario": "16:15"
+    }
+   ],
+   "sex": [
+    {
+     "sessao": "fis-w37-sex-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w37-sex-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i4-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i4-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i4-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i4-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "sab": [
+    {
+     "sessao": "fis-w37-sab-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w37-sab-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i4-pratica-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i4-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i4-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i4-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "dom": [
+    {
+     "sessao": "fis-w37-dom-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i4-revisao-b1",
+     "horario": "08:15"
+    },
+    {
+     "sessao": "est-i4-pratica-b2",
+     "horario": "10:30"
+    },
+    {
+     "sessao": "est-i4-simulado-b3-p1",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i4-simulado-b4-p2",
+     "horario": "16:15"
+    }
+   ]
+  }
+ },
+ {
+  "id": "w38",
+  "nome": "Semana 38 · Físico: Especificidade · Intelectual: I4 Especificidade e simulados",
+  "inicio": "2027-08-30",
+  "fim": "2027-09-05",
+  "semana": {
+   "seg": [
+    {
+     "sessao": "fis-w38-seg-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w38-seg-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i4-analise-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i4-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i4-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i4-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "ter": [
+    {
+     "sessao": "fis-w38-ter-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "fis-w38-ter-2",
+     "horario": "06:27"
+    },
+    {
+     "sessao": "mus-w38-ter-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i4-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i4-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i4-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i4-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qua": [
+    {
+     "sessao": "fis-w38-qua-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w38-qua-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i4-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i4-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i4-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i4-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qui": [
+    {
+     "sessao": "fis-w38-qui-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i4-simulado-b1-p1",
+     "horario": "08:00"
+    },
+    {
+     "sessao": "est-i4-simulado-b2-p2",
+     "horario": "10:15"
+    },
+    {
+     "sessao": "est-i4-analise-b3",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i4-revisao-b4",
+     "horario": "16:15"
+    }
+   ],
+   "sex": [
+    {
+     "sessao": "fis-w38-sex-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w38-sex-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i4-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i4-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i4-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i4-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "sab": [
+    {
+     "sessao": "fis-w38-sab-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w38-sab-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i4-pratica-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i4-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i4-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i4-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "dom": [
+    {
+     "sessao": "fis-w38-dom-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i4-revisao-b1",
+     "horario": "08:15"
+    },
+    {
+     "sessao": "est-i4-pratica-b2",
+     "horario": "10:30"
+    },
+    {
+     "sessao": "est-i4-simulado-b3-p1",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i4-simulado-b4-p2",
+     "horario": "16:15"
+    }
+   ]
+  }
+ },
+ {
+  "id": "w39",
+  "nome": "Semana 39 · Físico: Especificidade · Intelectual: I5 Revisão final, provas e avaliação",
+  "inicio": "2027-09-06",
+  "fim": "2027-09-12",
+  "semana": {
+   "seg": [
+    {
+     "sessao": "fis-w39-seg-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w39-seg-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i5-analise-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i5-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "ter": [
+    {
+     "sessao": "fis-w39-ter-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "fis-w39-ter-2",
+     "horario": "06:31"
+    },
+    {
+     "sessao": "mus-w39-ter-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i5-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i5-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qua": [
+    {
+     "sessao": "fis-w39-qua-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w39-qua-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i5-revisao-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i5-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qui": [
+    {
+     "sessao": "fis-w39-qui-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b1",
+     "horario": "08:00"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "10:15"
+    },
+    {
+     "sessao": "est-i5-simulado-b3-p1",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i5-simulado-b4-p2",
+     "horario": "16:15"
+    }
+   ],
+   "sex": [
+    {
+     "sessao": "fis-w39-sex-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w39-sex-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i5-analise-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i5-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "sab": [
+    {
+     "sessao": "fis-w39-sab-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w39-sab-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i5-pratica-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i5-revisao-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "dom": [
+    {
+     "sessao": "fis-w39-dom-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b1",
+     "horario": "08:15"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "10:30"
+    },
+    {
+     "sessao": "est-i5-simulado-b3-p1",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i5-simulado-b4-p2",
+     "horario": "16:15"
+    }
+   ]
+  }
+ },
+ {
+  "id": "w40",
+  "nome": "Semana 40 · Físico: Especificidade · Intelectual: I5 Revisão final, provas e avaliação",
+  "inicio": "2027-09-13",
+  "fim": "2027-09-19",
+  "semana": {
+   "seg": [
+    {
+     "sessao": "fis-w40-seg-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w40-seg-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i5-analise-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i5-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "ter": [
+    {
+     "sessao": "fis-w40-ter-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w40-ter-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i5-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i5-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qua": [
+    {
+     "sessao": "fis-w40-qua-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w40-qua-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i5-revisao-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i5-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qui": [
+    {
+     "sessao": "fis-w40-qui-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b1",
+     "horario": "08:00"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "10:15"
+    },
+    {
+     "sessao": "est-i5-simulado-b3-p1",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i5-simulado-b4-p2",
+     "horario": "16:15"
+    }
+   ],
+   "sex": [
+    {
+     "sessao": "fis-w40-sex-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w40-sex-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i5-analise-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i5-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "sab": [
+    {
+     "sessao": "fis-w40-sab-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w40-sab-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i5-pratica-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i5-revisao-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "dom": [
+    {
+     "sessao": "fis-w40-dom-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b1",
+     "horario": "08:15"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "10:30"
+    },
+    {
+     "sessao": "est-i5-simulado-b3-p1",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i5-simulado-b4-p2",
+     "horario": "16:15"
+    }
+   ]
+  }
+ },
+ {
+  "id": "w41",
+  "nome": "Semana 41 · Físico: Especificidade · Intelectual: I5 Revisão final, provas e avaliação",
+  "inicio": "2027-09-20",
+  "fim": "2027-09-26",
+  "semana": {
+   "seg": [
+    {
+     "sessao": "fis-w41-seg-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w41-seg-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i5-analise-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i5-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "ter": [
+    {
+     "sessao": "fis-w41-ter-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "fis-w41-ter-2",
+     "horario": "06:31"
+    },
+    {
+     "sessao": "mus-w41-ter-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i5-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i5-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qua": [
+    {
+     "sessao": "fis-w41-qua-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w41-qua-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i5-revisao-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i5-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qui": [
+    {
+     "sessao": "fis-w41-qui-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b1",
+     "horario": "08:00"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "10:15"
+    },
+    {
+     "sessao": "est-i5-simulado-b3-p1",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i5-simulado-b4-p2",
+     "horario": "16:15"
+    }
+   ],
+   "sex": [
+    {
+     "sessao": "fis-w41-sex-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w41-sex-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i5-analise-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i5-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "sab": [
+    {
+     "sessao": "fis-w41-sab-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w41-sab-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i5-pratica-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i5-revisao-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "dom": [
+    {
+     "sessao": "fis-w41-dom-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b1",
+     "horario": "08:15"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "10:30"
+    },
+    {
+     "sessao": "est-i5-simulado-b3-p1",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i5-simulado-b4-p2",
+     "horario": "16:15"
+    }
+   ]
+  }
+ },
+ {
+  "id": "w42",
+  "nome": "Semana 42 · Físico: Especificidade · Intelectual: I5 Revisão final, provas e avaliação",
+  "inicio": "2027-09-27",
+  "fim": "2027-10-03",
+  "semana": {
+   "seg": [
+    {
+     "sessao": "fis-w42-seg-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w42-seg-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i5-analise-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i5-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "ter": [
+    {
+     "sessao": "fis-w42-ter-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "fis-w42-ter-2",
+     "horario": "06:31"
+    },
+    {
+     "sessao": "mus-w42-ter-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i5-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i5-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qua": [
+    {
+     "sessao": "fis-w42-qua-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w42-qua-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i5-revisao-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i5-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qui": [
+    {
+     "sessao": "fis-w42-qui-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b1",
+     "horario": "08:00"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "10:15"
+    },
+    {
+     "sessao": "est-i5-simulado-b3-p1",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i5-simulado-b4-p2",
+     "horario": "16:15"
+    }
+   ],
+   "sex": [
+    {
+     "sessao": "fis-w42-sex-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w42-sex-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i5-analise-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i5-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "sab": [
+    {
+     "sessao": "fis-w42-sab-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w42-sab-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i5-pratica-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i5-revisao-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "dom": [
+    {
+     "sessao": "fis-w42-dom-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b1",
+     "horario": "08:15"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "10:30"
+    },
+    {
+     "sessao": "est-i5-simulado-b3-p1",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i5-simulado-b4-p2",
+     "horario": "16:15"
+    }
+   ]
+  }
+ },
+ {
+  "id": "w43",
+  "nome": "Semana 43 · Físico: Especificidade · Intelectual: I5 Revisão final, provas e avaliação",
+  "inicio": "2027-10-04",
+  "fim": "2027-10-10",
+  "semana": {
+   "seg": [
+    {
+     "sessao": "fis-w43-seg-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w43-seg-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i5-analise-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i5-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "ter": [
+    {
+     "sessao": "fis-w43-ter-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "fis-w43-ter-2",
+     "horario": "06:31"
+    },
+    {
+     "sessao": "mus-w43-ter-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i5-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i5-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qua": [
+    {
+     "sessao": "fis-w43-qua-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w43-qua-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i5-revisao-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i5-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qui": [
+    {
+     "sessao": "fis-w43-qui-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b1",
+     "horario": "08:00"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "10:15"
+    },
+    {
+     "sessao": "est-i5-simulado-b3-p1",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i5-simulado-b4-p2",
+     "horario": "16:15"
+    }
+   ],
+   "sex": [
+    {
+     "sessao": "fis-w43-sex-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w43-sex-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i5-analise-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i5-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "sab": [
+    {
+     "sessao": "fis-w43-sab-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w43-sab-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i5-pratica-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i5-revisao-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "dom": [
+    {
+     "sessao": "fis-w43-dom-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b1",
+     "horario": "08:15"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "10:30"
+    },
+    {
+     "sessao": "est-i5-simulado-b3-p1",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i5-simulado-b4-p2",
+     "horario": "16:15"
+    }
+   ]
+  }
+ },
+ {
+  "id": "w44",
+  "nome": "Semana 44 · Físico: Especificidade · Intelectual: I5 Revisão final, provas e avaliação",
+  "inicio": "2027-10-11",
+  "fim": "2027-10-17",
+  "semana": {
+   "seg": [
+    {
+     "sessao": "fis-w44-seg-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w44-seg-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i5-analise-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i5-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "ter": [
+    {
+     "sessao": "fis-w44-ter-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w44-ter-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i5-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i5-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qua": [
+    {
+     "sessao": "fis-w44-qua-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w44-qua-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i5-revisao-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i5-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qui": [
+    {
+     "sessao": "fis-w44-qui-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b1",
+     "horario": "08:00"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "10:15"
+    },
+    {
+     "sessao": "est-i5-simulado-b3-p1",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i5-simulado-b4-p2",
+     "horario": "16:15"
+    }
+   ],
+   "sex": [
+    {
+     "sessao": "fis-w44-sex-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w44-sex-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i5-analise-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i5-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "sab": [
+    {
+     "sessao": "fis-w44-sab-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w44-sab-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i5-pratica-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i5-revisao-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "dom": [
+    {
+     "sessao": "fis-w44-dom-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b1",
+     "horario": "08:15"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "10:30"
+    },
+    {
+     "sessao": "est-i5-simulado-b3-p1",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i5-simulado-b4-p2",
+     "horario": "16:15"
+    }
+   ]
+  }
+ },
+ {
+  "id": "w45",
+  "nome": "Semana 45 · Físico: Especificidade · Intelectual: I5 Revisão final, provas e avaliação",
+  "inicio": "2027-10-18",
+  "fim": "2027-10-24",
+  "semana": {
+   "seg": [
+    {
+     "sessao": "fis-w45-seg-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w45-seg-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i5-analise-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i5-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "ter": [
+    {
+     "sessao": "fis-w45-ter-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "fis-w45-ter-2",
+     "horario": "06:31"
+    },
+    {
+     "sessao": "mus-w45-ter-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i5-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i5-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qua": [
+    {
+     "sessao": "fis-w45-qua-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w45-qua-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i5-revisao-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i5-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qui": [
+    {
+     "sessao": "fis-w45-qui-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b1",
+     "horario": "08:00"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "10:15"
+    },
+    {
+     "sessao": "est-i5-simulado-b3-p1",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i5-simulado-b4-p2",
+     "horario": "16:15"
+    }
+   ],
+   "sex": [
+    {
+     "sessao": "fis-w45-sex-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w45-sex-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i5-analise-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i5-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "sab": [
+    {
+     "sessao": "fis-w45-sab-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w45-sab-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i5-pratica-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i5-revisao-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "dom": [
+    {
+     "sessao": "fis-w45-dom-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b1",
+     "horario": "08:15"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "10:30"
+    },
+    {
+     "sessao": "est-i5-simulado-b3-p1",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i5-simulado-b4-p2",
+     "horario": "16:15"
+    }
+   ]
+  }
+ },
+ {
+  "id": "w46",
+  "nome": "Semana 46 · Físico: Especificidade · Intelectual: I5 Revisão final, provas e avaliação",
+  "inicio": "2027-10-25",
+  "fim": "2027-10-31",
+  "semana": {
+   "seg": [
+    {
+     "sessao": "fis-w46-seg-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w46-seg-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i5-analise-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i5-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "ter": [
+    {
+     "sessao": "fis-w46-ter-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "fis-w46-ter-2",
+     "horario": "06:31"
+    },
+    {
+     "sessao": "mus-w46-ter-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i5-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i5-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qua": [
+    {
+     "sessao": "fis-w46-qua-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w46-qua-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i5-revisao-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i5-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qui": [
+    {
+     "sessao": "fis-w46-qui-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b1",
+     "horario": "08:00"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "10:15"
+    },
+    {
+     "sessao": "est-i5-simulado-b3-p1",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i5-simulado-b4-p2",
+     "horario": "16:15"
+    }
+   ],
+   "sex": [
+    {
+     "sessao": "fis-w46-sex-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w46-sex-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i5-analise-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i5-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "sab": [
+    {
+     "sessao": "fis-w46-sab-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w46-sab-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i5-pratica-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i5-revisao-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "dom": [
+    {
+     "sessao": "fis-w46-dom-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b1",
+     "horario": "08:15"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "10:30"
+    },
+    {
+     "sessao": "est-i5-simulado-b3-p1",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i5-simulado-b4-p2",
+     "horario": "16:15"
+    }
+   ]
+  }
+ },
+ {
+  "id": "w47",
+  "nome": "Semana 47 · Físico: Especificidade · Intelectual: I5 Revisão final, provas e avaliação",
+  "inicio": "2027-11-01",
+  "fim": "2027-11-07",
+  "semana": {
+   "seg": [
+    {
+     "sessao": "fis-w47-seg-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w47-seg-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i5-analise-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i5-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "ter": [
+    {
+     "sessao": "fis-w47-ter-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "fis-w47-ter-2",
+     "horario": "06:31"
+    },
+    {
+     "sessao": "mus-w47-ter-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i5-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i5-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qua": [
+    {
+     "sessao": "fis-w47-qua-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w47-qua-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i5-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i5-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qui": [
+    {
+     "sessao": "fis-w47-qui-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i5-teoria-b1",
+     "horario": "08:00"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "10:15"
+    },
+    {
+     "sessao": "est-i5-flex-b3",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i5-revisao-b4",
+     "horario": "16:15"
+    }
+   ],
+   "sex": [
+    {
+     "sessao": "fis-w47-sex-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w47-sex-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i5-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i5-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "sab": [
+    {
+     "sessao": "fis-w47-sab-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w47-sab-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i5-pratica-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i5-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "dom": [
+    {
+     "sessao": "fis-w47-dom-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b1",
+     "horario": "08:15"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "10:30"
+    },
+    {
+     "sessao": "est-i5-simulado-b3-p1",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i5-simulado-b4-p2",
+     "horario": "16:15"
+    }
+   ]
+  }
+ },
+ {
+  "id": "w48",
+  "nome": "Semana 48 · Físico: Especificidade · Intelectual: I5 Revisão final, provas e avaliação",
+  "inicio": "2027-11-08",
+  "fim": "2027-11-14",
+  "semana": {
+   "seg": [
+    {
+     "sessao": "fis-w48-seg-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w48-seg-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i5-analise-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i5-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "ter": [
+    {
+     "sessao": "fis-w48-ter-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w48-ter-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i5-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i5-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qua": [
+    {
+     "sessao": "fis-w48-qua-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w48-qua-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i5-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i5-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qui": [
+    {
+     "sessao": "fis-w48-qui-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i5-teoria-b1",
+     "horario": "08:00"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "10:15"
+    },
+    {
+     "sessao": "est-i5-flex-b3",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i5-revisao-b4",
+     "horario": "16:15"
+    }
+   ],
+   "sex": [
+    {
+     "sessao": "fis-w48-sex-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w48-sex-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i5-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i5-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "sab": [
+    {
+     "sessao": "fis-w48-sab-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w48-sab-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i5-pratica-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i5-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "dom": [
+    {
+     "sessao": "fis-w48-dom-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b1",
+     "horario": "08:15"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "10:30"
+    },
+    {
+     "sessao": "est-i5-simulado-b3-p1",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i5-simulado-b4-p2",
+     "horario": "16:15"
+    }
+   ]
+  }
+ },
+ {
+  "id": "w49",
+  "nome": "Semana 49 · Físico: Consolidação e avaliação final · Intelectual: I5 Revisão final, provas e avaliação",
+  "inicio": "2027-11-15",
+  "fim": "2027-11-21",
+  "semana": {
+   "seg": [
+    {
+     "sessao": "fis-w49-seg-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w49-seg-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i5-analise-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i5-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "ter": [
+    {
+     "sessao": "fis-w49-ter-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "fis-w49-ter-2",
+     "horario": "06:19"
+    },
+    {
+     "sessao": "mus-w49-ter-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i5-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i5-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qua": [
+    {
+     "sessao": "fis-w49-qua-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w49-qua-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i5-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i5-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qui": [
+    {
+     "sessao": "fis-w49-qui-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i5-teoria-b1",
+     "horario": "08:00"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "10:15"
+    },
+    {
+     "sessao": "est-i5-flex-b3",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i5-revisao-b4",
+     "horario": "16:15"
+    }
+   ],
+   "sex": [
+    {
+     "sessao": "fis-w49-sex-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w49-sex-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i5-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i5-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "sab": [
+    {
+     "sessao": "fis-w49-sab-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w49-sab-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i5-pratica-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i5-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "dom": [
+    {
+     "sessao": "fis-w49-dom-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b1",
+     "horario": "08:15"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "10:30"
+    },
+    {
+     "sessao": "est-i5-simulado-b3-p1",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i5-simulado-b4-p2",
+     "horario": "16:15"
+    }
+   ]
+  }
+ },
+ {
+  "id": "w50",
+  "nome": "Semana 50 · Físico: Consolidação e avaliação final · Intelectual: I5 Revisão final, provas e avaliação",
+  "inicio": "2027-11-22",
+  "fim": "2027-11-28",
+  "semana": {
+   "seg": [
+    {
+     "sessao": "fis-w50-seg-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w50-seg-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i5-analise-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i5-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "ter": [
+    {
+     "sessao": "fis-w50-ter-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w50-ter-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i5-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i5-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qua": [
+    {
+     "sessao": "fis-w50-qua-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w50-qua-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i5-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i5-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qui": [
+    {
+     "sessao": "fis-w50-qui-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i5-teoria-b1",
+     "horario": "08:00"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "10:15"
+    },
+    {
+     "sessao": "est-i5-flex-b3",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i5-revisao-b4",
+     "horario": "16:15"
+    }
+   ],
+   "sex": [
+    {
+     "sessao": "fis-w50-sex-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w50-sex-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i5-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i5-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "sab": [
+    {
+     "sessao": "fis-w50-sab-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w50-sab-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i5-pratica-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i5-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "dom": [
+    {
+     "sessao": "fis-w50-dom-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b1",
+     "horario": "08:15"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "10:30"
+    },
+    {
+     "sessao": "est-i5-simulado-b3-p1",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i5-simulado-b4-p2",
+     "horario": "16:15"
+    }
+   ]
+  }
+ },
+ {
+  "id": "w51",
+  "nome": "Semana 51 · Físico: Consolidação e avaliação final · Intelectual: I5 Revisão final, provas e avaliação",
+  "inicio": "2027-11-29",
+  "fim": "2027-12-05",
+  "semana": {
+   "seg": [
+    {
+     "sessao": "fis-w51-seg-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w51-seg-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i5-analise-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i5-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "ter": [
+    {
+     "sessao": "fis-w51-ter-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w51-ter-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i5-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i5-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qua": [
+    {
+     "sessao": "fis-w51-qua-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w51-qua-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i5-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i5-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qui": [
+    {
+     "sessao": "fis-w51-qui-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i5-teoria-b1",
+     "horario": "08:00"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "10:15"
+    },
+    {
+     "sessao": "est-i5-flex-b3",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i5-revisao-b4",
+     "horario": "16:15"
+    }
+   ],
+   "sex": [
+    {
+     "sessao": "fis-w51-sex-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w51-sex-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i5-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i5-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "sab": [
+    {
+     "sessao": "fis-w51-sab-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w51-sab-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i5-pratica-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i5-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "dom": [
+    {
+     "sessao": "fis-w51-dom-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b1",
+     "horario": "08:15"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "10:30"
+    },
+    {
+     "sessao": "est-i5-simulado-b3-p1",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i5-simulado-b4-p2",
+     "horario": "16:15"
+    }
+   ]
+  }
+ },
+ {
+  "id": "w52",
+  "nome": "Semana 52 · Físico: Consolidação e avaliação final · Intelectual: I5 Revisão final, provas e avaliação",
+  "inicio": "2027-12-06",
+  "fim": "2027-12-11",
+  "semana": {
+   "seg": [
+    {
+     "sessao": "fis-w52-seg-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w52-seg-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i5-analise-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i5-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "ter": [
+    {
+     "sessao": "fis-w52-ter-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w52-ter-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i5-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i5-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qua": [
+    {
+     "sessao": "fis-w52-qua-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w52-qua-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "mus-w52-qua-2",
+     "horario": "14:05"
+    },
+    {
+     "sessao": "est-i5-teoria-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i5-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "qui": [
+    {
+     "sessao": "fis-w52-qui-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "est-i5-teoria-b1",
+     "horario": "08:00"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "10:15"
+    },
+    {
+     "sessao": "est-i5-simulado-b3-p1",
+     "horario": "14:00"
+    },
+    {
+     "sessao": "est-i5-simulado-b4-p2",
+     "horario": "16:15"
+    }
+   ],
+   "sex": [
+    {
+     "sessao": "fis-w52-sex-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w52-sex-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "mus-w52-sex-2",
+     "horario": "14:05"
+    },
+    {
+     "sessao": "est-i5-analise-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i5-pratica-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i5-pratica-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b4",
+     "horario": "17:45"
+    }
+   ],
+   "sab": [
+    {
+     "sessao": "fis-w52-sab-1",
+     "horario": "05:30"
+    },
+    {
+     "sessao": "mus-w52-sab-1",
+     "horario": "13:15"
+    },
+    {
+     "sessao": "est-i5-analise-b1",
+     "horario": "07:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b2",
+     "horario": "09:45"
+    },
+    {
+     "sessao": "est-i5-flex-b3",
+     "horario": "15:30"
+    },
+    {
+     "sessao": "est-i5-revisao-b4",
+     "horario": "17:45"
+    }
+   ]
+  }
+ }
+]

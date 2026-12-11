@@ -16,7 +16,11 @@ programado e registra a execução. **Nunca** modifica o plano em resposta a res
 - Etapa 1 (contextualização): concluída.
 - Etapa 2 (plano técnico): **aprovada** — ver `docs/PLANO_TECNICO_ETAPA2.md`.
 - Etapas 3–5 (estrutura, implementação, testes): **app implementado** (F2–F9). 42 testes de
-  unidade + 30 e2e passando. Plano anual real ainda não existe → app mostra "Plano anual não carregado".
+  unidade + 30 e2e passando.
+- **Plano anual v1 carregado (11/12/2026)** em `plano/` — 2.121 atividades, 1 fase por semana (W00–W52),
+  produzido por 4 especialistas (força, corrida/atletismo, concurso ITA/EN, neurocognitivo). Documentação,
+  decisões do coordenador e pendências: `docs/plano-v1/PLANO_V1.md` e relatórios em `docs/plano-v1/`.
+  `vite.config.ts`: `maximumFileSizeToCacheInBytes` = 8 MiB (bundle com o plano passa de 2 MiB).
 - Matriz requisito → implementação → teste: `docs/RASTREABILIDADE.md`.
 - Identidade visual (15.1): brasão proposta C aprovado; refinamento em `docs/identidade/IDENTIDADE.md`
   (regras de uso, tipografia, paleta). Usar SEMPRE esses arquivos e tokens.
@@ -88,7 +92,8 @@ exportação de relatórios (PDF/Excel).
 3. Dados recentes de corrida e volume semanal.
 4. Detalhes de corrida, velocidade, pliometria; histórico de lesões.
 5. Horários dos blocos de estudo, aulas e mentorias.
-6. Plano anual físico e intelectual completo.
+6. ~~Plano anual físico e intelectual completo~~ — v1 publicado. Pendentes para a v2: lista de acessórios,
+   datas oficiais ITA/EN 2027 (exceções de prova), feriados, formato do simulado de 5 h.
 7. ~~Armazenamento e backup~~ — resolvido (D1).
 8. Limitações PWA no tablet específico — **modelo do tablet ainda não informado**.
 

@@ -36,6 +36,8 @@ export default defineConfig({
         ]
       },
       workbox: {
+        // O plano anual é embutido no bundle (somente leitura) e passa de 2 MiB; folga para versões futuras do plano.
+        maximumFileSizeToCacheInBytes: 8 * 1024 * 1024,
         globPatterns: ['**/*.{js,css,html,woff2,png,svg}'],
         navigateFallback: 'index.html',
         // A verificação de hora (D3) precisa sempre da rede.
