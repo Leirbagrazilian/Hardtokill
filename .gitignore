@@ -1,0 +1,7 @@
+node_modules/
+dist/
+dev-dist/
+src/gerado/
+test-results/
+playwright-report/
+*.local
