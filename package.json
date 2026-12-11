@@ -12,7 +12,7 @@
     "preview": "vite preview",
     "test": "vitest run",
     "test:e2e": "playwright test --trace off",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "npm run plano:compilar && tsc --noEmit"
   },
   "engines": {
     "node": ">=20"
