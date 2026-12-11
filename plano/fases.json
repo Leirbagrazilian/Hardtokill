@@ -17,6 +17,10 @@
      "horario": "05:30"
     },
     {
+     "sessao": "fis-w00-sab-2",
+     "horario": "05:53"
+    },
+    {
      "sessao": "mus-w00-sab-1",
      "horario": "13:15"
     },
@@ -97,6 +101,10 @@
     {
      "sessao": "fis-w01-ter-1",
      "horario": "05:30"
+    },
+    {
+     "sessao": "fis-w01-ter-2",
+     "horario": "06:13"
     },
     {
      "sessao": "mus-w01-ter-1",
@@ -281,6 +289,10 @@
      "horario": "05:30"
     },
     {
+     "sessao": "fis-w02-ter-2",
+     "horario": "06:15"
+    },
+    {
      "sessao": "mus-w02-ter-1",
      "horario": "13:15"
     },
@@ -461,6 +473,10 @@
     {
      "sessao": "fis-w03-ter-1",
      "horario": "05:30"
+    },
+    {
+     "sessao": "fis-w03-ter-2",
+     "horario": "06:19"
     },
     {
      "sessao": "mus-w03-ter-1",
@@ -645,6 +661,10 @@
      "horario": "05:30"
     },
     {
+     "sessao": "fis-w04-ter-2",
+     "horario": "06:12"
+    },
+    {
      "sessao": "mus-w04-ter-1",
      "horario": "13:15"
     },
@@ -717,10 +737,6 @@
     {
      "sessao": "fis-w04-sex-1",
      "horario": "05:30"
-    },
-    {
-     "sessao": "fis-w04-sex-2",
-     "horario": "05:45"
     },
     {
      "sessao": "mus-w04-sex-1",
@@ -829,6 +845,10 @@
     {
      "sessao": "fis-w05-ter-1",
      "horario": "05:30"
+    },
+    {
+     "sessao": "fis-w05-ter-2",
+     "horario": "06:25"
     },
     {
      "sessao": "mus-w05-ter-1",
@@ -1013,6 +1033,10 @@
      "horario": "05:30"
     },
     {
+     "sessao": "fis-w06-ter-2",
+     "horario": "06:15"
+    },
+    {
      "sessao": "mus-w06-ter-1",
      "horario": "13:15"
     },
@@ -1193,6 +1217,10 @@
     {
      "sessao": "fis-w07-ter-1",
      "horario": "05:30"
+    },
+    {
+     "sessao": "fis-w07-ter-2",
+     "horario": "06:22"
     },
     {
      "sessao": "mus-w07-ter-1",
@@ -1377,6 +1405,10 @@
      "horario": "05:30"
     },
     {
+     "sessao": "fis-w08-ter-2",
+     "horario": "06:20"
+    },
+    {
      "sessao": "mus-w08-ter-1",
      "horario": "13:15"
     },
@@ -1559,6 +1591,10 @@
      "horario": "05:30"
     },
     {
+     "sessao": "fis-w09-ter-2",
+     "horario": "06:25"
+    },
+    {
      "sessao": "mus-w09-ter-1",
      "horario": "13:15"
     },
@@ -1609,6 +1645,10 @@
     {
      "sessao": "fis-w09-qui-1",
      "horario": "05:30"
+    },
+    {
+     "sessao": "fis-w09-qui-2",
+     "horario": "05:50"
     },
     {
      "sessao": "est-i2-teoria-b1",
@@ -1741,6 +1781,10 @@
      "horario": "05:30"
     },
     {
+     "sessao": "fis-w10-ter-2",
+     "horario": "06:15"
+    },
+    {
      "sessao": "mus-w10-ter-1",
      "horario": "13:15"
     },
@@ -1791,6 +1835,10 @@
     {
      "sessao": "fis-w10-qui-1",
      "horario": "05:30"
+    },
+    {
+     "sessao": "fis-w10-qui-2",
+     "horario": "05:50"
     },
     {
      "sessao": "est-i2-teoria-b1",
@@ -1923,6 +1971,10 @@
      "horario": "05:30"
     },
     {
+     "sessao": "fis-w11-ter-2",
+     "horario": "06:26"
+    },
+    {
      "sessao": "mus-w11-ter-1",
      "horario": "13:15"
     },
@@ -1973,6 +2025,10 @@
     {
      "sessao": "fis-w11-qui-1",
      "horario": "05:30"
+    },
+    {
+     "sessao": "fis-w11-qui-2",
+     "horario": "05:50"
     },
     {
      "sessao": "est-i2-teoria-b1",
@@ -2103,6 +2159,10 @@
     {
      "sessao": "fis-w12-ter-1",
      "horario": "05:30"
+    },
+    {
+     "sessao": "fis-w12-ter-2",
+     "horario": "06:15"
     },
     {
      "sessao": "mus-w12-ter-1",
@@ -2287,6 +2347,10 @@
      "horario": "05:30"
     },
     {
+     "sessao": "fis-w13-ter-2",
+     "horario": "06:25"
+    },
+    {
      "sessao": "mus-w13-ter-1",
      "horario": "13:15"
     },
@@ -2337,6 +2401,10 @@
     {
      "sessao": "fis-w13-qui-1",
      "horario": "05:30"
+    },
+    {
+     "sessao": "fis-w13-qui-2",
+     "horario": "05:50"
     },
     {
      "sessao": "est-i2-teoria-b1",
@@ -2469,6 +2537,10 @@
      "horario": "05:30"
     },
     {
+     "sessao": "fis-w14-ter-2",
+     "horario": "06:15"
+    },
+    {
      "sessao": "mus-w14-ter-1",
      "horario": "13:15"
     },
@@ -2519,6 +2591,10 @@
     {
      "sessao": "fis-w14-qui-1",
      "horario": "05:30"
+    },
+    {
+     "sessao": "fis-w14-qui-2",
+     "horario": "05:50"
     },
     {
      "sessao": "est-i2-teoria-b1",
@@ -2652,7 +2728,7 @@
     },
     {
      "sessao": "fis-w15-ter-2",
-     "horario": "05:53"
+     "horario": "06:26"
     },
     {
      "sessao": "mus-w15-ter-1",
@@ -2705,6 +2781,10 @@
     {
      "sessao": "fis-w15-qui-1",
      "horario": "05:30"
+    },
+    {
+     "sessao": "fis-w15-qui-2",
+     "horario": "05:50"
     },
     {
      "sessao": "est-i2-teoria-b1",
@@ -2838,7 +2918,7 @@
     },
     {
      "sessao": "fis-w16-ter-2",
-     "horario": "05:50"
+     "horario": "06:20"
     },
     {
      "sessao": "mus-w16-ter-1",
@@ -3024,7 +3104,7 @@
     },
     {
      "sessao": "fis-w17-ter-2",
-     "horario": "05:56"
+     "horario": "06:30"
     },
     {
      "sessao": "mus-w17-ter-1",
@@ -3077,6 +3157,10 @@
     {
      "sessao": "fis-w17-qui-1",
      "horario": "05:30"
+    },
+    {
+     "sessao": "fis-w17-qui-2",
+     "horario": "05:50"
     },
     {
      "sessao": "est-i3-teoria-b1",
@@ -3210,7 +3294,7 @@
     },
     {
      "sessao": "fis-w18-ter-2",
-     "horario": "05:58"
+     "horario": "06:15"
     },
     {
      "sessao": "mus-w18-ter-1",
@@ -3263,6 +3347,10 @@
     {
      "sessao": "fis-w18-qui-1",
      "horario": "05:30"
+    },
+    {
+     "sessao": "fis-w18-qui-2",
+     "horario": "05:50"
     },
     {
      "sessao": "est-i3-teoria-b1",
@@ -3396,7 +3484,7 @@
     },
     {
      "sessao": "fis-w19-ter-2",
-     "horario": "06:00"
+     "horario": "06:26"
     },
     {
      "sessao": "mus-w19-ter-1",
@@ -3449,6 +3537,10 @@
     {
      "sessao": "fis-w19-qui-1",
      "horario": "05:30"
+    },
+    {
+     "sessao": "fis-w19-qui-2",
+     "horario": "05:50"
     },
     {
      "sessao": "est-i3-teoria-b1",
@@ -3582,7 +3674,7 @@
     },
     {
      "sessao": "fis-w20-ter-2",
-     "horario": "05:53"
+     "horario": "06:15"
     },
     {
      "sessao": "mus-w20-ter-1",
@@ -3768,7 +3860,7 @@
     },
     {
      "sessao": "fis-w21-ter-2",
-     "horario": "06:16"
+     "horario": "06:25"
     },
     {
      "sessao": "mus-w21-ter-1",
@@ -3821,6 +3913,10 @@
     {
      "sessao": "fis-w21-qui-1",
      "horario": "05:30"
+    },
+    {
+     "sessao": "fis-w21-qui-2",
+     "horario": "05:50"
     },
     {
      "sessao": "est-i3-teoria-b1",
@@ -3954,7 +4050,7 @@
     },
     {
      "sessao": "fis-w22-ter-2",
-     "horario": "06:20"
+     "horario": "06:30"
     },
     {
      "sessao": "mus-w22-ter-1",
@@ -4007,6 +4103,10 @@
     {
      "sessao": "fis-w22-qui-1",
      "horario": "05:30"
+    },
+    {
+     "sessao": "fis-w22-qui-2",
+     "horario": "05:50"
     },
     {
      "sessao": "est-i3-teoria-b1",
@@ -4140,7 +4240,7 @@
     },
     {
      "sessao": "fis-w23-ter-2",
-     "horario": "06:21"
+     "horario": "06:26"
     },
     {
      "sessao": "mus-w23-ter-1",
@@ -4193,6 +4293,10 @@
     {
      "sessao": "fis-w23-qui-1",
      "horario": "05:30"
+    },
+    {
+     "sessao": "fis-w23-qui-2",
+     "horario": "05:50"
     },
     {
      "sessao": "est-i3-teoria-b1",
@@ -4323,6 +4427,10 @@
     {
      "sessao": "fis-w24-ter-1",
      "horario": "05:30"
+    },
+    {
+     "sessao": "fis-w24-ter-2",
+     "horario": "06:15"
     },
     {
      "sessao": "mus-w24-ter-1",
@@ -4508,7 +4616,7 @@
     },
     {
      "sessao": "fis-w25-ter-2",
-     "horario": "06:19"
+     "horario": "06:25"
     },
     {
      "sessao": "mus-w25-ter-1",
@@ -4561,6 +4669,10 @@
     {
      "sessao": "fis-w25-qui-1",
      "horario": "05:30"
+    },
+    {
+     "sessao": "fis-w25-qui-2",
+     "horario": "05:50"
     },
     {
      "sessao": "est-i3-teoria-b1",
@@ -4694,7 +4806,7 @@
     },
     {
      "sessao": "fis-w26-ter-2",
-     "horario": "06:26"
+     "horario": "06:20"
     },
     {
      "sessao": "mus-w26-ter-1",
@@ -4747,6 +4859,10 @@
     {
      "sessao": "fis-w26-qui-1",
      "horario": "05:30"
+    },
+    {
+     "sessao": "fis-w26-qui-2",
+     "horario": "05:50"
     },
     {
      "sessao": "est-i3-teoria-b1",
@@ -4880,7 +4996,7 @@
     },
     {
      "sessao": "fis-w27-ter-2",
-     "horario": "06:32"
+     "horario": "06:26"
     },
     {
      "sessao": "mus-w27-ter-1",
@@ -4933,6 +5049,10 @@
     {
      "sessao": "fis-w27-qui-1",
      "horario": "05:30"
+    },
+    {
+     "sessao": "fis-w27-qui-2",
+     "horario": "05:50"
     },
     {
      "sessao": "est-i3-teoria-b1",
@@ -5260,7 +5380,7 @@
     },
     {
      "sessao": "fis-w29-ter-2",
-     "horario": "06:23"
+     "horario": "06:25"
     },
     {
      "sessao": "mus-w29-ter-1",
@@ -5313,6 +5433,10 @@
     {
      "sessao": "fis-w29-qui-1",
      "horario": "05:30"
+    },
+    {
+     "sessao": "fis-w29-qui-2",
+     "horario": "05:50"
     },
     {
      "sessao": "est-i4-simulado-b1-p1",
@@ -5446,7 +5570,7 @@
     },
     {
      "sessao": "fis-w30-ter-2",
-     "horario": "06:19"
+     "horario": "06:15"
     },
     {
      "sessao": "mus-w30-ter-1",
@@ -5499,6 +5623,10 @@
     {
      "sessao": "fis-w30-qui-1",
      "horario": "05:30"
+    },
+    {
+     "sessao": "fis-w30-qui-2",
+     "horario": "05:50"
     },
     {
      "sessao": "est-i4-simulado-b1-p1",
@@ -5632,7 +5760,7 @@
     },
     {
      "sessao": "fis-w31-ter-2",
-     "horario": "06:27"
+     "horario": "06:26"
     },
     {
      "sessao": "mus-w31-ter-1",
@@ -5685,6 +5813,10 @@
     {
      "sessao": "fis-w31-qui-1",
      "horario": "05:30"
+    },
+    {
+     "sessao": "fis-w31-qui-2",
+     "horario": "05:50"
     },
     {
      "sessao": "est-i4-simulado-b1-p1",
@@ -5815,6 +5947,10 @@
     {
      "sessao": "fis-w32-ter-1",
      "horario": "05:30"
+    },
+    {
+     "sessao": "fis-w32-ter-2",
+     "horario": "06:12"
     },
     {
      "sessao": "mus-w32-ter-1",
@@ -6000,7 +6136,7 @@
     },
     {
      "sessao": "fis-w33-ter-2",
-     "horario": "06:26"
+     "horario": "06:25"
     },
     {
      "sessao": "mus-w33-ter-1",
@@ -6053,6 +6189,10 @@
     {
      "sessao": "fis-w33-qui-1",
      "horario": "05:30"
+    },
+    {
+     "sessao": "fis-w33-qui-2",
+     "horario": "05:50"
     },
     {
      "sessao": "est-i4-simulado-b1-p1",
@@ -6186,7 +6326,7 @@
     },
     {
      "sessao": "fis-w34-ter-2",
-     "horario": "06:27"
+     "horario": "06:20"
     },
     {
      "sessao": "mus-w34-ter-1",
@@ -6239,6 +6379,10 @@
     {
      "sessao": "fis-w34-qui-1",
      "horario": "05:30"
+    },
+    {
+     "sessao": "fis-w34-qui-2",
+     "horario": "05:50"
     },
     {
      "sessao": "est-i4-simulado-b1-p1",
@@ -6372,7 +6516,7 @@
     },
     {
      "sessao": "fis-w35-ter-2",
-     "horario": "06:27"
+     "horario": "06:26"
     },
     {
      "sessao": "mus-w35-ter-1",
@@ -6425,6 +6569,10 @@
     {
      "sessao": "fis-w35-qui-1",
      "horario": "05:30"
+    },
+    {
+     "sessao": "fis-w35-qui-2",
+     "horario": "05:50"
     },
     {
      "sessao": "est-i4-simulado-b1-p1",
@@ -6555,6 +6703,10 @@
     {
      "sessao": "fis-w36-ter-1",
      "horario": "05:30"
+    },
+    {
+     "sessao": "fis-w36-ter-2",
+     "horario": "06:12"
     },
     {
      "sessao": "mus-w36-ter-1",
@@ -6740,7 +6892,7 @@
     },
     {
      "sessao": "fis-w37-ter-2",
-     "horario": "06:19"
+     "horario": "06:25"
     },
     {
      "sessao": "mus-w37-ter-1",
@@ -6793,6 +6945,10 @@
     {
      "sessao": "fis-w37-qui-1",
      "horario": "05:30"
+    },
+    {
+     "sessao": "fis-w37-qui-2",
+     "horario": "05:50"
     },
     {
      "sessao": "est-i4-simulado-b1-p1",
@@ -6926,7 +7082,7 @@
     },
     {
      "sessao": "fis-w38-ter-2",
-     "horario": "06:27"
+     "horario": "06:15"
     },
     {
      "sessao": "mus-w38-ter-1",
@@ -6979,6 +7135,10 @@
     {
      "sessao": "fis-w38-qui-1",
      "horario": "05:30"
+    },
+    {
+     "sessao": "fis-w38-qui-2",
+     "horario": "05:50"
     },
     {
      "sessao": "est-i4-simulado-b1-p1",
@@ -7112,7 +7272,7 @@
     },
     {
      "sessao": "fis-w39-ter-2",
-     "horario": "06:31"
+     "horario": "06:26"
     },
     {
      "sessao": "mus-w39-ter-1",
@@ -7165,6 +7325,10 @@
     {
      "sessao": "fis-w39-qui-1",
      "horario": "05:30"
+    },
+    {
+     "sessao": "fis-w39-qui-2",
+     "horario": "05:50"
     },
     {
      "sessao": "est-i5-revisao-b1",
@@ -7295,6 +7459,10 @@
     {
      "sessao": "fis-w40-ter-1",
      "horario": "05:30"
+    },
+    {
+     "sessao": "fis-w40-ter-2",
+     "horario": "06:12"
     },
     {
      "sessao": "mus-w40-ter-1",
@@ -7480,7 +7648,7 @@
     },
     {
      "sessao": "fis-w41-ter-2",
-     "horario": "06:31"
+     "horario": "06:25"
     },
     {
      "sessao": "mus-w41-ter-1",
@@ -7533,6 +7701,10 @@
     {
      "sessao": "fis-w41-qui-1",
      "horario": "05:30"
+    },
+    {
+     "sessao": "fis-w41-qui-2",
+     "horario": "05:50"
     },
     {
      "sessao": "est-i5-revisao-b1",
@@ -7666,7 +7838,7 @@
     },
     {
      "sessao": "fis-w42-ter-2",
-     "horario": "06:31"
+     "horario": "06:20"
     },
     {
      "sessao": "mus-w42-ter-1",
@@ -7719,6 +7891,10 @@
     {
      "sessao": "fis-w42-qui-1",
      "horario": "05:30"
+    },
+    {
+     "sessao": "fis-w42-qui-2",
+     "horario": "05:50"
     },
     {
      "sessao": "est-i5-revisao-b1",
@@ -7852,7 +8028,7 @@
     },
     {
      "sessao": "fis-w43-ter-2",
-     "horario": "06:31"
+     "horario": "06:26"
     },
     {
      "sessao": "mus-w43-ter-1",
@@ -7905,6 +8081,10 @@
     {
      "sessao": "fis-w43-qui-1",
      "horario": "05:30"
+    },
+    {
+     "sessao": "fis-w43-qui-2",
+     "horario": "05:50"
     },
     {
      "sessao": "est-i5-revisao-b1",
@@ -8035,6 +8215,10 @@
     {
      "sessao": "fis-w44-ter-1",
      "horario": "05:30"
+    },
+    {
+     "sessao": "fis-w44-ter-2",
+     "horario": "06:12"
     },
     {
      "sessao": "mus-w44-ter-1",
@@ -8220,7 +8404,7 @@
     },
     {
      "sessao": "fis-w45-ter-2",
-     "horario": "06:31"
+     "horario": "06:25"
     },
     {
      "sessao": "mus-w45-ter-1",
@@ -8273,6 +8457,10 @@
     {
      "sessao": "fis-w45-qui-1",
      "horario": "05:30"
+    },
+    {
+     "sessao": "fis-w45-qui-2",
+     "horario": "05:50"
     },
     {
      "sessao": "est-i5-revisao-b1",
@@ -8406,7 +8594,7 @@
     },
     {
      "sessao": "fis-w46-ter-2",
-     "horario": "06:31"
+     "horario": "06:15"
     },
     {
      "sessao": "mus-w46-ter-1",
@@ -8459,6 +8647,10 @@
     {
      "sessao": "fis-w46-qui-1",
      "horario": "05:30"
+    },
+    {
+     "sessao": "fis-w46-qui-2",
+     "horario": "05:50"
     },
     {
      "sessao": "est-i5-revisao-b1",
@@ -8592,7 +8784,7 @@
     },
     {
      "sessao": "fis-w47-ter-2",
-     "horario": "06:31"
+     "horario": "06:26"
     },
     {
      "sessao": "mus-w47-ter-1",
@@ -8645,6 +8837,10 @@
     {
      "sessao": "fis-w47-qui-1",
      "horario": "05:30"
+    },
+    {
+     "sessao": "fis-w47-qui-2",
+     "horario": "05:50"
     },
     {
      "sessao": "est-i5-teoria-b1",
@@ -8775,6 +8971,10 @@
     {
      "sessao": "fis-w48-ter-1",
      "horario": "05:30"
+    },
+    {
+     "sessao": "fis-w48-ter-2",
+     "horario": "06:12"
     },
     {
      "sessao": "mus-w48-ter-1",
@@ -8960,7 +9160,7 @@
     },
     {
      "sessao": "fis-w49-ter-2",
-     "horario": "06:19"
+     "horario": "06:20"
     },
     {
      "sessao": "mus-w49-ter-1",
@@ -9013,6 +9213,10 @@
     {
      "sessao": "fis-w49-qui-1",
      "horario": "05:30"
+    },
+    {
+     "sessao": "fis-w49-qui-2",
+     "horario": "05:50"
     },
     {
      "sessao": "est-i5-teoria-b1",
@@ -9145,6 +9349,10 @@
      "horario": "05:30"
     },
     {
+     "sessao": "fis-w50-ter-2",
+     "horario": "06:14"
+    },
+    {
      "sessao": "mus-w50-ter-1",
      "horario": "13:15"
     },
@@ -9195,6 +9403,10 @@
     {
      "sessao": "fis-w50-qui-1",
      "horario": "05:30"
+    },
+    {
+     "sessao": "fis-w50-qui-2",
+     "horario": "05:50"
     },
     {
      "sessao": "est-i5-teoria-b1",
@@ -9327,6 +9539,10 @@
      "horario": "05:30"
     },
     {
+     "sessao": "fis-w51-ter-2",
+     "horario": "06:15"
+    },
+    {
      "sessao": "mus-w51-ter-1",
      "horario": "13:15"
     },
@@ -9377,6 +9593,10 @@
     {
      "sessao": "fis-w51-qui-1",
      "horario": "05:30"
+    },
+    {
+     "sessao": "fis-w51-qui-2",
+     "horario": "05:50"
     },
     {
      "sessao": "est-i5-teoria-b1",

@@ -1,129 +1,110 @@
-# Corrida, condicionamento e preparação atlética — relatório
+# Corrida, condicionamento e preparação atlética — relatório (v2)
 
 Saída: `corrida.json` (gerado por `gerar.py`, determinístico). Validação: `validar.ts`
-(`npx tsx` no repo, com `sessaoEsquema.parse` do app) → 394 sessões, 0 erros; W00 só sáb/dom; W52 sem domingo;
-no máx. 2 sessões/manhã; soma das durações dentro da janela (75 / qui 60 / dom 120).
-Tipos: corrida 234 · mobilidade 75 · pliometria 41 · velocidade 35 · avaliação 9.
+(`npx tsx` em `/home/claude/hardtokill`, `sessaoEsquema.parse`) → 449 sessões, 0 erros.
+Tipos: corrida 293 · pliometria 50 · velocidade 37 · mobilidade 52 · avaliação 17.
+A v1 (readaptação conservadora) está em `v1/` (gerador, JSON e relatório), só como histórico.
 
-## 1. Lógica da periodização (janela matinal)
+## v2: progressão agressiva a pedido do usuário
 
-| Fase | Semanas | Foco | Corridas/sem |
-|---|---|---|---|
-| Readaptação | W00–W08 | corrida/caminhada → 20 min contínuos; isometrias de tendão; pliometria introdutória (corda, pogos) | 3 → 4 |
-| Base | W09–W20 | contínuo fácil; educativos de passada (W10+); fartlek leve às segundas (W13+); acelerações de 20 m aos sábados | 4 → 5 |
-| Desenvolvimento | W21–W36 | seg intervalado (VO2/5 km), sex limiar/ritmo, ter velocidade 60–150 m + pliometria, dom longo até 110 min | 5 + velocidade |
-| Especificidade | W37–W48 | seg séries de 5 km (400–1600 m), sex ritmo de 10 km (2–4 km), ter 200 m, longos com final moderado | 5 + velocidade |
-| Consolidação | W49–W52 | afiação, testes finais (10 km W50 dom; 100 m W52 ter; 5 km W52 sex) | 4–5 |
+**Motivo.** O usuário revisou a v1 e a rejeitou por ser leve demais: está recuperado, apto a correr e saltar,
+e assume o risco. A v2 segue as diretrizes do coordenador. Ficaram só as salvaguardas mínimas:
+- uma linha de parada por sessão;
+- quarta e sábado protegidos;
+- quinta como recuperação real;
+- descarga a cada 4ª semana;
+- nenhum teste de corrida no dia de 1RM nem na véspera.
 
-Ordem de progressão: **frequência → duração → intensidade**. Intensidade só entra na W13 (fartlek RPE 7),
-depois de 12 semanas de corrida fácil; intervalados "de verdade" só na W21.
+**O que mudou em relação à v1**
+- **Sem readaptação.** Saem a corrida/caminhada e a avaliação de prontidão.
+  - W00 sáb: rodagem curta de 20 min, depois educativos (skipping A/B, anfersen, dribbling), 2× 15 pogos e 8× 35 m.
+  - W00 dom: TESTE DE ENTRADA de 3 km (`avaliacao/outro`).
+- **Ritmos.** Todos os `ritmoAlvo` trazem RPE junto com "% da velocidade do teste": 3 km (W00) até a W04,
+  depois o último teste de 5 km, e o último de 10 km para o ritmo de prova de 10 km. Nenhum min/km numérico.
+- **Semana-tipo desde a W01:**
+  - **Seg:** intervalado. 6× 400 m na W01, chegando a 14× 400 m, 6× 1000 m, 4× 1600 m e 3× 2000 m.
+  - **Ter:** velocidade + pliometria.
+    - Tiros: 60–80 m na W01–W03, 150 m na W04, 200 m a partir da W11.
+    - Pliometria: pogos, skip saltado, saltos horizontais, bounds, caixa de 40–60 cm e unipodais.
+    - Contatos: ~106 (W01) → 122 (W03) → 136 (W05–W16) → 139 (W17–W36) → 115 de manutenção reativa (W37+).
+    - Drop jump só de caixa baixa: 30 cm a partir da W09, 30–40 cm a partir da W17.
+    - Quando a velocidade ocupa mais tempo, a pliometria cai para ~70–83 contatos.
+  - **Qua e sáb** (terra/agachamento à tarde): rodagem fácil 17–40 min (descargas no limite inferior) + educativos + 2× 10 pogos + 6× 30 m.
+    Nunca intervalado, limiar, longo ou teste.
+  - **Qui:** só mobilidade 25 min nas W01–W08 e nas descargas. Nas outras semanas da W09 à W51:
+    regenerativo de 20 min (RPE 2–3) + mobilidade de 20 min.
+  - **Sex:** limiar desde a W01 (3× 6 min), progredindo até 40 min progressivo, 2× 4 km e 4× 2 km em ritmo de 10 km.
+  - **Dom:** longo de 48 min na W01, 90 min na W11 e 105–110 min (≈ 15–20 km) a partir da W15–W18.
+- **Descarga** (W04, W08, …, W48): mantém a intensidade e corta volume. Menos repetições, rodagens 8 min
+  mais curtas, longo de 45–80 min, pliometria com −1 série e sem regenerativo na quinta.
+- **Volume de corrida (min/sem, aprox.; testes contam a sessão inteira):**
 
-Semana-tipo (a partir da Base):
-- **Seg** — dia de qualidade (fartlek → intervalado). Peito à tarde: sem conflito.
-- **Ter** — pliometria principal (Base) / velocidade + pliometria curta (Desenv./Espec.). Costas à tarde.
-- **Qua** — PROTEGIDA (terra pesado): só regenerativo curto (12–35 min, RPE 3) ou mobilidade/ativação.
-- **Qui** — recuperação real: mobilidade restaurativa 25 min, sem corrida nem saltos, todas as semanas.
-- **Sex** — corrida fácil (Base), limiar/ritmo (Desenv./Espec.) ou TESTE de 5 km (vem após a quinta de recuperação).
-- **Sáb** — PROTEGIDO (agachamento pesado): mobilidade/ativação, acelerações curtas 4–6× 20 m (≤20 saltitos) ou fácil curto 18–25 min. Nunca intervalado.
-- **Dom** — longo aeróbio fácil; 15–18 km só se o ritmo fácil levar até lá dentro de 110 min (orientação explícita: "distância não é meta").
+  | Período | Min/sem |
+  |---|---|
+  | W01–W03 | 215–240 |
+  | W05–W07 | 250–280 |
+  | W09–W20 | 325–370 |
+  | W21–W47 | 345–415 (descargas 240–255) |
+  | W49–W51 | 315–375 |
+  | W52 (semana de 1RM) | ~140 |
 
-Descarga (W04, W08, …, W48): volume ↓ ~30–45%, intensidade mantida curta, pliometria reduzida ou retirada,
-e testes posicionados nelas. Mesociclos 3:1.
+  Na v1 o pico era ~290 e só era alcançado na W35.
 
-Carga de corrida planejada (minutos, aprox.; caminhadas incluídas na readaptação): W01 ≈ 60 → W11 ≈ 90 →
-W19 ≈ 165 → W23 ≈ 215 → pico ≈ 285–295 (W35–W47; ≈ 45–55 km conforme ritmo real). Longo: 22 min (W09) →
-110 min (W35, W39, W43, W47).
+**Testes v2**
 
-Controle de picos: o gerador verifica se alguma corrida excede em >10% a mais longa dos 30 dias anteriores
-(critério de Frandsen et al. 2025). Restam só W01 sex/dom (+14–17%, em minutos de corrida/caminhada que incluem
-caminhada — irrelevante em termos absolutos).
+| Teste | Semanas e dia |
+|---|---|
+| 3 km de entrada | W00 dom |
+| 5 km | sex de W04, W10, W16, W22, W29, W36, W44 e W51 (final) |
+| 10 km | dom de W12, W20, W26, W34, W42 e W50 (final) |
+| 100 m | ter de W02, W06, W10, W14, W18, W24, W30, W38, W46 e W51 (final) |
+| 200 m | ter de W08, W16, W26, W34, W42 e W49 (final) |
 
-## 2. Testes (posicionados em descarga, após dia leve)
+**Semanas de 1RM (W28 e W52).** O 1RM é na qua, sex e sáb, e não há nenhum teste de corrida de ter a sáb.
+- Qua e sáb: rodagem leve de 20 min.
+- Sex: rodagem de 30 min + acelerações.
+- Ter: velocidade leve, sem pliometria (é véspera do terra).
 
-| Semana | Dia | Teste | Como o app registra |
-|---|---|---|---|
-| W00 | sáb | Prontidão para correr (caminhada 20 min, 20 panturrilhas unipodais, equilíbrio 30 s, 10 saltitos unipodais) | `avaliacao/outro` (itens 0–4) |
-| W04 | sex | Reteste de prontidão | `avaliacao/outro` |
-| W08 | sex | 20 min contínuos em RPE 3–4 (fim da readaptação) | `avaliacao/outro` (km em 20 min) |
-| W12 | sex | 3 km controlado | `avaliacao/outro` (s) |
-| W20, W28, W36, W48 | sex | 5 km | `corrida` `teste` 5 km → conta como marca |
-| W24, W32, W40 | dom | 10 km | `corrida` `teste` 10 km → conta como marca |
-| W24, W36 | ter | 100 m | `avaliacao/outro` (s) |
-| W32, W44 | ter | 200 m | `avaliacao/outro` (s) |
-| W50 | dom | 10 km FINAL | `corrida` `teste` |
-| W52 | ter / sex | 100 m FINAL / 5 km FINAL | `avaliacao/outro` / `corrida` `teste` |
+O gerador verifica todas essas regras (`assert`) antes de gravar.
 
-Os testes de 5/10 km orientam a registrar **apenas o trecho cronometrado** (5,0–5,1 km / 10,0–10,2 km), para a
-marca ser reconhecida por `marcasProva`. Consequência: o aquecimento desses dias não entra em `km_corrida`.
-Primeiro teste de 5 km só na W20 (antes disso a corrida mais longa era de ~26 min; 5 km "a fundo" seria pico).
+**Riscos assumidos (explícitos)**
+- **Picos de carga.** O longo da W01 (48 min) passa muito de 10% da corrida mais longa dos 30 dias anteriores.
+  Há outros saltos parecidos no 1º mês. Esse critério está associado a mais lesão por sobrecarga em corredores
+  (Frandsen 2025, HRR 1,5–2,3), e progressões acima de 30% em 2 semanas afetam novatos (Nielsen 2014).
+  O usuário aceitou o risco.
+- **Pliometria.** Começa com volume de intermediário (~106 contatos; o NSCA indica 80–100 para iniciante).
+  Combinada com intervalado e 5 sessões de musculação, aumenta a carga sobre o tendão de Aquiles e o patelar,
+  justamente onde houve lesão antiga de joelho/tornozelo.
+- **Interferência com a força.** Correr mais vezes e por mais tempo reduz os ganhos de força e hipertrofia
+  (Wilson 2012). As metas de 1RM ficam mais difíceis, sobretudo o agachamento (sábado) e o terra (quarta).
+- **Testes de 10 km no domingo.** Vêm ~40 h depois do agachamento de sábado. W12 e W20 são descarga;
+  W26, W34, W42 e W50 não. Recomendo ao especialista de força deixar o sábado anterior mais leve nessas semanas.
+- **Meta 5 km < 20:00.** Mais volume e intensidade aumentam a chance, mas não a garantem.
+  O ponto de decisão continua sendo o 5 km da W10/W16. A meta é plausível se o teste da W16 der ~22–23 min ou menos.
+- **Mitigação** (sem mudar o plano): a linha de parada em toda sessão e a quinta de recuperação toda semana.
+  Dor persistente exige avaliação profissional; o app não ajusta nada sozinho.
 
-Ritmos: nenhum min/km inventado. Até a W12 tudo é RPE + teste da fala. Depois, `ritmoAlvo` cita
-"% da velocidade média do teste X (Wnn)" — sempre o último teste disponível (3 km W12 até a W20; depois 5 km;
-ritmo de 10 km usa o teste de 10 km mais recente). Faixas: limiar 85–90%; intervalos longos 97–103%;
-400 m/1 min 103–108%; ritmo de 10 km 92–95% do 5 km ou 98–101% do 10 km. Cada sessão explica a conversão
-(ritmo do teste ÷ fração) e diz que, se divergir, **o RPE manda**.
-
-## 3. Velocidade e pliometria
-- Velocidade: acelerações 20 m na Base (sáb, W13–W20); 60–80 m W21–W23; 100 m W25–W27; 120–150 m W29–W35;
-  200 m na Especificidade. Sempre: aquecimento 15 min + 3 progressivas, ~95% (não 100%), recuperação completa
-  (4–9 min caminhando), volume de 300–800 m, encerrar se a velocidade/técnica cair. Fica na terça: ~30 h antes do
-  terra, longe do agachamento.
-- Pliometria: nunca em dias seguidos; no máx. 2×/sem (ter principal; sáb ≤ 20 saltitos). Contatos (fora a corda):
-  W02–W04 ~40 → W05–W08 ~70 → Base 81 → 93 → 113 (teto ~120, faixa NSCA para iniciantes 80–100) →
-  Desenvolvimento ~80 de complexidade moderada (bounds, saltos unipodais, caixa baixa) → Especificidade ~52
-  (manutenção). Descargas: −1 série por exercício ou retirada.
-- Isometrias (panturrilha unipodal, parede, ponte) na readaptação, como preparação de tendões.
-
-## 4. "Hacks chineses"
-Não temos a conversa original; nada aqui finge que foi o combinado. Adotei **um** método com respaldo:
-**pular corda (跳绳)**, prática central da educação física escolar chinesa e item do exame esportivo do
-ensino médio (中考体育). Um ECR com 96 corredores amadores mostrou que trocar 5 min do aquecimento por corda
-(2–4×/sem, 10–20 min/sem, 10 semanas) melhorou o 3 km, o RSI e a rigidez do arco plantar (García-Pinillos 2020).
-Entra no aquecimento de pliometria/velocidade/acelerações. Os educativos clássicos (小步跑 skipping curto,
-高抬腿 skipping alto, 后蹬跑 passada saltada) também estão nos aquecimentos, mas são prática comum, com
-evidência fraca. Se o usuário tinha outro método em mente, avaliar antes de incluir.
-
-## 5. Meta 5 km < 20:00 — avaliação honesta
-20:00 = 4:00/km. Partindo do zero, com musculação pesada 5×/sem (interferência maior quando o aeróbio é corrida
-e de maior frequência/duração — Wilson 2012), a meta é **ambiciosa e incerta em 12 meses**. É plausível para quem
-tem bom histórico atlético e chega à W20 com 5 km próximos de 24 min; com 25–26 min fica em "esticada";
-acima de ~27 min, é improvável neste ciclo (melhoras de ~15–20% em um ano já são excelentes).
-Sugestão ao coordenador: manter a meta anual (pedido do usuário), mas exibir marcos intermediários **só depois**
-do teste da W20. O plano não muda sozinho; qualquer revisão é nova versão.
-10 km: meta "melhorar" → comparar W24 → W32 → W40 → W50.
-
-## 6. Evidências (fonte: PubMed; DOIs)
-- Frandsen et al., BJSM 2025 — risco de lesão aumenta quando uma sessão passa de 10% da mais longa dos 30 dias anteriores. https://doi.org/10.1136/bjsports-2024-109380
-- Nielsen et al., JOSPT 2014 — novatos que progridem >30% em 2 semanas: mais lesões ligadas à distância. https://doi.org/10.2519/jospt.2014.5164
-- Seiler & Kjerland, SJMSS 2006 — distribuição polarizada (~75–80% fácil). https://doi.org/10.1111/j.1600-0838.2004.00418.x
-- Wilson et al., JSCR 2012 — interferência do treino concorrente depende de modalidade, frequência e duração. https://doi.org/10.1519/JSC.0b013e31823a3e2d
+## Evidências (fonte: PubMed; DOIs)
+- Frandsen et al., BJSM 2025 — picos de distância por sessão acima de 10% aumentam lesão por sobrecarga. https://doi.org/10.1136/bjsports-2024-109380
+- Nielsen et al., JOSPT 2014 — progressão acima de 30% em 2 semanas em novatos. https://doi.org/10.2519/jospt.2014.5164
+- Seiler & Kjerland, SJMSS 2006 — distribuição de intensidade (maior parte fácil). https://doi.org/10.1111/j.1600-0838.2004.00418.x
+- Wilson et al., JSCR 2012 — interferência do treino concorrente (corrida, frequência, duração). https://doi.org/10.1519/JSC.0b013e31823a3e2d
 - Llanos-Lagos et al., Sports Med 2024 — pliometria e força pesada melhoram a economia de corrida. https://doi.org/10.1007/s40279-023-01978-y
-- Eihara et al., Sports Med Open 2022 — força pesada > pliometria para economia/contrarrelógio; efeito cresce com 8–14 sem. https://doi.org/10.1186/s40798-022-00511-1
-- Balsalobre-Fernández et al., JSCR 2016 — força + pliometria (até 200 saltos, 5–10 sprints curtos) 2–3×/sem melhoram a economia. https://doi.org/10.1519/JSC.0000000000001316
+- Eihara et al., Sports Med Open 2022 — força pesada × pliometria; efeito maior com 8–14 semanas. https://doi.org/10.1186/s40798-022-00511-1
+- Balsalobre-Fernández et al., JSCR 2016 — força + pliometria (até 200 saltos) 2–3×/sem. https://doi.org/10.1519/JSC.0000000000001316
 - García-Pinillos et al., IJSPP 2020 — corda no aquecimento melhora o 3 km. https://doi.org/10.1123/ijspp.2019-0529
-- Critérios de prontidão adaptados de diretrizes de retorno à corrida (Goom, Donnelly & Brockwell, 2019) e
-  dosagem de contatos de pliometria do NSCA (*Essentials of Strength Training and Conditioning*). Pausas de
-  velocidade (≈1 min a cada 10 m sprintados) são convenção de treinadores, não dado de ECR.
+- Volume de contatos: NSCA, *Essentials of Strength Training and Conditioning*. A recuperação dos tiros
+  (≈1 min a cada 10 m) é convenção de treinadores.
 
-## 7. Riscos
-- **Carga total alta**: corrida + 5 sessões de musculação + 8 h de estudo. A quinta é o único dia sem treino
-  exigente. Se a musculação também descarregar em W04/W08/…, os ciclos de fadiga ficam alinhados (CONFIRMAR com força).
-- **Segunda de qualidade** vem depois do agachamento de sábado e do longo de domingo; está posicionada assim por
-  pedido do briefing. Se as segundas saírem sistematicamente ruins, a revisão manual deve trocar seg ↔ ter.
-- **Testes de 10 km no domingo** (W24, W32, W40, W50) vêm ~40 h depois do agachamento de sábado → o agachamento
-  dessas semanas deveria ser leve (W24/W32/W40 já são descarga; **W50 não** — pedir ao especialista de força).
-- **W52**: 100 m (ter) e 5 km (sex) na mesma semana dos testes de força: o 5 km final cai numa manhã de sexta
-  (supino à tarde, sem conflito com pernas). Coordenar para que o teste de terra não seja na quarta W52 se quiserem 5 km fresco.
-- Durações de intervalados estimadas para ~4:30–5:00/km; se o usuário for mais lento, as sessões mais longas
-  (6× 1000 m, 2× 4 km) ainda cabem em 75 min (folga de ~8–10 min), mas o desaquecimento pode encurtar.
-- Clima (Brasil, dez–mar): calor/umidade às 05h30 é menor, mas a orientação "o RPE manda" protege nos dias quentes.
-- Km de aquecimento dos testes fica fora do volume no app (efeito da regra de marca 5,0–5,1 km).
+## "Hacks chineses"
+A conversa original não está disponível. Mantive só a **corda (跳绳)** no aquecimento das sessões de velocidade,
+porque tem respaldo de ensaio randomizado (García-Pinillos 2020). Os educativos 小步跑, 高抬腿 e 后蹬跑 aparecem
+como skipping, skipping alto e passada saltada, mas com evidência fraca. Não afirmo que era isso que o usuário
+tinha em mente.
 
-## 8. Pendências (dependem do usuário)
-1. Idade, massa corporal e histórico atlético/corrida (anos atrás?) — mudam a plausibilidade da meta < 20:00.
-2. Local de treino: há pista ou trecho plano medido para testes e tiros? Relógio GPS disponível?
-3. Tem corda de pular? (Sem corda: saltitar no lugar — orientação já está nas sessões.)
-4. Quais foram os "hacks chineses" mencionados? Só a corda foi incluída, por ter evidência.
-5. Superfície disponível às 05h30 (iluminação/segurança) para velocidade em dezembro–fevereiro.
-6. Se a avaliação de prontidão (W00) não der 4/4: procurar avaliação profissional antes de seguir a progressão.
-7. Coordenação com força: descarga nas mesmas semanas; agachamento leve no sábado W49/W50 (teste de 10 km final).
+## Pendências (dependem do usuário)
+1. Idade, massa corporal e histórico de corrida, que mudam a plausibilidade do 5 km < 20:00.
+2. Pista ou trecho plano medido para os testes e tiros; relógio GPS; caixa de 30–60 cm; corda.
+3. Quais eram os "hacks chineses".
+4. Iluminação e segurança às 05:30 para velocidade e pliometria.
+5. Coordenação com força: sábado mais leve antes dos 10 km de W26, W34, W42 e W50.

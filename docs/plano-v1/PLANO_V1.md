@@ -1,4 +1,11 @@
-# HARD TO KILL — Pacote do Plano Anual v1 (ciclo 11/12/2026 → 11/12/2027)
+# HARD TO KILL — Plano Anual (v1 + v2)
+
+> **v2 (11/12/2026):** corrida e preparação atlética refeitas com progressão bem mais agressiva a pedido do usuário
+> (corrida contínua desde o 1º dia, intervalado/limiar/velocidade/pliometria desde a W01, volume ~215–415 min/sem).
+> Qua/sáb continuam protegidos (pernas pesadas à tarde) e quinta segue como recuperação. Detalhes em `RELATORIO_CORRIDA.md`.
+> Com isso, as decisões C1–C3 da seção 4 deixaram de ser necessárias: o especialista evita os conflitos na origem.
+
+# Pacote do Plano Anual v1 (ciclo 11/12/2026 → 11/12/2027)
 
 Este pacote é o conteúdo **real** do plano, já no formato nativo do app (`plano/*.json`, esquema Zod de
 `src/dominio/plano/esquema.ts`). Nenhum modelo paralelo foi criado: o modelo existente do app já cobre a
@@ -79,14 +86,12 @@ Descarga física a cada 4ª semana (W04, W08, … W48). Sexta 11/12/2026 = **Dia
 - **Sáb:** fácil curto/acelerações + agachamento.
 - **Dom:** longo aeróbio, de 22 a 110 min.
 
-**Testes no ciclo:**
-- **Prontidão:** W00 e W04.
-- **20 min contínuos:** W08.
-- **3 km:** W12.
-- **5 km:** W20, W29, W36, W48 e o final na W51.
-- **10 km:** W24, W32, W40 e o final na W50.
-- **100 m:** W24, W36 e W52. **200 m:** W32 e W44.
-- **1RM verdadeiro:** W28 e W52, cada um com polimento na semana anterior.
+**Testes no ciclo (v2 — corrida agressiva a pedido do usuário):**
+- **3 km de entrada:** W00 dom (13/12), referência dos ritmos até a W04.
+- **5 km (sex):** W04, W10, W16, W22, W29, W36, W44 e o final na W51.
+- **10 km (dom):** W12, W20, W26, W34, W42 e o final na W50.
+- **100 m (ter):** W02, W06, W10, W14, W18, W24, W30, W38, W46 e W51. **200 m (ter):** W08, W16, W26, W34, W42 e W49.
+- **1RM verdadeiro:** W28 e W52 (qua terra, sex supino, sáb agachamento), sem teste de corrida de ter a sáb nessas semanas.
 - **e1RM automático:** o app calcula por Epley em toda série registrada do levantamento principal.
 
 **Metas cadastradas (só números que você confirmou):**

@@ -17,7 +17,8 @@ programado e registra a execução. **Nunca** modifica o plano em resposta a res
 - Etapa 2 (plano técnico): **aprovada** — ver `docs/PLANO_TECNICO_ETAPA2.md`.
 - Etapas 3–5 (estrutura, implementação, testes): **app implementado** (F2–F9). 42 testes de
   unidade + 30 e2e passando.
-- **Plano anual v1 carregado (11/12/2026)** em `plano/` — 2.121 atividades, 1 fase por semana (W00–W52),
+- **Plano anual carregado — versão 2 (11/12/2026)** em `plano/` — 2.176 atividades (v2: corrida/atletismo
+  mais agressivos a pedido do usuário), 1 fase por semana (W00–W52),
   produzido por 4 especialistas (força, corrida/atletismo, concurso ITA/EN, neurocognitivo). Documentação,
   decisões do coordenador e pendências: `docs/plano-v1/PLANO_V1.md` e relatórios em `docs/plano-v1/`.
   `vite.config.ts`: `maximumFileSizeToCacheInBytes` = 8 MiB (bundle com o plano passa de 2 MiB).
