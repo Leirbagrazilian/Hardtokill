@@ -1,6 +1,6 @@
 # HARD TO KILL — Plano Técnico (Etapa 2)
 
-Status: **PROPOSTA — aguardando aprovação do usuário. Nenhum código foi escrito.**
+Status: **APROVADO pelo usuário em 11/12/2026 (D1–D9 conforme recomendação).**
 Data: 11/12/2026
 Fonte de requisitos: `HARD_TO_KILL_requisitos_v2` (documento consolidado).
 Equipe ativa: 15.2 Arquitetura e Funcionalidade + especialista PWA/Android (15.7).
@@ -106,7 +106,7 @@ Modelo de dados (conceitual):
 8. Backup manual por arquivo, conforme D1.
 9. Uso exclusivo no **Chrome** do Android.
 
-## 4. Decisões que dependem do usuário
+## 4. Decisões do usuário — TODAS APROVADAS conforme a coluna "Recomendação" (11/12/2026)
 
 | Id | Pergunta | Recomendação |
 |---|---|---|
@@ -147,7 +147,7 @@ Modelo de dados (conceitual):
 
 ## 7. Próximas etapas
 
-1. Usuário responde D1–D9 e informa o modelo do tablet.
+1. ~~Usuário responde D1–D9~~ (aprovado). Pendente: modelo do tablet.
 2. Etapa 3: estrutura do projeto + `CLAUDE.md` com requisitos e decisões aprovadas.
 3. Em paralelo e fora do software: equipe 15.4 aguarda dados físicos (lacunas 1–4) e
    equipe 15.5 aguarda horários (lacuna 5).

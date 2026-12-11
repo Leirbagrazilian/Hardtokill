@@ -1,0 +1,532 @@
+HARD TO KILL DOCUMENTO DE REQUISITOS E DIRETRIZES DO PROJETO Versão de
+consolidação — 11/12/2026
+
+============================================================ 1. VISÃO
+GERAL ============================================================
+
+Nome: HARD TO KILL
+
+Conceito: Um sistema pessoal de desenvolvimento físico e intelectual. A
+proposta é tornar o usuário mais preparado física e mentalmente por meio
+de um planejamento anual estruturado, execução diária e acompanhamento
+objetivo dos resultados.
+
+O aplicativo não deve ser apenas um rastreador genérico de hábitos. Deve
+funcionar como um centro de comando para consultar o planejamento,
+executar as missões do dia e acompanhar a evolução.
+
+Pilares principais: - Desenvolvimento físico. - Desenvolvimento
+intelectual.
+
+Não incluir módulo de espiritualidade ou religião. O usuário já utiliza
+outro aplicativo para essa dimensão da vida.
+
+Período do planejamento anual: - Início: 11/12/2026. - Encerramento:
+11/12/2027.
+
+Princípio central: O planejamento é estabelecido previamente. O
+aplicativo deve apresentar o que foi programado e registrar a execução,
+sem modificar automaticamente o programa em resposta aos resultados.
+
+============================================================ 2.
+IDENTIDADE VISUAL E EXPERIÊNCIA
+============================================================
+
+Direção estética: - Militar, austera, disciplinada e funcional. -
+Referências conceituais: atletas de ultradistância, resistência,
+disciplina, preparação física e mental, ambiente militar e ideia de
+“hard to kill”. - Evitar aparência genérica, excesso de elementos
+decorativos ou gamificação infantil. - A estética deve transmitir
+seriedade, foco e execução.
+
+Preferências de interface: - Tema exclusivamente escuro. - Idioma:
+português. - Interface otimizada prioritariamente para tablet Android,
+mas responsiva e utilizável em celulares. - Aplicativo instalável na
+tela inicial, com ícone próprio. - Experiência em tela cheia, sem
+aparência de navegador ou barra de endereço. - Tela de abertura (splash
+screen) com o brasão do HARD TO KILL. - O brasão e a identidade visual
+serão desenvolvidos dentro do projeto, caso ainda não exista um arquivo
+de marca fornecido pelo usuário. - Navegação por barra inferior. -
+Abertura no Dashboard, não diretamente na missão diária.
+
+Paleta sugerida para orientar a identidade: - Preto e grafite como
+base. - Branco para texto e contraste. - Vermelho escuro para alertas e
+intensidade. - Dourado envelhecido como acento. A paleta é uma direção
+visual, não uma obrigação rígida caso o desenvolvimento de uma
+identidade mais coerente recomende ajustes.
+
+============================================================ 3.
+PLATAFORMA, INSTALAÇÃO E ARMAZENAMENTO
+============================================================
+
+Dispositivo principal: - Tablet Android. - Compatibilidade adicional com
+celular.
+
+Instalação: - Priorizar uma aplicação web instalável (PWA), se isso
+atender aos requisitos de instalação, tela cheia e funcionamento
+pretendido. - A aplicação deve ter ícone próprio e splash screen. -
+Verificar limitações reais do Android/PWA e explicar qualquer restrição
+relevante.
+
+Conectividade: - Não é necessário oferecer funcionamento offline. - O
+aplicativo pode depender de conexão com a internet.
+
+Uso: - Exclusivamente pessoal. - Não haverá cadastro de outros
+usuários. - Não haverá tela de login, cadastro, e-mail, senha ou
+pareamento. - O usuário quer abrir o aplicativo e acessar diretamente o
+Dashboard.
+
+Sincronização: - O usuário provavelmente utilizará apenas o tablet. -
+Não é necessário implementar sincronização entre dispositivos. -
+Priorizar simplicidade e custo zero. - Preferir armazenamento local no
+dispositivo, sem conta ou serviço pago. - Não implementar autenticação
+ou infraestrutura de sincronização sem necessidade. - Informar
+claramente as consequências do armazenamento local, especialmente risco
+de perda dos dados se o dispositivo ou os dados do navegador forem
+apagados. - Se houver necessidade técnica de hospedagem, priorizar
+opções gratuitas e explicar limites e dependências.
+
+============================================================ 4.
+ESTRUTURA DE NAVEGAÇÃO
+============================================================
+
+A navegação principal deve utilizar uma barra inferior.
+
+Seções principais previstas: - Dashboard. - Físico. - Intelectual. -
+Calendário. - Relatórios / histórico.
+
+A organização exata das abas pode ser refinada durante o projeto, desde
+que todas as funções sejam acessíveis de maneira simples e a barra
+inferior permaneça como padrão de navegação.
+
+============================================================ 5.
+DASHBOARD ============================================================
+
+O Dashboard é a tela inicial e o centro de comando.
+
+Deve apresentar uma visão geral do dia, incluindo: - Progresso geral
+diário, em percentual. - Missões programadas para o dia. - Situação das
+missões físicas. - Situação das missões intelectuais. - Metas diárias e
+progresso em direção a elas. - Indicadores objetivos de desempenho. -
+Consistência e sequência de dias com 100% de conclusão.
+
+O painel deve ser claro e funcional, evitando excesso de informação.
+
+Ao selecionar uma missão do dia, o usuário deve conseguir acessar os
+detalhes e iniciar sua execução.
+
+============================================================ 6.
+PLANEJAMENTO E CALENDÁRIO
+============================================================
+
+O aplicativo terá calendário mensal integrado ao planejamento anual.
+
+O calendário deve: - Permitir navegar pelas datas do ciclo anual. -
+Mostrar atividades previstas em cada dia. - Diferenciar visualmente
+categorias e estados por cores. - Permitir abrir qualquer data e
+consultar os detalhes do planejamento.
+
+Cores inicialmente sugeridas: - Vermelho: treinamento físico. - Dourado:
+desenvolvimento intelectual. - Cinza: descanso ou recuperação. - Verde:
+missão concluída.
+
+Consulta antecipada: - O usuário pode consultar os detalhes de
+atividades futuras. - Pode visualizar exercícios, horários, metas e
+orientações programadas. - Não pode iniciar, registrar ou marcar como
+concluída uma atividade futura. - A execução só é liberada na data
+programada.
+
+Separação entre planejamento e execução: - O calendário é uma área de
+consulta. - O registro da execução acontece na área da missão diária, na
+data correspondente. - Não permitir alterações do planejamento pelo
+calendário.
+
+============================================================ 7. MISSÃO
+DIÁRIA E EXECUÇÃO
+============================================================
+
+Ao chegar a data programada, o aplicativo deve disponibilizar uma tela
+de missão diária reunindo todas as atividades previstas para aquele dia.
+
+Para cada atividade: - Exibir o planejamento e as orientações. -
+Permitir iniciar e encerrar uma sessão. - Registrar automaticamente o
+tempo decorrido entre início e encerramento. - Permitir inserir os
+resultados quantitativos relevantes. - Permitir marcar a atividade como
+concluída.
+
+Exemplos de dados quantitativos: - Musculação: exercícios, cargas,
+séries e repetições, conforme o planejamento. - Corrida: distância,
+tempo, ritmo e outros indicadores previstos. - Estudos: tempo líquido,
+quantidade de questões, acertos e erros. - Outras atividades: métricas
+específicas definidas no planejamento.
+
+O sistema deve registrar o que foi planejado e o que foi efetivamente
+realizado, permitindo comparação posterior.
+
+Não criar mecanismos de gamificação: - Sem XP. - Sem níveis. - Sem
+patentes desbloqueáveis. - Sem recompensas artificiais. O progresso deve
+ser demonstrado por métricas reais.
+
+============================================================ 8. REGRAS
+DE CONCLUSÃO E INTEGRIDADE
+============================================================
+
+Bloqueio de atividades futuras: - Nunca permitir marcar como concluída
+uma atividade cuja data ainda não chegou. - Nunca permitir registrar
+antecipadamente resultados de atividades futuras.
+
+Encerramento diário: - Ao terminar o dia, atividades não concluídas
+devem ser encerradas automaticamente como não realizadas. - Não
+transferir atividades pendentes para o dia seguinte. - Preservar o
+registro da missão perdida no histórico.
+
+Registros: - Os registros salvos devem ser imutáveis. - Não oferecer
+edição ou correção posterior dos registros. - A interface deve deixar
+essa regra clara antes da confirmação do salvamento, para reduzir
+erros. - O planejamento também deve ser previamente estabelecido; não
+deve ser alterado automaticamente pelo aplicativo.
+
+Consistência: - Calcular percentual de missões concluídas. - Registrar
+dias completos. - Identificar atividades pendentes durante o dia. -
+Manter contador de dias consecutivos com 100% de conclusão. - Manter
+histórico de missões não realizadas.
+
+============================================================ 9.
+DESENVOLVIMENTO FÍSICO
+============================================================
+
+O módulo físico deve apresentar e registrar o planejamento físico anual.
+
+Objetivos e referências já mencionados pelo usuário: - Corrida de 5 km
+abaixo de 20 minutos. - Melhorar o desempenho nos 10 km. - Utilizar
+progressão de distâncias maiores, inclusive treinos de 15–20 km, como
+ferramenta para desenvolver capacidade aeróbica e melhorar os 5 km e 10
+km; não são necessariamente provas-alvo independentes. - Desenvolver
+velocidade e aceleração, incluindo trabalho de velocidade para 100 m e
+200 m, com aquecimento, recuperação e progressão adequados. - Incluir,
+conforme avaliação e programação, trabalho de impulsão, pliometria,
+isometria e potência. - Desenvolver força nos levantamentos principais.
+
+Metas de força mencionadas: - Supino: 120 kg de 1RM. - Agachamento: 150
+kg de 1RM. - Terra: meta ainda incerta entre 175 kg e 200 kg de 1RM;
+precisa ser definida antes da programação final.
+
+Rotina de musculação informada: - Segunda-feira: sessão de hipertrofia
+de peito. - Terça-feira: sessão de hipertrofia de costas. -
+Quarta-feira: sessão completa de membros inferiores, com levantamento
+terra como primeiro exercício. - Quinta-feira: sem musculação. -
+Sexta-feira: sessão completa de membros superiores, com supino como
+primeiro exercício. - Sábado: sessão de membros inferiores, com
+agachamento como primeiro exercício. - Domingo: sem musculação.
+
+O usuário já possui programação para os exercícios acessórios e de
+hipertrofia. O aplicativo deve registrar e apresentar essa programação,
+sem precisar inventar um programa completo de musculação.
+
+Organização diária desejada: - Treinos de corrida ou preparação atlética
+preferencialmente cedo, por volta de 05h30. - Musculação depois do
+almoço / à tarde. - O usuário deseja atividades distribuídas ao longo da
+semana, mas isso não significa intensidade alta todos os dias. O
+planejamento deve preservar recuperação e alternar cargas.
+
+Dados físicos atuais informados durante o levantamento: - Corrida de 5
+km estimada em aproximadamente 29 minutos após interrupção. -
+Agachamento: aproximadamente 90 kg x 2. - Levantamento terra:
+aproximadamente 130 kg x 4, com repetições em reserva. - Supino: marca
+atual ainda não informada.
+
+Segurança e fundamentação: - O planejamento de treinamento deve ser
+elaborado separadamente do desenvolvimento do software. - Não deixar o
+Claude inventar cargas, progressões ou sessões sem base. - Pesquisar e
+fundamentar a programação com fontes confiáveis de ciência do exercício,
+priorizando PubMed, ACSM e literatura científica de qualidade. -
+Construir progressão realista, gradual e individualizada. - Considerar
+histórico de lesões e situação atual antes de prescrever corrida,
+sprint, pliometria ou exercícios de alto impacto. A segurança e a
+recuperação têm prioridade. - Não interpretar “atividade diária” como
+obrigação de realizar sessões intensas diariamente.
+
+============================================================ 10.
+DESENVOLVIMENTO INTELECTUAL
+============================================================
+
+O módulo intelectual será voltado à organização e ao registro dos
+estudos para: - ITA (Instituto Tecnológico de Aeronáutica). - Escola
+Naval.
+
+O usuário já possui curso preparatório e mentoria. O aplicativo não
+precisa criar conteúdo pedagógico, ensinar matérias ou substituir a
+organização do curso.
+
+Meta: - Pelo menos 8 horas líquidas de estudo por dia. - Aulas do curso
+e mentorias contam dentro dessas 8 horas, não são horas adicionais.
+
+Organização: - Blocos de estudo de até 2 horas. - Registro de aulas. -
+Registro de mentorias. - Registro de estudo individual. - Registro de
+resolução de questões. - Registro de revisões.
+
+Métricas: - Horas líquidas estudadas. - Quantidade de questões
+resolvidas. - Quantidade e percentual de acertos e erros. - Evolução
+diária, mensal e anual.
+
+Não incluir: - Gerenciamento detalhado de disciplinas. - Criação de
+cronograma pedagógico ou conteúdo didático. - Biblioteca de PDFs ou
+materiais. - Funcionalidades que dupliquem o trabalho já feito pelo
+curso e pela mentoria.
+
+============================================================ 11.
+RELATÓRIOS, HISTÓRICO E MÉTRICAS
+============================================================
+
+O aplicativo deve oferecer: - Gráficos de evolução semanal, mensal e
+anual. - Métricas físicas e intelectuais. - Percentual de missões
+cumpridas. - Dias completos. - Atividades não realizadas. - Sequência de
+dias com 100% de conclusão. - Histórico completo do ciclo anual. -
+Comparação entre o que foi planejado e o que foi realizado. - Relatório
+de encerramento diário (After Action Report). - Revisão mensal com
+comparação entre metas planejadas e resultados alcançados.
+
+Não incluir: - Tela específica de revisão semanal. - Exportação de
+relatórios para PDF ou Excel. - Perfil físico separado com peso, medidas
+e outros dados corporais. - Gerenciamento individual de desempenho por
+disciplina.
+
+O After Action Report diário deve mostrar: - O que estava programado. -
+O que foi concluído. - O que não foi realizado. - Tempo registrado. -
+Resultados quantitativos. - Percentual geral de conclusão do dia.
+
+============================================================ 12.
+FUNCIONALIDADES EXPLICITAMENTE NÃO DESEJADAS
+============================================================
+
+Não desenvolver: - Módulo espiritual ou religioso. - Gamificação com XP,
+níveis ou patentes. - Notificações ou lembretes programados. - Tela de
+login, cadastro, e-mail ou senha. - Pareamento de dispositivos. -
+Sincronização entre dispositivos. - Funcionamento offline como
+requisito. - Área de configurações para alterar metas, horários ou
+planejamento. - Edição de registros depois de salvos. - Marcação
+antecipada de atividades futuras. - Transferência automática de
+atividades não concluídas para o dia seguinte. - Perfil físico com peso
+e medidas. - Gestão individual por disciplinas. - Biblioteca de
+documentos. - Revisão semanal dedicada. - Contagem regressiva para o
+encerramento do ciclo. - Exportação de relatórios.
+
+============================================================ 13.
+DIRETRIZES PARA O DESENVOLVIMENTO COM CLAUDE
+============================================================
+
+O desenvolvimento deve ocorrer por etapas, não por meio de um único
+pedido genérico para construir tudo de uma vez.
+
+Sequência recomendada:
+
+ETAPA 1 — CONTEXTUALIZAÇÃO - Apresentar o conceito do HARD TO KILL. -
+Apresentar este documento como fonte principal de requisitos. - Explicar
+as prioridades, restrições e funcionalidades explicitamente rejeitadas.
+
+ETAPA 2 — PLANEJAMENTO TÉCNICO - Propor arquitetura e tecnologias. -
+Priorizar solução gratuita, simples, estável e adequada a tablet
+Android. - Avaliar PWA e armazenamento local. - Explicar limitações de
+instalação, tela cheia, persistência e backup. - Não começar a
+implementação antes de apresentar o plano técnico.
+
+ETAPA 3 — ESTRUTURA DO PROJETO - Criar a estrutura de arquivos. -
+Preparar documentação persistente do projeto, por exemplo CLAUDE.md. -
+Registrar decisões técnicas e requisitos para evitar perda de contexto
+entre sessões.
+
+ETAPA 4 — IMPLEMENTAÇÃO MODULAR - Desenvolver uma funcionalidade por
+vez. - Manter consistência visual e técnica. - Evitar funcionalidades
+não solicitadas. - Não substituir requisitos por decisões arbitrárias
+sem explicar e obter aprovação quando necessário.
+
+ETAPA 5 — INTEGRAÇÃO E TESTES - Testar navegação, calendário, bloqueio
+de datas futuras, cronômetros, registros, cálculos e relatórios. -
+Testar persistência dos dados após fechar e reabrir o aplicativo. -
+Testar responsividade em tablet e celular. - Testar instalação e
+experiência de tela cheia no Android.
+
+ETAPA 6 — AUDITORIA - Revisar todos os requisitos deste documento. -
+Identificar funcionalidades ausentes, erros, inconsistências e riscos de
+perda de dados. - Corrigir os problemas encontrados. - Entregar um
+resumo do que foi implementado e do que permanece limitado.
+
+Regras para o Claude: - Não inventar dados de treinamento ou estudo. -
+Não alterar a filosofia do produto. - Não implementar funcionalidades
+explicitamente rejeitadas. - Não criar complexidade sem benefício
+claro. - Explicar limitações técnicas e custos antes de escolher
+serviços pagos. - Priorizar código organizado, manutenção simples e
+confiabilidade. - Fazer testes reais, não apenas afirmar que a aplicação
+está pronta.
+
+============================================================ 14. PONTOS
+AINDA NÃO DEFINIDOS
+============================================================
+
+Os pontos abaixo não devem ser inventados silenciosamente. Devem ser
+resolvidos antes da programação anual ou durante o planejamento técnico:
+
+1.  Meta final do levantamento terra: 175 kg ou 200 kg de 1RM.
+2.  Marca atual de supino e avaliação das marcas atuais dos
+    levantamentos.
+3.  Dados recentes de corrida e volume semanal real, necessários para
+    planejar progressão com segurança.
+4.  Detalhes finais da programação de corrida, velocidade, pliometria e
+    preparação atlética.
+5.  Horários exatos dos blocos de estudo, aulas e mentorias.
+6.  Dados completos do planejamento anual físico e intelectual.
+7.  Confirmação da tecnologia de armazenamento local e estratégia de
+    backup.
+8.  Confirmação das limitações de instalação PWA e tela cheia no modelo
+    específico do tablet Android.
+
+Importante: O planejamento anual precisa estar definido antes de ser
+carregado no aplicativo. O software deve executar e acompanhar o
+planejamento aprovado; não deve ser responsável por inventar a
+prescrição.
+
+============================================================ FIM DO
+DOCUMENTO ============================================================
+
+
+
+============================================================
+15. MÉTODO DE EQUIPE MULTIDISCIPLINAR NO CLAUDE
+============================================================
+
+Princípio:
+Para cada frente relevante do projeto, Claude deve organizar uma equipe
+de quatro especialistas com responsabilidades complementares. A equipe
+deve analisar o problema sob perspectivas diferentes, discutir riscos,
+avaliar alternativas e entregar uma recomendação integrada.
+
+A equipe não deve ser apenas uma lista de quatro opiniões genéricas.
+Cada integrante precisa ter:
+- Uma especialidade clara.
+- Uma responsabilidade delimitada.
+- Critérios próprios de avaliação.
+- Uma contribuição concreta para a decisão ou entrega.
+
+Uso de subagentes:
+- Se o ambiente do Claude oferecer subagentes ou agentes especializados,
+  utilizá-los quando isso trouxer ganho real.
+- Se não houver esse recurso, simular as quatro perspectivas de forma
+  explícita, sem afirmar que agentes independentes foram executados.
+- Não criar agentes para tarefas triviais que possam ser resolvidas
+  diretamente.
+- Não desperdiçar tokens repetindo o mesmo contexto. Manter um contexto
+  central do projeto e fornecer a cada equipe apenas os requisitos
+  relevantes à sua frente.
+- Ao final, um responsável pela integração deve consolidar as
+  contribuições, resolver divergências e apresentar uma decisão única.
+- Se houver discordância importante, registrar as alternativas, os
+  riscos e a justificativa da escolha.
+- Nenhuma equipe pode alterar requisitos já aprovados sem apontar o
+  motivo e solicitar aprovação.
+
+Equipes recomendadas por frente:
+
+15.1. IDENTIDADE VISUAL E DESIGN
+1. Diretor de arte / designer de marca: define conceito visual,
+   brasão, tipografia, paleta e consistência da identidade.
+2. Designer de produto (UI): organiza hierarquia visual, componentes,
+   telas, cores e estados da interface.
+3. Especialista em UX: avalia clareza, fluxo de navegação, facilidade
+   de uso e redução de fricção.
+4. Especialista em design responsivo e acessibilidade: verifica
+   legibilidade, contraste, alvos de toque e adaptação a tablet e celular.
+
+15.2. ARQUITETURA E FUNCIONALIDADE
+1. Arquiteto de software: define estrutura, tecnologias, organização
+   do código e decisões técnicas.
+2. Desenvolvedor frontend: implementa telas, componentes e navegação.
+3. Especialista em dados e persistência: define modelo de dados,
+   armazenamento local, integridade e estratégia de backup.
+4. Engenheiro de QA / testes: define cenários, valida regras e procura
+   falhas antes da entrega.
+
+15.3. DASHBOARD, MISSÕES E CALENDÁRIO
+1. Especialista em produto: traduz os requisitos em fluxos e
+   comportamentos objetivos.
+2. Designer de interação: organiza a experiência de consulta e
+   execução das missões.
+3. Desenvolvedor de lógica: implementa datas, estados, bloqueios,
+   percentuais e encerramento diário.
+4. QA de regras: testa datas futuras, virada do dia, missões
+   concluídas, não realizadas e histórico.
+
+15.4. DESENVOLVIMENTO FÍSICO
+1. Especialista em treinamento de força: avalia a organização das
+   sessões, levantamentos e métricas de força.
+2. Especialista em corrida e condicionamento: avalia volume,
+   intensidade, velocidade, resistência e progressão.
+3. Especialista em preparação atlética: avalia potência, saltos,
+   aceleração, mobilidade e distribuição de carga.
+4. Revisor científico e de segurança: verifica evidências, coerência,
+   recuperação, limitações e riscos.
+
+A equipe física deve trabalhar com fontes científicas confiáveis e
+distinguir evidência, hipótese e decisão prática. Não deve prescrever
+treinos, cargas ou progressões sem dados suficientes. O planejamento
+físico deve ser validado separadamente antes de ser cadastrado no app.
+
+15.5. DESENVOLVIMENTO INTELECTUAL
+1. Especialista em planejamento de estudos: avalia distribuição de
+   blocos e cumprimento da meta diária.
+2. Especialista em preparação para exames: verifica se a organização
+   atende ao contexto de ITA e Escola Naval, sem inventar conteúdo.
+3. Especialista em métricas de aprendizagem: define registros úteis,
+   como tempo líquido, questões e acertos.
+4. Especialista em UX de produtividade: simplifica o registro e evita
+   transformar o app em um segundo sistema de curso ou mentoria.
+
+15.6. RELATÓRIOS, MÉTRICAS E CONSISTÊNCIA
+1. Analista de dados: define indicadores e fórmulas.
+2. Especialista em visualização: escolhe gráficos adequados e legíveis.
+3. Especialista em integridade de dados: verifica consistência,
+   imutabilidade e histórico.
+4. QA analítico: testa cálculos, totais, percentuais, sequências e
+   comparações entre planejado e realizado.
+
+15.7. INSTALAÇÃO, DESEMPENHO E QUALIDADE FINAL
+1. Especialista em PWA / Android: verifica instalação, ícone, splash
+   screen e modo de tela cheia.
+2. Especialista em desempenho: avalia velocidade, consumo de recursos
+   e estabilidade.
+3. Especialista em segurança e privacidade: avalia armazenamento,
+   exposição e riscos de perda ou acesso indevido.
+4. QA de dispositivos: valida a experiência em tablet Android e em
+   telas menores.
+
+Fluxo de trabalho de cada equipe:
+1. Receber o objetivo e os requisitos pertinentes.
+2. Analisar individualmente a frente sob cada especialidade.
+3. Comparar as propostas e identificar conflitos ou lacunas.
+4. Construir uma solução integrada e compatível com o documento.
+5. Definir critérios objetivos de aceite.
+6. Entregar a recomendação ao responsável pela integração.
+7. Após a implementação, revisar o resultado e testar os critérios.
+
+Regra de eficiência:
+Não é necessário mobilizar todas as equipes simultaneamente. Claude deve
+ativar apenas a equipe correspondente à etapa em andamento. A equipe de
+integração mantém a visão global e garante que as decisões locais não
+prejudiquem o restante do aplicativo.
+
+Prompt-base para iniciar cada frente:
+
+“Para esta frente do projeto HARD TO KILL, organize uma equipe de quatro
+especialistas com competências complementares e papéis explícitos.
+Use subagentes reais se o ambiente permitir; caso contrário, apresente
+as quatro perspectivas sem fingir que são agentes independentes.
+Cada especialista deve analisar os requisitos relevantes, apontar
+riscos e propor soluções. Em seguida, promovam uma revisão cruzada,
+resolvam divergências e entreguem uma recomendação integrada, com
+decisões, justificativas, riscos e critérios de aceite. Respeitem
+integralmente o documento de requisitos e não adicionem funcionalidades
+não solicitadas. Se faltar informação essencial, sinalizem a lacuna em
+vez de inventar.”
+
+============================================================
+FIM DO DOCUMENTO
+============================================================

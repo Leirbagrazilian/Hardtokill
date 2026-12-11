@@ -1,0 +1,103 @@
+# HARD TO KILL — Contexto persistente do projeto
+
+Leia este arquivo inteiro antes de qualquer trabalho. Ele existe para evitar perda de
+contexto entre sessões. Em caso de dúvida, a fonte principal é `docs/REQUISITOS_v2.txt`.
+
+## O que é
+Sistema pessoal de desenvolvimento **físico** e **intelectual**. Centro de comando para
+consultar o planejamento anual, executar as missões do dia e acompanhar a evolução com
+métricas reais. Usuário único. Ciclo: **11/12/2026 a 11/12/2027**.
+
+**Princípio central:** o planejamento é estabelecido previamente. O app apresenta o
+programado e registra a execução. **Nunca** modifica o plano em resposta a resultados e
+**nunca** inventa prescrição de treino ou estudo.
+
+## Estado atual
+- Etapa 1 (contextualização): concluída.
+- Etapa 2 (plano técnico): **aprovada** — ver `docs/PLANO_TECNICO_ETAPA2.md`.
+- Etapa 3 (estrutura): em andamento — este arquivo. **Nenhum código escrito ainda.**
+- O usuário pediu explicitamente: **não programar até autorização expressa.**
+
+## Decisões técnicas aprovadas
+- PWA estática: TypeScript + React + Vite + vite-plugin-pwa + Dexie (IndexedDB).
+- Sem servidor de aplicação, sem banco remoto, sem login, sem sincronização.
+- Hospedagem gratuita: GitHub Pages (repositório público aceito pelo usuário — D5).
+- Navegador alvo: Chrome no Android (tablet prioritário, celular compatível).
+- Manifest: `display: fullscreen` (fallback `standalone`), ícones 192/512 px, fundo preto.
+  Splash nativa do Android é gerada automaticamente; splash interna com brasão em seguida.
+- Plano anual empacotado no build como dados versionados e validados por esquema;
+  somente leitura no app. Mudar o plano = nova publicação deliberada.
+- Registros **append-only**, com cópia do planejado, versão do plano e hash encadeado.
+  Não existe operação de editar ou apagar registro.
+- Relatórios/percentuais/sequências são calculados a partir dos registros, nunca armazenados.
+- Encerramento diário executado ao abrir o app (PWA não roda em segundo plano).
+- Fuso horário fixo: America/Sao_Paulo.
+- Solicitar `navigator.storage.persist()` e mostrar o resultado.
+
+## Decisões do usuário (D1–D9, aprovadas em 11/12/2026)
+- **D1** Backup manual em arquivo JSON (dados brutos, não relatório). Restauração somente
+  em app vazio e recusada se a integridade (hash encadeado) não conferir.
+- **D2** Cronômetro com pausa; registrar tempo bruto e tempo líquido em todas as atividades.
+- **D3** Conferir a hora com o cabeçalho `Date` do servidor de hospedagem; sem conexão ou
+  divergência de alguns minutos → bloquear registro (consulta continua livre).
+- **D4** Sessão pertence ao dia em que começou; tolerância até 02h00 apenas para encerrar
+  sessão já iniciada.
+- **D5** Repositório público / GitHub Pages aceito.
+- **D6** Dias de descanso não contam como missão; dia só de descanso não quebra nem soma
+  à sequência de 100%.
+- **D7** Estudo em blocos planejados (até 2 h, com horário) no plano; meta de 8 h exibida
+  como soma do tempo líquido. Aulas e mentorias contam dentro das 8 h.
+- **D8** Histórico começa no primeiro dia com plano carregado; dias anteriores não viram
+  "não realizados".
+- **D9** Indicador discreto "último backup há N dias" no Dashboard (não é notificação).
+
+## Regras invioláveis do produto
+- Tema exclusivamente escuro, interface em português, estética militar e austera.
+- Barra inferior: Dashboard · Físico · Intelectual · Calendário · Relatórios. Abre no Dashboard.
+- Atividade futura: pode ser **consultada**, nunca iniciada, registrada ou concluída.
+- Calendário é só consulta; execução acontece na missão diária, na data correta.
+- Ao fim do dia, pendentes viram "não realizado"; **nada é transferido** para o dia seguinte.
+- Interface avisa que o registro é imutável **antes** de confirmar o salvamento.
+- Cores do calendário: vermelho = físico, dourado = intelectual, cinza = descanso,
+  verde = concluída.
+
+## NÃO implementar (seção 12 dos requisitos)
+Módulo espiritual/religioso · XP, níveis, patentes, recompensas · notificações/lembretes ·
+login/cadastro/e-mail/senha · pareamento · sincronização · offline como requisito ·
+tela de configurações de metas/horários/plano · edição de registros · marcação antecipada ·
+transferência de pendências · perfil com peso/medidas · gestão por disciplina ·
+biblioteca de documentos · revisão semanal dedicada · contagem regressiva do ciclo ·
+exportação de relatórios (PDF/Excel).
+
+## Lacunas abertas (não inventar — seção 14)
+1. Meta do terra: 175 ou 200 kg de 1RM.
+2. Marca atual de supino; reavaliação das marcas.
+3. Dados recentes de corrida e volume semanal.
+4. Detalhes de corrida, velocidade, pliometria; histórico de lesões.
+5. Horários dos blocos de estudo, aulas e mentorias.
+6. Plano anual físico e intelectual completo.
+7. ~~Armazenamento e backup~~ — resolvido (D1).
+8. Limitações PWA no tablet específico — **modelo do tablet ainda não informado**.
+
+## Método de trabalho (seção 15 dos requisitos)
+- Claude atua como coordenador/integrador. Para cada frente, quatro especialistas com
+  papéis explícitos (15.1 a 15.7). Ativar só a equipe da etapa em curso.
+- Sem subagentes reais salvo pedido do usuário; as perspectivas são apresentadas
+  explicitamente, sem fingir que agentes independentes foram executados.
+- A equipe física (15.4) não prescreve nada sem dados e fontes (PubMed, ACSM).
+  O planejamento físico é validado separadamente do software.
+- Nenhuma equipe altera requisito aprovado sem justificar e pedir aprovação.
+- Testes reais antes de afirmar que algo funciona.
+
+## Ordem de implementação prevista (quando autorizada)
+1. Identidade visual (15.1): brasão, ícones, paleta, tipografia.
+2. Esqueleto PWA + navegação + persistência (15.2).
+3. Dashboard, missão diária, calendário, regras de data (15.3).
+4. Módulos físico e intelectual (registro de métricas) (15.5 / formato de dados do 15.4).
+5. Relatórios, After Action Report, revisão mensal (15.6).
+6. Instalação, desempenho, testes em dispositivo (15.7).
+7. Auditoria final contra `docs/REQUISITOS_v2.txt`.
+
+## Documentos
+- `docs/REQUISITOS_v2.txt` — requisitos originais do usuário (fonte principal).
+- `docs/PLANO_TECNICO_ETAPA2.md` — plano técnico aprovado, riscos e critérios de aceite.
