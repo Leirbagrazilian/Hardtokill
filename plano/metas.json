@@ -1,0 +1,172 @@
+{
+ "anuais": [
+  {
+   "id": "meta-5km",
+   "pilar": "fisico",
+   "descricao": "5 km abaixo de 20:00 (teste oficial do plano)",
+   "metrica": "melhor_5km_min",
+   "alvo": 19.99,
+   "sentido": "menor",
+   "unidade": "min"
+  },
+  {
+   "id": "meta-supino",
+   "pilar": "fisico",
+   "descricao": "Supino 120 kg de 1RM (teste ou e1RM)",
+   "metrica": "e1rm_supino",
+   "alvo": 120,
+   "sentido": "maior",
+   "unidade": "kg"
+  },
+  {
+   "id": "meta-agachamento",
+   "pilar": "fisico",
+   "descricao": "Agachamento 150 kg de 1RM (teste ou e1RM)",
+   "metrica": "e1rm_agachamento",
+   "alvo": 150,
+   "sentido": "maior",
+   "unidade": "kg"
+  },
+  {
+   "id": "meta-horas-ciclo",
+   "pilar": "intelectual",
+   "descricao": "Horas líquidas de estudo no ciclo (8 h × dias planejados = 2920 h)",
+   "metrica": "horas_estudo",
+   "alvo": 2920,
+   "sentido": "maior",
+   "unidade": "h"
+  }
+ ],
+ "mensais": [
+  {
+   "id": "meta-horas-2026-12",
+   "mes": "2026-12",
+   "pilar": "intelectual",
+   "descricao": "Horas líquidas de estudo planejadas no mês (160 h)",
+   "metrica": "horas_estudo",
+   "alvo": 160,
+   "sentido": "maior",
+   "unidade": "h"
+  },
+  {
+   "id": "meta-horas-2027-01",
+   "mes": "2027-01",
+   "pilar": "intelectual",
+   "descricao": "Horas líquidas de estudo planejadas no mês (248 h)",
+   "metrica": "horas_estudo",
+   "alvo": 248,
+   "sentido": "maior",
+   "unidade": "h"
+  },
+  {
+   "id": "meta-horas-2027-02",
+   "mes": "2027-02",
+   "pilar": "intelectual",
+   "descricao": "Horas líquidas de estudo planejadas no mês (224 h)",
+   "metrica": "horas_estudo",
+   "alvo": 224,
+   "sentido": "maior",
+   "unidade": "h"
+  },
+  {
+   "id": "meta-horas-2027-03",
+   "mes": "2027-03",
+   "pilar": "intelectual",
+   "descricao": "Horas líquidas de estudo planejadas no mês (248 h)",
+   "metrica": "horas_estudo",
+   "alvo": 248,
+   "sentido": "maior",
+   "unidade": "h"
+  },
+  {
+   "id": "meta-horas-2027-04",
+   "mes": "2027-04",
+   "pilar": "intelectual",
+   "descricao": "Horas líquidas de estudo planejadas no mês (240 h)",
+   "metrica": "horas_estudo",
+   "alvo": 240,
+   "sentido": "maior",
+   "unidade": "h"
+  },
+  {
+   "id": "meta-horas-2027-05",
+   "mes": "2027-05",
+   "pilar": "intelectual",
+   "descricao": "Horas líquidas de estudo planejadas no mês (248 h)",
+   "metrica": "horas_estudo",
+   "alvo": 248,
+   "sentido": "maior",
+   "unidade": "h"
+  },
+  {
+   "id": "meta-horas-2027-06",
+   "mes": "2027-06",
+   "pilar": "intelectual",
+   "descricao": "Horas líquidas de estudo planejadas no mês (240 h)",
+   "metrica": "horas_estudo",
+   "alvo": 240,
+   "sentido": "maior",
+   "unidade": "h"
+  },
+  {
+   "id": "meta-horas-2027-07",
+   "mes": "2027-07",
+   "pilar": "intelectual",
+   "descricao": "Horas líquidas de estudo planejadas no mês (248 h)",
+   "metrica": "horas_estudo",
+   "alvo": 248,
+   "sentido": "maior",
+   "unidade": "h"
+  },
+  {
+   "id": "meta-horas-2027-08",
+   "mes": "2027-08",
+   "pilar": "intelectual",
+   "descricao": "Horas líquidas de estudo planejadas no mês (248 h)",
+   "metrica": "horas_estudo",
+   "alvo": 248,
+   "sentido": "maior",
+   "unidade": "h"
+  },
+  {
+   "id": "meta-horas-2027-09",
+   "mes": "2027-09",
+   "pilar": "intelectual",
+   "descricao": "Horas líquidas de estudo planejadas no mês (240 h)",
+   "metrica": "horas_estudo",
+   "alvo": 240,
+   "sentido": "maior",
+   "unidade": "h"
+  },
+  {
+   "id": "meta-horas-2027-10",
+   "mes": "2027-10",
+   "pilar": "intelectual",
+   "descricao": "Horas líquidas de estudo planejadas no mês (248 h)",
+   "metrica": "horas_estudo",
+   "alvo": 248,
+   "sentido": "maior",
+   "unidade": "h"
+  },
+  {
+   "id": "meta-horas-2027-11",
+   "mes": "2027-11",
+   "pilar": "intelectual",
+   "descricao": "Horas líquidas de estudo planejadas no mês (240 h)",
+   "metrica": "horas_estudo",
+   "alvo": 240,
+   "sentido": "maior",
+   "unidade": "h"
+  },
+  {
+   "id": "meta-horas-2027-12",
+   "mes": "2027-12",
+   "pilar": "intelectual",
+   "descricao": "Horas líquidas de estudo planejadas no mês (88 h)",
+   "metrica": "horas_estudo",
+   "alvo": 88,
+   "sentido": "maior",
+   "unidade": "h"
+  }
+ ]
+}

@@ -13,6 +13,7 @@ import { Horizonte } from '../componentes/Cenario';
 import { fraseDoDia, NOME, saudacao } from '../motivacao';
 import type { AtividadePlanejada } from '../../dominio/tipos';
 import { Icone } from '../componentes/Icones';
+import { SuplementacaoCard } from '../componentes/SuplementacaoCard';
 
 export function Dashboard() {
   const app = useApp();
@@ -22,6 +23,7 @@ export function Dashboard() {
     return (
       <Pagina titulo="Hoje" sub={dataPorExtenso(hoje)}>
         {app.carregando ? null : <PlanoAusente />}
+        {!app.carregando && <SuplementacaoCard />}
       </Pagina>
     );
   }
@@ -30,6 +32,7 @@ export function Dashboard() {
     return (
       <Pagina titulo="Hoje" sub={dataPorExtenso(hoje)}>
         <div className="aviso info">O ciclo anual começa em {dataPorExtenso(plano.ciclo.inicio)}. O planejamento já pode ser consultado no Calendário.</div>
+        <SuplementacaoCard />
       </Pagina>
     );
   }
@@ -37,6 +40,7 @@ export function Dashboard() {
     return (
       <Pagina titulo="Ciclo encerrado" sub={`${dataCurta(plano.ciclo.inicio)} de ${plano.ciclo.inicio.slice(0, 4)} a ${dataCurta(plano.ciclo.fim)} de ${plano.ciclo.fim.slice(0, 4)}`}>
         <div className="aviso info">O ciclo terminou. Consulta e relatórios continuam disponíveis; um novo ciclo exige um novo plano publicado.</div>
+        <SuplementacaoCard />
         <Link className="botao" to="/relatorios">Abrir relatórios</Link>
       </Pagina>
     );
@@ -118,6 +122,8 @@ function DashboardDia() {
               Sequência: <b>{seq.atual}</b> {plural(seq.atual, 'dia', 'dias')} com 100% · recorde <b>{seq.maior}</b> · 30 dias <b>{pct(p30.pct)}</b>
             </p>
           </section>
+
+          <SuplementacaoCard />
 
           <section className="estudo" aria-labelledby="t-est">
             <h2 id="t-est" className="rotulo-secao">Estudo líquido</h2>

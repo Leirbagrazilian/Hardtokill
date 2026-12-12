@@ -16,7 +16,12 @@ programado e registra a execução. **Nunca** modifica o plano em resposta a res
 - Etapa 1 (contextualização): concluída.
 - Etapa 2 (plano técnico): **aprovada** — ver `docs/PLANO_TECNICO_ETAPA2.md`.
 - Etapas 3–5 (estrutura, implementação, testes): **app implementado** (F2–F9). 42 testes de
-  unidade + 33 e2e passando. Plano anual real ainda não existe → app mostra "Plano anual não carregado".
+  unidade + 33 e2e passando.
+- **Plano anual carregado — versão 2 (11/12/2026)** em `plano/` — 2.176 atividades (v2: corrida/atletismo
+  mais agressivos a pedido do usuário), 1 fase por semana (W00–W52),
+  produzido por 4 especialistas (força, corrida/atletismo, concurso ITA/EN, neurocognitivo). Documentação,
+  decisões do coordenador e pendências: `docs/plano-v1/PLANO_V1.md` e relatórios em `docs/plano-v1/`.
+  `vite.config.ts`: `maximumFileSizeToCacheInBytes` = 8 MiB (bundle com o plano passa de 2 MiB).
 - Matriz requisito → implementação → teste: `docs/RASTREABILIDADE.md`.
 - Identidade visual (15.1): brasão proposta C aprovado; refinamento em `docs/identidade/IDENTIDADE.md`
   (regras de uso, tipografia, paleta). Usar SEMPRE esses arquivos e tokens.
@@ -47,7 +52,7 @@ O brasão C (docs/identidade) é proposta adiantada; será confirmado na etapa d
 - Fuso horário fixo: America/Sao_Paulo.
 - Solicitar `navigator.storage.persist()` e mostrar o resultado.
 
-## Decisões do usuário (D1–D9, aprovadas em 11/12/2026)
+## Decisões do usuário (D1–D10, aprovadas em 11/12/2026)
 - **D1** Backup manual em arquivo JSON (dados brutos, não relatório). Restauração somente
   em app vazio e recusada se a integridade (hash encadeado) não conferir.
 - **D2** Cronômetro com pausa; registrar tempo bruto e tempo líquido em todas as atividades.
@@ -63,14 +68,15 @@ O brasão C (docs/identidade) é proposta adiantada; será confirmado na etapa d
 - **D8** Histórico começa no primeiro dia com plano carregado; dias anteriores não viram
   "não realizados".
 - **D9** Indicador discreto "último backup há N dias" no Dashboard (não é notificação).
+- **D10** Card informativo "Suplementação diária" no Dashboard (creatina 8 g, ashwagandha 2 comp. manhã, cafeína 1 comp. manhã até 12h). Sem lembrete/notificação, sem registro, sem efeito em métricas. Doses definidas pelo usuário.
 
 ## Decisões do usuário de 12/12/2026 (alteram requisitos anteriores)
-- **D10 Estética "duro de matar"** (substitui "evitar elementos decorativos" da seç. 2): Dashboard no
+- **D11 Estética "duro de matar"** (substitui "evitar elementos decorativos" da seç. 2): Dashboard no
   estilo do app de estudos (Appdeestudos): saudação "Avante/Firme/Até o fim, Gabriel.", frase do dia,
   cenário em silhuetas (serra, ultramaratonista, coluna de soldados, arame, bandeira; uma tocha acesa
   por missão cumprida), fundo com lema "DURO DE MATAR" e insígnias, fonte Inter grande. Frases são
   ORIGINAIS (sem citar nem usar imagem de pessoas reais, ex.: David Goggins). Ver `src/interface/motivacao.ts`.
-- **D11 Check rápido**: círculo de check em cada missão de hoje abre folha curta (só o essencial,
+- **D12 Check rápido**: círculo de check em cada missão de hoje abre folha curta (só o essencial,
   duração pré-preenchida com a prevista, registro marcado como tempo manual) com aviso de que é
   definitivo. Musculação/pliometria registram as séries exatamente como planejadas. O botão de play
   continua abrindo a missão completa com cronômetro.
@@ -99,7 +105,8 @@ exportação de relatórios (PDF/Excel).
 3. Dados recentes de corrida e volume semanal.
 4. Detalhes de corrida, velocidade, pliometria; histórico de lesões.
 5. Horários dos blocos de estudo, aulas e mentorias.
-6. Plano anual físico e intelectual completo.
+6. ~~Plano anual físico e intelectual completo~~ — v1 publicado. Pendentes para a v2: lista de acessórios,
+   datas oficiais ITA/EN 2027 (exceções de prova), feriados, formato do simulado de 5 h.
 7. ~~Armazenamento e backup~~ — resolvido (D1).
 8. Limitações PWA no tablet específico — **modelo do tablet ainda não informado**.
 
