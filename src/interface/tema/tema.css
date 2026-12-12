@@ -1,10 +1,10 @@
 /* HARD TO KILL — tokens e base. Ver docs/identidade/IDENTIDADE.md */
 :root {
   /* Superfícies */
-  --fundo: #000000;
-  --sup-1: #0f1012;
-  --sup-2: #16171a;
-  --sup-3: #1f2125;
+  --fundo: #0b0b0a;
+  --sup-1: #141412;
+  --sup-2: #1a1a17;
+  --sup-3: #24241f;
   --linha: #2a2c31;
   --linha-forte: #3a3d44;
 
@@ -26,8 +26,10 @@
   --alerta-texto: #e0675f;
 
   --fonte-marca: 'Big Shoulders Stencil Display', 'Barlow Condensed', sans-serif;
-  --fonte-titulo: 'Barlow Condensed', 'Arial Narrow', sans-serif;
-  --fonte-texto: 'Barlow', system-ui, sans-serif;
+  --fonte-titulo: 'Inter Variable', 'Barlow', system-ui, sans-serif;
+  --fonte-texto: 'Inter Variable', 'Barlow', system-ui, sans-serif;
+  --ouro: #d8b24c;
+  --ouro-claro: #f1d98a;
 
   --raio: 2px;
   --toque: 48px;
@@ -44,8 +46,8 @@ body {
   background: var(--fundo);
   color: var(--texto);
   font-family: var(--fonte-texto);
-  font-size: 17px;
-  line-height: 1.45;
+  font-size: 18px;
+  line-height: 1.5;
   -webkit-font-smoothing: antialiased;
   -webkit-tap-highlight-color: transparent;
   overscroll-behavior: none;
@@ -297,3 +299,113 @@ a { color: inherit; }
 .orientacoes { margin: 0; padding-left: 20px; color: var(--texto-2); }
 .orientacoes li + li { margin-top: 4px; }
 .voltar { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; color: var(--texto-2); text-decoration: none; font-family: var(--fonte-titulo); font-size: 17px; margin-bottom: 8px; background: none; border: 0; padding: 0; cursor: pointer; }
+
+
+/* =====================================================================
+   REDESENHO "DURO DE MATAR" — fundo motivacional, saudação, checklist
+   ===================================================================== */
+.app { position: relative; }
+.fundo-motivacional { position: fixed; inset: 0; z-index: -1; pointer-events: none; overflow: hidden;
+  background: radial-gradient(120% 70% at 50% -10%, #1c1a12 0%, transparent 60%), var(--fundo); }
+.fundo-motivacional .lema { position: absolute; font-family: var(--fonte-marca); font-weight: 800; letter-spacing: .08em;
+  color: var(--ouro); opacity: .07; white-space: nowrap; line-height: .9; }
+.fundo-motivacional .lema-1 { font-size: clamp(90px, 16vw, 220px); right: -2vw; bottom: 14vh; transform: rotate(-90deg) translateX(50%); transform-origin: right bottom; }
+.fundo-motivacional .lema-2 { font-size: clamp(60px, 9vw, 130px); left: 3vw; top: 46vh; opacity: .045; }
+.fundo-motivacional .insignia { position: absolute; width: 64px; height: 64px; fill: var(--ouro); opacity: .09; }
+.i-estrela { top: 7vh; right: 9vw; width: 48px !important; }
+.i-divisa { top: 32vh; left: 4vw; transform: rotate(-12deg); }
+.i-placa { bottom: 22vh; left: 12vw; transform: rotate(14deg); }
+.i-montanha { top: 60vh; right: 22vw; width: 90px !important; height: 90px !important; }
+
+/* Cabeçalho do dia */
+.pagina.hoje { padding-top: calc(28px + env(safe-area-inset-top)); }
+.hoje-cab { margin: 0 0 4px; }
+.hoje-data { margin: 0; font-weight: 600; font-size: 15px; letter-spacing: .16em; text-transform: uppercase; color: var(--ouro); }
+.hoje-saudacao { margin: 6px 0 8px; font-weight: 800; font-size: clamp(38px, 6vw, 56px); line-height: 1.02; letter-spacing: -.02em; color: var(--texto); }
+.hoje-frase { margin: 0; font-size: clamp(18px, 2.2vw, 22px); color: var(--texto-2); max-width: 34ch; font-weight: 500; }
+
+/* Horizonte */
+.horizonte { display: block; width: calc(100% + 2 * var(--margem)); margin: 12px calc(-1 * var(--margem)) 22px; height: clamp(110px, 20vw, 240px); }
+.horizonte .serra-fundo { fill: #1f1e18; }
+.horizonte .serra { fill: #2a2922; }
+.horizonte .mastro, .horizonte .soldados, .horizonte .chao { fill: #45443a; }
+.horizonte .arame path { fill: none; stroke: #3a3a31; stroke-width: 1.2; stroke-linecap: round; }
+.horizonte .bandeira { fill: var(--vermelho-marca); }
+.horizonte .trilha { fill: none; stroke: #3a3a31; stroke-width: 1; stroke-dasharray: 2 3; }
+.horizonte .corredor { stroke: var(--ouro); fill: none; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.horizonte .corredor circle { fill: var(--ouro); stroke: none; }
+.horizonte .tocha path { fill: #3a3a31; }
+.horizonte .tocha circle { fill: #3a3a31; transition: fill .5s, r .5s; }
+.horizonte .tocha.acesa circle { fill: var(--ouro-claro); filter: drop-shadow(0 0 3px var(--ouro)); }
+
+/* Grade do dia */
+.grade-hoje { display: grid; gap: 28px; }
+@media (min-width: 900px) { .grade-hoje { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); align-items: start; } }
+.rotulo-secao { margin: 0 0 12px; font-size: 14px !important; font-weight: 700 !important; letter-spacing: .16em; text-transform: uppercase; color: var(--texto-2) !important; font-family: var(--fonte-texto) !important; }
+
+.progresso, .estudo { background: color-mix(in srgb, var(--sup-1) 88%, transparent); border: 1px solid var(--linha); border-radius: 14px; padding: 22px; }
+.progresso-linha { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.progresso .hoje-numero { font-size: clamp(72px, 11vw, 112px); line-height: .9; }
+.progresso .hoje-numero small { font-size: .4em; color: var(--ouro); margin-left: 2px; }
+.progresso-meta { color: var(--texto-2); font-size: 17px; font-variant-numeric: tabular-nums; }
+.barra-ouro { height: 10px; border-radius: 99px; background: var(--sup-3); margin: 16px 0 14px; overflow: hidden; }
+.barra-ouro i { display: block; height: 100%; border-radius: 99px; background: linear-gradient(90deg, var(--ouro), var(--ouro-claro)); box-shadow: 0 0 12px rgba(216, 178, 76, .45); transition: width .6s ease; }
+.pilares { display: flex; gap: 18px; flex-wrap: wrap; font-size: 17px; color: var(--texto-2); }
+.pilar i { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 8px; vertical-align: 1px; }
+.pilar.p-fisico i { background: var(--fisico); }
+.pilar.p-intelectual i { background: var(--intelectual); }
+.pilar b, .seq-linha b { color: var(--texto); font-variant-numeric: tabular-nums; }
+.seq-linha { margin: 14px 0 0; color: var(--texto-2); font-size: 16px; }
+.estudo-valor { font-weight: 800; font-size: 40px; line-height: 1; letter-spacing: -.01em; font-variant-numeric: tabular-nums; }
+.estudo .medidor-estudo { height: 12px; margin-top: 16px; }
+.estudo .medidor-estudo span { border-radius: 3px; }
+.estudo .medidor-estudo span i { background: linear-gradient(90deg, var(--ouro), var(--ouro-claro)); }
+
+/* Checklist */
+.missoes { display: flex; flex-direction: column; gap: 22px; }
+.periodo-cab { display: flex; justify-content: space-between; border-bottom: 1px solid var(--linha); padding-bottom: 8px; }
+.checklist { list-style: none; margin: 0; padding: 0; }
+.item { display: grid; grid-template-columns: 52px 1fr auto; align-items: center; gap: 6px; padding: 14px 0; border-bottom: 1px solid var(--linha); }
+.check { width: 40px; height: 40px; border-radius: 50%; border: 2px solid var(--texto-3); background: transparent; display: inline-flex; align-items: center; justify-content: center; cursor: pointer; padding: 0; color: #08140f; transition: transform .15s, background .2s, border-color .2s; }
+.check:not(:disabled):hover { border-color: var(--ouro); transform: scale(1.06); }
+.check:disabled { cursor: default; }
+.check svg { width: 24px; height: 24px; stroke-width: 3; }
+.check.feito { background: var(--concluida); border-color: var(--concluida); box-shadow: 0 0 14px rgba(39, 163, 131, .45); }
+.check.falhou { border-color: var(--nao-realizada); color: var(--alerta-texto); }
+.check.vazio { border-style: dashed; opacity: .4; }
+.p-fisico .check:not(.feito):not(.falhou):not(:disabled) { border-color: color-mix(in srgb, var(--fisico) 70%, var(--texto-3)); }
+.p-intelectual .check:not(.feito):not(.falhou):not(:disabled) { border-color: color-mix(in srgb, var(--intelectual) 75%, var(--texto-3)); }
+.item-corpo { text-decoration: none; color: inherit; min-width: 0; padding: 2px 0; }
+.item-titulo { display: block; font-weight: 700; font-size: 20px; line-height: 1.25; }
+.item-meta { display: block; color: var(--texto-2); font-size: 16px; margin-top: 3px; }
+.item-hora { display: inline-block; font-variant-numeric: tabular-nums; color: var(--ouro); font-weight: 600; margin-right: 10px; }
+.item.p-fisico .item-hora { color: #e0706a; }
+.item-ao-vivo { color: var(--ouro); font-weight: 600; }
+.item.e-concluida .item-titulo { color: var(--texto-2); }
+.item.e-nao_realizada .item-titulo { color: var(--texto-3); text-decoration: line-through; }
+.play { width: 46px; height: 46px; border-radius: 50%; border: 2px solid var(--ouro); color: var(--ouro); display: inline-flex; align-items: center; justify-content: center; margin-left: 6px; }
+.play svg { width: 20px; height: 20px; fill: var(--ouro); stroke: none; margin-left: 3px; }
+.play:hover { background: rgba(216, 178, 76, .12); }
+.rodape-lema { text-align: center; font-family: var(--fonte-marca); font-weight: 800; font-size: 26px; letter-spacing: .06em; color: var(--ouro); opacity: .8; margin: 8px 0 0; }
+
+/* Folha do check rápido */
+.folha-fundo { position: fixed; inset: 0; z-index: 45; background: rgba(0, 0, 0, .72); display: flex; align-items: flex-end; justify-content: center; }
+.folha { width: 100%; max-width: 640px; max-height: 92vh; overflow: auto; background: var(--sup-1); border: 1px solid var(--linha-forte); border-bottom: 0; border-radius: 20px 20px 0 0; padding: 14px 22px calc(22px + env(safe-area-inset-bottom)); animation: sobe .22s ease-out; }
+@media (min-width: 900px) { .folha-fundo { align-items: center; } .folha { border-radius: 20px; border-bottom: 1px solid var(--linha-forte); } }
+@keyframes sobe { from { transform: translateY(30px); opacity: 0; } }
+.folha-alca { width: 44px; height: 5px; border-radius: 9px; background: var(--linha-forte); margin: 0 auto 14px; }
+.folha-sobre { margin: 0; color: var(--ouro); font-weight: 600; font-size: 15px; }
+.folha h2 { margin: 4px 0 0; font-size: 26px; font-weight: 800; line-height: 1.15; }
+.folha-imutavel { display: flex; gap: 8px; align-items: center; color: var(--texto-2); font-size: 15px; margin: 18px 0 12px; }
+.folha-imutavel svg { width: 18px; height: 18px; flex: none; }
+.folha .botao.confirmar { font-size: 19px; min-height: 54px; border-radius: 12px; }
+
+/* Ajustes gerais para a nova tipografia */
+.cabecalho h1 { font-weight: 800; font-size: 34px; letter-spacing: -.01em; }
+.bloco { border-radius: 14px; }
+.bloco h2, .titulo-secao { font-weight: 700; }
+.botao { border-radius: 10px; font-weight: 700; font-size: 17px; }
+.barra-inferior { background: rgba(14, 14, 12, .96); backdrop-filter: blur(8px); }
+.barra-inferior a { font-family: var(--fonte-texto); font-weight: 600; font-size: 13px; }
+.barra-inferior a.ativo { color: var(--ouro); }
+.barra-inferior a.ativo::before { background: var(--ouro); height: 3px; border-radius: 0 0 3px 3px; }

@@ -1,13 +1,17 @@
 import { Link, useNavigate } from 'react-router-dom';
 import { useState } from 'react';
-import { dataLocal, dataPorExtenso, dataCurta, diasEntre, somarDias } from '../../dominio/datas';
+import { dataPorExtenso, dataCurta, horaLocal, nomeDiaSemana, somarDias } from '../../dominio/datas';
 import { estadoAtividade } from '../../dominio/estados';
 import { META_ESTUDO_SEG, pctAcerto, resumoDia, resumoPeriodo, sequencias, missoesDoDia } from '../../dominio/metricas';
 import { duracaoCurta, formatarDuracao, tempos } from '../../dominio/sessao';
 import { ErroRegra } from '../../aplicacao/servico';
 import { useAgora, useApp, usePlano } from '../Contexto';
-import { num, Pagina, pct, plural, PlanoAusente } from '../componentes/Base';
-import { LinhaAtividade, useContextoEstados } from '../componentes/Atividades';
+import { AvisosGlobais, num, Pagina, pct, plural, PlanoAusente } from '../componentes/Base';
+import { resumoPrevisto, resumoResultado, useContextoEstados } from '../componentes/Atividades';
+import { CheckRapido } from '../componentes/CheckRapido';
+import { Horizonte } from '../componentes/Cenario';
+import { fraseDoDia, NOME, saudacao } from '../motivacao';
+import type { AtividadePlanejada } from '../../dominio/tipos';
 import { Icone } from '../componentes/Icones';
 
 export function Dashboard() {
@@ -47,7 +51,7 @@ function DashboardDia() {
   const hoje = app.hoje;
   const nav = useNavigate();
   const [erro, setErro] = useState<string | null>(null);
-  const ctx = useContextoEstados();
+  const [checando, setChecando] = useState<AtividadePlanejada | null>(null);
   const doDia = ix.porData.get(hoje) ?? [];
   const missoes = missoesDoDia(ix, hoje);
   const r = resumoDia(ix, hoje);
@@ -59,9 +63,13 @@ function DashboardDia() {
   const fisicas = doDia.filter((a) => a.pilar === 'fisico');
   const intelectuais = doDia.filter((a) => a.pilar === 'intelectual');
   const descansos = doDia.filter((a) => a.pilar === 'descanso');
-  const fisConcl = fisicas.filter((a) => ix.regPorAtividade.get(a.id)?.status === 'concluida').length;
-  const intConcl = intelectuais.filter((a) => ix.regPorAtividade.get(a.id)?.status === 'concluida').length;
-  const diasBackup = app.ultimoBackup ? diasEntre(dataLocal(app.ultimoBackup), hoje) : null;
+  const concl = (l: AtividadePlanejada[]) => l.filter((a) => ix.regPorAtividade.get(a.id)?.status === 'concluida').length;
+  const hora = Number(horaLocal(app.relogio.agora()).slice(0, 2));
+  const periodos: { nome: string; itens: AtividadePlanejada[] }[] = [
+    { nome: 'Manhã', itens: missoes.filter((a) => a.horario < '12:00') },
+    { nome: 'Tarde', itens: missoes.filter((a) => a.horario >= '12:00' && a.horario < '18:00') },
+    { nome: 'Noite', itens: missoes.filter((a) => a.horario >= '18:00') }
+  ].filter((g) => g.itens.length);
 
   async function iniciarExtra() {
     setErro(null);
@@ -74,38 +82,48 @@ function DashboardDia() {
   }
 
   return (
-    <Pagina titulo="Hoje" sub={dataPorExtenso(hoje)}>
+    <main className="pagina hoje">
+      <AvisosGlobais />
+      <header className="hoje-cab">
+        <p className="hoje-data">{dataCurtaSemana(hoje)}</p>
+        <h1 className="hoje-saudacao">{saudacao(hora)}, {NOME}.</h1>
+        <p className="hoje-frase">{fraseDoDia(hoje)}</p>
+      </header>
+      <Horizonte total={r.missoes} acesas={r.concluidas} />
+
       {app.sessao && <FaixaSessao />}
-      <div className="grade grade-2">
+
+      <div className="grade grade-hoje">
         <div className="grade">
-          <section className="bloco" aria-labelledby="t-dia">
-            <h2 id="t-dia">Progresso do dia</h2>
+          <section className="progresso" aria-labelledby="t-dia">
+            <h2 id="t-dia" className="rotulo-secao">Progresso do dia</h2>
             {r.missoes === 0 ? (
               <p className="texto-2" style={{ margin: 0 }}>Hoje não há missões programadas. {descansos.length ? 'Dia de descanso e recuperação.' : ''}</p>
             ) : (
               <>
-                <div className="hoje-numero" aria-label={`${Math.round((r.pct ?? 0) * 100)} por cento concluído`}>
-                  {Math.round((r.pct ?? 0) * 100)}
-                  <small>%</small>
+                <div className="progresso-linha">
+                  <span className="hoje-numero" aria-label={`${Math.round((r.pct ?? 0) * 100)} por cento concluído`}>{Math.round((r.pct ?? 0) * 100)}<small>%</small></span>
+                  <span className="progresso-meta">{r.concluidas} de {r.missoes} {plural(r.missoes, 'missão', 'missões')}</span>
                 </div>
-                <div className="barra-missoes" role="img" aria-label={`${r.concluidas} de ${r.missoes} missões concluídas`}>
-                  {missoes.map((m) => (
-                    <span key={m.id} className={estadoAtividade(m, ctx)} title={m.titulo} />
-                  ))}
+                <div className="barra-ouro" role="img" aria-label={`${r.concluidas} de ${r.missoes} missões concluídas`}>
+                  <i style={{ width: `${(r.pct ?? 0) * 100}%` }} />
                 </div>
-                <div className="legenda-barra">
-                  <span><i style={{ background: 'var(--concluida)' }} />{r.concluidas} {plural(r.concluidas, 'concluída', 'concluídas')}</span>
-                  <span><i style={{ background: 'var(--sup-3)' }} />{r.pendentes} {plural(r.pendentes, 'pendente', 'pendentes')}</span>
-                  {r.naoRealizadas > 0 && <span><i style={{ boxShadow: 'inset 0 0 0 2px var(--nao-realizada)' }} />{r.naoRealizadas} {plural(r.naoRealizadas, 'não realizada', 'não realizadas')}</span>}
+                <div className="pilares">
+                  <span className="pilar p-fisico"><i />Físico <b>{concl(fisicas)}/{fisicas.length}</b></span>
+                  <span className="pilar p-intelectual"><i />Intelectual <b>{concl(intelectuais)}/{intelectuais.length}</b></span>
                 </div>
               </>
             )}
+            <p className="seq-linha">
+              Sequência: <b>{seq.atual}</b> {plural(seq.atual, 'dia', 'dias')} com 100% · recorde <b>{seq.maior}</b> · 30 dias <b>{pct(p30.pct)}</b>
+            </p>
           </section>
 
-          <section className="bloco" aria-labelledby="t-est">
-            <h2 id="t-est">Estudo líquido</h2>
-            <div className="cifra">
-              <div className="valor">{duracaoCurta(r.estudoSeg)} <span className="texto-3" style={{ fontSize: 20 }}>de 8 h</span></div>
+          <section className="estudo" aria-labelledby="t-est">
+            <h2 id="t-est" className="rotulo-secao">Estudo líquido</h2>
+            <div className="progresso-linha">
+              <span className="estudo-valor">{duracaoCurta(r.estudoSeg)}</span>
+              <span className="progresso-meta">de 8 h · {num(r.questoes)} questões · {pct(acerto)} acertos</span>
             </div>
             <div className="medidor-estudo" role="img" aria-label={`${Math.round((r.estudoSeg / META_ESTUDO_SEG) * 100)}% da meta de 8 horas`}>
               {Array.from({ length: 8 }, (_, h) => {
@@ -113,58 +131,80 @@ function DashboardDia() {
                 return <span key={h}><i style={{ width: `${fr * 100}%` }} /></span>;
               })}
             </div>
-            <div className="medidor-escala"><span>0</span><span>4 h</span><span>8 h</span></div>
-            <div className="cifras" style={{ marginTop: 16 }}>
-              <div className="cifra"><div className="valor">{num(r.questoes)}</div><div className="rotulo">questões</div></div>
-              <div className="cifra"><div className="valor">{pct(acerto)}</div><div className="rotulo">de acertos</div></div>
-            </div>
-            <div style={{ marginTop: 16 }}>
-              <button type="button" className="botao" onClick={() => void iniciarExtra()} disabled={!app.horaOk || !!app.sessao}>
-                <Icone nome="mais" /> Bloco extra de estudo
-              </button>
-              <p className="texto-3 pequeno" style={{ margin: '6px 0 0' }}>Soma horas e questões, sem entrar no percentual de missões.</p>
-              {erro && <p className="erro-texto pequeno">{erro}</p>}
-            </div>
-          </section>
-
-          <section className="bloco" aria-labelledby="t-ind">
-            <h2 id="t-ind">Consistência</h2>
-            <div className="cifras">
-              <div className="cifra"><div className="valor">{seq.atual}</div><div className="rotulo">dias seguidos com 100%</div></div>
-              <div className="cifra"><div className="valor">{seq.maior}</div><div className="rotulo">maior sequência</div></div>
-              <div className="cifra"><div className="valor">{pct(p30.pct)}</div><div className="rotulo">missões cumpridas em 30 dias</div></div>
-            </div>
-            <p className="texto-3 pequeno" style={{ margin: '14px 0 0' }}>
-              <Link to="/relatorios/dados" style={{ color: 'inherit' }}>
-                {diasBackup === null ? 'Nenhum backup gerado ainda' : diasBackup === 0 ? 'Backup gerado hoje' : `Último backup há ${diasBackup} ${diasBackup === 1 ? 'dia' : 'dias'}`}
-              </Link>
-              {app.persistencia === false && ' · armazenamento sem proteção contra limpeza automática'}
-            </p>
+            <button type="button" className="botao discreto" onClick={() => void iniciarExtra()} disabled={!app.horaOk || !!app.sessao} style={{ marginTop: 14 }}>
+              <Icone nome="mais" /> Bloco extra de estudo
+            </button>
+            {erro && <p className="erro-texto pequeno">{erro}</p>}
           </section>
         </div>
 
-        <div className="grade">
-          <section className="bloco" aria-labelledby="t-fis">
-            <h2 id="t-fis">Físico <span className="texto-3" style={{ fontWeight: 500 }}>{fisicas.length ? `${fisConcl} de ${fisicas.length}` : ''}</span></h2>
-            {fisicas.length || descansos.length ? (
-              <ul className="lista">{[...fisicas, ...descansos].map((a) => <LinhaAtividade key={a.id} a={a} />)}</ul>
-            ) : (
-              <p className="texto-2" style={{ margin: 0 }}>Sem atividade física programada hoje.</p>
-            )}
-          </section>
-          <section className="bloco" aria-labelledby="t-int">
-            <h2 id="t-int">Intelectual <span className="texto-3" style={{ fontWeight: 500 }}>{intelectuais.length ? `${intConcl} de ${intelectuais.length}` : ''}</span></h2>
-            {intelectuais.length ? (
-              <ul className="lista">{intelectuais.map((a) => <LinhaAtividade key={a.id} a={a} />)}</ul>
-            ) : (
-              <p className="texto-2" style={{ margin: 0 }}>Sem blocos de estudo programados hoje.</p>
-            )}
-          </section>
-          <Link className="botao discreto" to={`/relatorios/dia/${hoje}`}>Relatório do dia</Link>
+        <div className="missoes">
+          {periodos.map((g) => (
+            <section key={g.nome} className="periodo" aria-label={g.nome}>
+              <h2 className="rotulo-secao periodo-cab"><span>{g.nome}</span><span>{concl(g.itens)}/{g.itens.length}</span></h2>
+              <ul className="checklist">
+                {g.itens.map((a) => <ItemMissao key={a.id} a={a} aoChecar={() => setChecando(a)} />)}
+              </ul>
+            </section>
+          ))}
+          {descansos.length > 0 && (
+            <section className="periodo" aria-label="Descanso">
+              <h2 className="rotulo-secao periodo-cab"><span>Recuperação</span></h2>
+              <ul className="checklist">{descansos.map((a) => <ItemMissao key={a.id} a={a} aoChecar={() => undefined} />)}</ul>
+            </section>
+          )}
+          <Link className="botao discreto largo" to={`/relatorios/dia/${hoje}`}>Relatório do dia</Link>
+          <p className="rodape-lema">{fraseDoDia(hoje, 7)}</p>
         </div>
       </div>
-    </Pagina>
+      {checando && <CheckRapido a={checando} aoFechar={() => setChecando(null)} />}
+    </main>
   );
+}
+
+function ItemMissao({ a, aoChecar }: { a: AtividadePlanejada; aoChecar: () => void }) {
+  const ctx = useContextoEstados();
+  const { horaOk } = useApp();
+  const estado = estadoAtividade(a, ctx);
+  const reg = ctx.registros.get(a.id);
+  const feito = estado === 'concluida';
+  const falhou = estado === 'nao_realizada';
+  const podeChecar = estado === 'disponivel' && horaOk;
+  const link = `/missao/${encodeURIComponent(a.id)}`;
+  return (
+    <li className={`item p-${a.pilar} e-${estado}`}>
+      {a.tipo === 'descanso' ? (
+        <span className="check vazio" aria-hidden="true" />
+      ) : (
+        <button
+          type="button"
+          className={`check${feito ? ' feito' : ''}${falhou ? ' falhou' : ''}`}
+          aria-label={feito ? `${a.titulo}: concluída` : `Marcar como cumprida: ${a.titulo}`}
+          disabled={!podeChecar}
+          onClick={aoChecar}
+        >
+          {feito ? <Icone nome="check" /> : falhou ? <Icone nome="x" /> : null}
+        </button>
+      )}
+      <Link to={link} className="item-corpo" aria-label={a.titulo}>
+        <span className="item-titulo">{a.titulo}</span>
+        <span className="item-meta">
+          <span className="item-hora">{a.tipo === 'descanso' ? 'dia inteiro' : a.horario}</span>
+          {reg?.status === 'concluida' ? resumoResultado(reg) : resumoPrevisto(a)}
+          {estado === 'em_sessao' && <span className="item-ao-vivo"> · em andamento</span>}
+        </span>
+      </Link>
+      {(estado === 'disponivel' || estado === 'em_sessao') && (
+        <Link to={link} className="play" aria-label={`${estado === 'em_sessao' ? 'Voltar ao cronômetro' : 'Iniciar com cronômetro'}: ${a.titulo}`}>
+          <Icone nome="play" />
+        </Link>
+      )}
+    </li>
+  );
+}
+
+function dataCurtaSemana(d: string): string {
+  return `${nomeDiaSemana(d).replace('-feira', '')} · ${dataCurta(d)}`;
 }
 
 export function FaixaSessao() {

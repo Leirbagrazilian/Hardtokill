@@ -33,7 +33,7 @@ export function Pagina({ titulo, sub, acoes, voltar, children }: { titulo: strin
 }
 
 /** Avisos de estado que afetam a confiabilidade (hora, integridade). */
-function AvisosGlobais() {
+export function AvisosGlobais() {
   const { hora, plano, integridade, verificarHora } = useApp();
   return (
     <>

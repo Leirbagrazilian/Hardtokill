@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { HashRouter, Navigate, NavLink, Route, Routes } from 'react-router-dom';
 import { ProvedorApp } from './Contexto';
 import { Icone, type NomeIcone } from './componentes/Icones';
+import { FundoMotivacional } from './componentes/Cenario';
 import { Dashboard } from './telas/Dashboard';
 import { Missao } from './telas/Missao';
 import { AtividadeConsulta, Calendario, DiaConsulta } from './telas/Consulta';
@@ -49,6 +50,7 @@ export function App() {
     <ProvedorApp>
       <HashRouter>
         <Splash />
+        <FundoMotivacional />
         <div className="app">
           <Routes>
             <Route path="/" element={<Dashboard />} />

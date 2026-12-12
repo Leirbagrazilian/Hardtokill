@@ -1,3 +1,4 @@
+import '@fontsource-variable/inter';
 import '@fontsource/big-shoulders-stencil-display/latin-800';
 import '@fontsource/barlow-condensed/latin-500';
 import '@fontsource/barlow-condensed/latin-600';

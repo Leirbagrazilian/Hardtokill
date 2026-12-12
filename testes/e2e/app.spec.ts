@@ -7,7 +7,7 @@ async function abrir(page: Page, rota = '/') {
 }
 
 async function executarBlocoEstudo(page: Page, q = '10', a = '7') {
-  await page.locator('section', { has: page.getByRole('heading', { name: /^Intelectual/ }) }).getByRole('link').first().click();
+  await page.getByRole('link', { name: 'Iniciar com cronômetro: Bloco de estudo' }).first().click();
   await expect(page.getByRole('heading', { level: 1, name: 'Bloco de estudo' })).toBeVisible();
   await page.getByRole('button', { name: 'Iniciar sessão' }).click();
   await expect(page.getByRole('heading', { name: 'Sessão em andamento' })).toBeVisible();
@@ -27,10 +27,10 @@ async function executarBlocoEstudo(page: Page, q = '10', a = '7') {
 
 test('abre no Dashboard e navega pelas cinco abas', async ({ page }) => {
   await abrir(page);
-  await expect(page.getByRole('heading', { level: 1, name: 'Hoje' })).toBeVisible();
+  await expect(page.getByRole('heading', { level: 1, name: /Gabriel\./ })).toBeVisible();
   await expect(page.getByRole('heading', { name: 'Progresso do dia' })).toBeVisible();
   const nav = page.getByRole('navigation', { name: 'Navegação principal' });
-  for (const [aba, titulo] of [['Físico', 'Físico'], ['Intelectual', 'Intelectual'], ['Calendário', 'Calendário'], ['Relatórios', 'Relatórios'], ['Dashboard', 'Hoje']]) {
+  for (const [aba, titulo] of [['Físico', 'Físico'], ['Intelectual', 'Intelectual'], ['Calendário', 'Calendário'], ['Relatórios', 'Relatórios'], ['Dashboard', /Gabriel\./]]) {
     await nav.getByRole('link', { name: aba }).click();
     await expect(page.getByRole('heading', { level: 1, name: titulo })).toBeVisible();
   }
@@ -39,14 +39,14 @@ test('abre no Dashboard e navega pelas cinco abas', async ({ page }) => {
 test('executa bloco de estudo com cronômetro; registro persiste e não pode ser refeito', async ({ page }) => {
   await abrir(page);
   await executarBlocoEstudo(page);
-  const intel = page.locator('section', { has: page.getByRole('heading', { name: /^Intelectual/ }) });
-  await expect(intel.getByRole('heading')).toContainText('1 de 2');
+  await expect(page.locator('.pilar.p-intelectual')).toContainText('1/2');
   await expect(page.locator('.hoje-numero')).toContainText('25');
   await page.reload();
   await expect(page.locator('.splash')).toHaveCount(0, { timeout: 5000 });
-  await expect(intel.getByRole('heading')).toContainText('1 de 2');
+  await expect(page.locator('.pilar.p-intelectual')).toContainText('1/2');
+  await expect(page.getByRole('button', { name: 'Bloco de estudo: concluída' })).toBeVisible();
   // Abrir o registro salvo: somente leitura
-  await intel.getByRole('link', { name: /Concluída/ }).click();
+  await page.getByRole('link', { name: 'Bloco de estudo', exact: true }).first().click();
   await expect(page.getByRole('heading', { name: 'Registro salvo' })).toBeVisible();
   await expect(page.getByRole('button', { name: 'Iniciar sessão' })).toHaveCount(0);
   await expect(page.getByText('Registros salvos não podem ser alterados.')).toBeVisible();
@@ -54,7 +54,7 @@ test('executa bloco de estudo com cronômetro; registro persiste e não pode ser
 
 test('corrida com duração manual e resultados digitados (A1, B2)', async ({ page }) => {
   await abrir(page);
-  await page.locator('section', { has: page.getByRole('heading', { name: /^Físico/ }) }).getByRole('link').first().click();
+  await page.getByRole('link', { name: 'Iniciar com cronômetro: [FICTÍCIO] Corrida contínua' }).click();
   await page.getByRole('button', { name: 'Esqueci o cronômetro' }).click();
   await page.getByLabel('Duração da sessão (minutos)').fill('45');
   await page.getByLabel('Distância (km)').fill('5,1');
@@ -62,12 +62,33 @@ test('corrida com duração manual e resultados digitados (A1, B2)', async ({ pa
   await page.getByRole('button', { name: 'Revisar registro' }).click();
   await expect(page.getByRole('cell', { name: '5:26/km' })).toBeVisible();
   await page.getByRole('button', { name: 'Confirmar e salvar' }).click();
-  await expect(page.locator('section', { has: page.getByRole('heading', { name: /^Físico/ }) }).getByRole('heading')).toContainText('1 de 2');
+  await expect(page.locator('.pilar.p-fisico')).toContainText('1/2');
+});
+
+test('check rápido: marca a missão pelo círculo, com confirmação definitiva', async ({ page }) => {
+  await abrir(page);
+  await page.getByRole('button', { name: 'Marcar como cumprida: Bloco de estudo' }).first().click();
+  await expect(page.getByText('não pode ser desfeita')).toBeVisible();
+  await page.getByRole('button', { name: 'Missão cumprida' }).click();
+  await expect(page.getByText('Escolha o que foi este bloco.')).toBeVisible();
+  await page.getByRole('button', { name: 'Revisão', exact: true }).click();
+  await page.getByLabel('Questões').fill('12');
+  await page.getByLabel('Acertos').fill('9');
+  await page.getByRole('button', { name: 'Missão cumprida' }).click();
+  await expect(page.getByRole('button', { name: 'Bloco de estudo: concluída' })).toBeVisible();
+  await expect(page.locator('.pilar.p-intelectual')).toContainText('1/2');
+  await expect(page.locator('.hoje-numero')).toContainText('25');
+  // musculação: registra exatamente como planejado
+  await page.getByRole('button', { name: 'Marcar como cumprida: [FICTÍCIO] Musculação — peito' }).click();
+  await expect(page.getByText('exatamente como planejadas')).toBeVisible();
+  await page.getByRole('button', { name: 'Missão cumprida' }).click();
+  await expect(page.locator('.pilar.p-fisico')).toContainText('1/2');
+  await expect(page.locator('.horizonte .tocha.acesa')).toHaveCount(2);
 });
 
 test('valor fora do comum gera alerta na revisão', async ({ page }) => {
   await abrir(page);
-  await page.locator('section', { has: page.getByRole('heading', { name: /^Físico/ }) }).getByRole('link').first().click();
+  await page.getByRole('link', { name: 'Iniciar com cronômetro: [FICTÍCIO] Corrida contínua' }).click();
   await page.getByRole('button', { name: 'Esqueci o cronômetro' }).click();
   await page.getByLabel('Duração da sessão (minutos)').fill('40');
   await page.getByLabel('Distância (km)').fill('50');
@@ -97,7 +118,8 @@ test('relógio do tablet adiantado: aviso e registro bloqueado (D3)', async ({ p
   await abrir(page);
   await expect(page.getByText(/O relógio do tablet difere da hora real/)).toBeVisible();
   // "Hoje" continua sendo a data real (hora do servidor)
-  await page.locator('section', { has: page.getByRole('heading', { name: /^Intelectual/ }) }).getByRole('link').first().click();
+  await expect(page.getByRole('button', { name: 'Marcar como cumprida: Bloco de estudo' }).first()).toBeDisabled();
+  await page.getByRole('link', { name: 'Iniciar com cronômetro: Bloco de estudo' }).first().click();
   await expect(page.getByRole('button', { name: 'Iniciar sessão' })).toBeDisabled();
 });
 
@@ -168,7 +190,7 @@ test('capturas de tela para revisão', async ({ browser }, info) => {
   mkdirSync('docs/capturas', { recursive: true });
   const nome = info.project.name;
   await page.screenshot({ path: `docs/capturas/${nome}-dashboard.png`, fullPage: true });
-  await page.locator('section', { has: page.getByRole('heading', { name: /^Físico/ }) }).getByRole('link').first().click();
+  await page.getByRole('link', { name: 'Iniciar com cronômetro: [FICTÍCIO] Corrida contínua' }).click();
   await page.getByRole('button', { name: 'Iniciar sessão' }).click();
   await page.waitForTimeout(2100);
   await page.screenshot({ path: `docs/capturas/${nome}-missao.png`, fullPage: true });

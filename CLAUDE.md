@@ -16,7 +16,7 @@ programado e registra a execução. **Nunca** modifica o plano em resposta a res
 - Etapa 1 (contextualização): concluída.
 - Etapa 2 (plano técnico): **aprovada** — ver `docs/PLANO_TECNICO_ETAPA2.md`.
 - Etapas 3–5 (estrutura, implementação, testes): **app implementado** (F2–F9). 42 testes de
-  unidade + 30 e2e passando. Plano anual real ainda não existe → app mostra "Plano anual não carregado".
+  unidade + 33 e2e passando. Plano anual real ainda não existe → app mostra "Plano anual não carregado".
 - Matriz requisito → implementação → teste: `docs/RASTREABILIDADE.md`.
 - Identidade visual (15.1): brasão proposta C aprovado; refinamento em `docs/identidade/IDENTIDADE.md`
   (regras de uso, tipografia, paleta). Usar SEMPRE esses arquivos e tokens.
@@ -63,6 +63,17 @@ O brasão C (docs/identidade) é proposta adiantada; será confirmado na etapa d
 - **D8** Histórico começa no primeiro dia com plano carregado; dias anteriores não viram
   "não realizados".
 - **D9** Indicador discreto "último backup há N dias" no Dashboard (não é notificação).
+
+## Decisões do usuário de 12/12/2026 (alteram requisitos anteriores)
+- **D10 Estética "duro de matar"** (substitui "evitar elementos decorativos" da seç. 2): Dashboard no
+  estilo do app de estudos (Appdeestudos): saudação "Avante/Firme/Até o fim, Gabriel.", frase do dia,
+  cenário em silhuetas (serra, ultramaratonista, coluna de soldados, arame, bandeira; uma tocha acesa
+  por missão cumprida), fundo com lema "DURO DE MATAR" e insígnias, fonte Inter grande. Frases são
+  ORIGINAIS (sem citar nem usar imagem de pessoas reais, ex.: David Goggins). Ver `src/interface/motivacao.ts`.
+- **D11 Check rápido**: círculo de check em cada missão de hoje abre folha curta (só o essencial,
+  duração pré-preenchida com a prevista, registro marcado como tempo manual) com aviso de que é
+  definitivo. Musculação/pliometria registram as séries exatamente como planejadas. O botão de play
+  continua abrindo a missão completa com cronômetro.
 
 ## Regras invioláveis do produto
 - Tema exclusivamente escuro, interface em português, estética militar e austera.
